@@ -32,6 +32,38 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(result["lastSuccessfulCheckAt"], NOW)
         self.assertEqual(collect(result, [SOURCE], LATER, lambda *_: FEED)["articles"][0]["firstSeenAt"], NOW)
 
+    def test_media_matches_multiple_brands_and_omits_unrelated_news(self):
+        source = {key: value for key, value in SOURCE.items() if key != "brandId"}
+        source["kind"] = "media"
+        feed = """<rss><channel>
+        <item><title>优衣库与三丽鸥推出联名</title><link>https://example.invalid/collab</link></item>
+        <item><title>Seattle team launches a new kit</title><link>https://example.invalid/unrelated</link></item>
+        <item><title>Applebees launches a menu</title><link>https://example.invalid/boundary</link></item>
+        </channel></rss>"""
+        (article,) = items_from_feed(feed.encode(), source, NOW)
+        self.assertEqual(set(article["brandIds"]), {"fashion-01", "ip-01"})
+        self.assertEqual(article["sourceKind"], "media")
+        self.assertEqual(article["category"], "collab")
+
+    def test_html_metadata_uses_published_and_only_matching_article_links(self):
+        source = dict(SOURCE, format="html", linkPattern=r"/press/")
+        html = """<script type="application/ld+json">{"@type":"NewsArticle",
+        "headline":"Fixture exhibition", "url":"/press/a", "datePublished":"2026-12-09T01:00:00Z"}</script>
+        <a href="/press/a">Fixture exhibition</a><a href="/billing">Fixture launches a product</a>"""
+        (article,) = items_from_feed(html.encode(), source, NOW)
+        self.assertEqual(article["url"], "https://example.invalid/press/a")
+        self.assertEqual(article["publishedAt"], NOW)
+
+    def test_backfill_preserves_previous_items_and_keeps_feed_unknown_dates(self):
+        old = FEED.replace(b"</title><link>", b"</title><pubDate>2026-10-01T01:00:00Z</pubDate><link>")
+        prior = collect(EMPTY, [SOURCE], NOW, lambda *_: old)
+        refreshed = FEED.replace(b"/article", b"/new")
+        initial = collect(EMPTY, [SOURCE], LATER, lambda *_: old, backfill_days=30)
+        self.assertEqual(initial["articles"], [])
+        result = collect(prior, [SOURCE], LATER, lambda *_: refreshed, backfill_days=30)
+        self.assertEqual(len(result["articles"]), 2)
+        self.assertIsNone(result["articles"][0]["publishedAt"])
+
     def test_failure_retains_archive_and_isolates_sources(self):
         previous = collect(EMPTY, [SOURCE], NOW, lambda *_: FEED)
         original = copy.deepcopy(previous)

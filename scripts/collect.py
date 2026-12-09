@@ -1,6 +1,6 @@
 """Collect explicitly verified public feeds and preserve previously discovered items."""
 import argparse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 import hashlib
 from http.client import HTTPException
@@ -15,13 +15,19 @@ from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 import xml.etree.ElementTree as ET
 
+if __package__:
+    from .article_metadata import html_entries
+else:
+    from article_metadata import html_entries
+
 ROOT = Path(__file__).resolve().parents[1]
+BRANDS = json.loads((ROOT / "config/brand-radar-selected.json").read_text(encoding="utf-8"))["brands"]
 TRACKING = {"fbclid", "gclid", "mc_cid", "mc_eid"}
 RULES = (
-    ("collab", r"联名|聯名|\bcollaborat(?:ion|ions|es|e)\b|\bteam(?:s|ed)? up\b"),
+    ("collab", r"联名|聯名|合作推出|共同推出|携手推出|\bcollaborat(?:ion|ions|es|e)\b|\bteam(?:s|ed)? up\b"),
     ("limited", r"限量|限定|周边|周邊|\blimited.edition\b|\bmerchandise\b"),
-    ("event", r"快闪|快閃|展览|展覽|活动|活動|\bpop.up\b|\bexhibition\b|\bin.store event\b"),
-    ("launch", r"新品|推出|发售|發售|发布|發布|\b(?:introduces?|unveils?|launch(?:es|ed)?|new (?:collection|product))\b"),
+    ("event", r"快闪|快閃|展览|展覽|线下活动|線下活動|见面会|\bpop.up\b|\bexhibition\b|\bin.store event\b"),
+    ("launch", r"新品|推出|发售|發售|发布|發布|开售|開售|登场|上市|上架|亮相|\b(?:introduces?|unveils?|launch(?:es|ed)?|new (?:collection|product))\b"),
 )
 MAX_BYTES = 2_000_000
 
@@ -115,9 +121,29 @@ def child_text(node, *names):
     return ""
 
 
-def items_from_feed(data, source, now):
-    # Only UTF-8 feeds are supported; never process XML declarations that define entities.
-    decoded = data.decode("utf-8-sig")
+def brands_in(title, hint, source):
+    official = source.get("brandId")
+    if official:
+        return [official]
+    matches = []
+    for brand in BRANDS:
+        if not brand["enabled"]:
+            continue
+        aliases = [brand["name"], *brand["aliases"], *source.get("brandAliases", {}).get(brand["id"], [])]
+        for alias in aliases:
+            # Short English tokens such as "On" are ambiguous in news copy.
+            if alias.isascii() and len(alias.strip()) < 3:
+                continue
+            pattern = re.escape(alias)
+            if alias.isascii():
+                pattern = rf"(?<![a-z0-9]){pattern}(?![a-z0-9])"
+            if re.search(pattern, title + " " + hint, re.I):
+                matches.append(brand["id"])
+                break
+    return matches
+
+
+def feed_entries(decoded):
     if re.search(r"<!\s*(?:DOCTYPE|ENTITY)", decoded, re.I):
         raise ValueError("feed contains an unsupported XML declaration")
     root = ET.fromstring(decoded)
@@ -128,48 +154,71 @@ def items_from_feed(data, source, now):
                  for node in channel if local(node.tag) == "item"]
     else:
         raise ValueError("unsupported feed format")
-    if not nodes:
-        raise ValueError("empty feed; previous data retained")
-    parsed_count = 0
-    found = []
     for node in nodes:
-        title = child_text(node, "title")
         link = next(
             (element.get("href") or element.text for element in node
              if local(element.tag) == "link" and element.get("rel", "alternate") == "alternate"
              and (element.get("href") or element.text)), "",
         )
+        yield (
+            child_text(node, "title"), link,
+            child_text(node, "pubDate", "published", "date"),
+            child_text(node, "description", "summary")[:800],
+        )
+
+
+def items_from_feed(data, source, now):
+    decoded = data.decode("utf-8-sig")
+    entries = html_entries(decoded, source) if source.get("format") == "html" else feed_entries(decoded)
+    parsed_count = 0
+    found = {}
+    for title, link, published, hint in entries:
+        if not link:
+            continue
         link = urljoin(source["url"], link.strip())
         url = canonical(link, source.get("articleHosts", source["allowedHosts"]))
         if not title or not url:
             continue
         parsed_count += 1
+        matched = brands_in(title, hint if not source.get("brandId") else "", source)
         category = next((key for key, rule in RULES if re.search(rule, title, re.I)), None)
-        if not category:
+        if not matched or not category or url in found:
             continue
-        found.append({
+        cities = [city for city in ("上海", "北京") if city in title] if category == "event" else []
+        found[url] = {
             "id": hashlib.sha256(url.encode()).hexdigest()[:24],
-            "brandId": source["brandId"],
+            "brandId": matched[0],
+            "brandIds": matched,
             "sourceId": source["id"],
             "sourceName": source["name"],
+            "sourceKind": source.get("kind", "official"),
             "title": title,
             "category": category,
             "url": url,
-            "publishedAt": publication_date(child_text(node, "pubDate", "published", "date")),
+            "publishedAt": publication_date(published),
             "firstSeenAt": now,
             "eventDate": None,
-        })
+            **({"city": cities[0]} if len(cities) == 1 else {}),
+        }
     if not parsed_count:
-        raise ValueError("feed has no items with both title and verified-host article URL")
-    return found
+        raise ValueError("source has no items with both title and verified-host article URL")
+    return list(found.values())
 
 
-def collect(previous, sources, now, download=fetch):
+def identity(url):
+    parts = urlsplit(url)
+    if parts.hostname in ("www.apple.com.cn", "www.apple.com") and parts.path.startswith("/newsroom/"):
+        return ("apple-newsroom", parts.path.rstrip("/"), parts.query)
+    return (url,)
+
+
+def collect(previous, sources, now, download=fetch, backfill_days=None):
     articles = {item["id"]: item for item in previous["articles"]}
-    by_url = {item["url"]: item for item in articles.values()}
+    by_url = {identity(item["url"]): item for item in reversed(articles.values())}
     checks = dict(previous["checks"])
     last_success = previous["lastSuccessfulCheckAt"]
     next_request = {}
+    cutoff = utc(datetime.fromisoformat(now) - timedelta(days=backfill_days)) if backfill_days else None
 
     def pause(url):
         host = urlsplit(url).hostname
@@ -184,19 +233,30 @@ def collect(previous, sources, now, download=fetch):
             raise ValueError(f"{key}: verification evidence required before enabling collection")
         check = dict(checks.get(key, {}), checkedAt=now)
         try:
-            if source.get("format") not in ("rss", "atom"):
+            if source.get("format") not in ("rss", "atom", "html"):
                 raise ValueError("unsupported configured feed format")
             items = items_from_feed(download(source, pause), source, now)
+            if cutoff:
+                for archive_url in source.get("archiveUrls", []):
+                    page = dict(source, url=archive_url, format=source.get("archiveFormat", source["format"]))
+                    try:
+                        items.extend(item for item in items_from_feed(download(page, pause), page, now)
+                                     if item["publishedAt"] and item["publishedAt"] >= cutoff)
+                    except (ValueError, OSError, HTTPException, ET.ParseError) as error:
+                        logging.warning("%s: archive %s; retaining main source results", key, type(error).__name__)
+                items = [item for item in items if item["publishedAt"] is None or item["publishedAt"] >= cutoff]
+            items = list({item["id"]: item for item in items}.values())
             for item in items:
-                existing = by_url.get(item["url"])
+                key_url = identity(item["url"])
+                existing = by_url.get(key_url)
                 if existing:
                     # Do not erase an explicit event date, original attribution or discovery timestamp.
                     if existing.get("publishedAt") is None and item["publishedAt"]:
                         articles[existing["id"]] = dict(existing, publishedAt=item["publishedAt"])
-                        by_url[item["url"]] = articles[existing["id"]]
+                        by_url[key_url] = articles[existing["id"]]
                 else:
                     articles[item["id"]] = item
-                    by_url[item["url"]] = item
+                    by_url[key_url] = item
             check.update(status="success", lastSuccessAt=now, matched=len(items))
             check.pop("error", None)
             last_success = now
@@ -218,6 +278,7 @@ def collect(previous, sources, now, download=fetch):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--backfill-days", type=int, choices=range(1, 31), metavar="1–30")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     target = ROOT / "public/data/snapshot.json"
@@ -225,7 +286,7 @@ def main():
     sources = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
     enabled = sum(source["status"] == "verified_auto" for source in sources)
     logging.info("%d verified feeds enabled", enabled)
-    result = collect(previous, sources, utc(datetime.now(timezone.utc)))
+    result = collect(previous, sources, utc(datetime.now(timezone.utc)), backfill_days=args.backfill_days)
     if not args.dry_run and result != previous:
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=target.parent, delete=False) as file:
             json.dump(result, file, ensure_ascii=False, indent=2)
