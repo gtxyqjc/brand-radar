@@ -13,7 +13,12 @@ test('production build renders at project path and brand preferences survive ref
   expect(response.ok()).toBeTruthy()
   const snapshot = await response.json()
   expect(snapshot.schemaVersion).toBe(1)
-  if (!snapshot.articles.length) await expect(page.getByText('暂无已采集资讯')).toBeVisible()
+  await expect(page.getByRole('button', { name: /已关注全部 .* 个品牌/ })).toBeDisabled()
+  if (!snapshot.articles.length) {
+    await expect(page.getByText(/暂无已采集资讯|关注的品牌暂无可采集来源/)).toBeVisible()
+  } else {
+    await expect(page.locator('.latest .article-row').first()).toBeVisible()
+  }
   const cover = await page.locator('.hero').evaluate(element =>
     getComputedStyle(element, '::before').backgroundImage.match(/url\("([^"]+)"\)/)?.[1])
   expect(cover).toContain('/brand-radar/')
@@ -22,13 +27,15 @@ test('production build renders at project path and brand preferences survive ref
   await page.getByRole('textbox', { name: '搜索品牌与资讯' }).fill('MStand')
   await page.getByRole('link', { name: /M Stand/ }).click()
   await expect(page.getByRole('heading', { name: 'M Stand' })).toBeVisible()
-  await page.getByRole('button', { name: '关注 M Stand', exact: true }).click()
+  await page.getByRole('button', { name: '取消关注 M Stand', exact: true }).click()
   await page.reload()
-  await expect(page.getByRole('button', { name: '取消关注 M Stand' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByRole('button', { name: '关注 M Stand', exact: true })).toHaveAttribute('aria-pressed', 'false')
   await page.goto('./#brands')
   await expect(page.locator('.brand-card')).toHaveCount(brands.length)
   await page.getByRole('button', { name: '只看关注' }).click()
-  await expect(page.locator('.brand-card')).toHaveCount(1)
+  await expect(page.locator('.brand-card')).toHaveCount(brands.length - 1)
+  await page.getByRole('button', { name: /一键关注全部/ }).click()
+  await expect(page.locator('.brand-card')).toHaveCount(brands.length)
   await page.getByRole('button', { name: '切换深色模式' }).click()
   await page.reload()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
@@ -71,6 +78,24 @@ test('isolated article fixture supports filters, unknown dates and saved archive
       publishedAt: null, firstSeenAt: now, eventDate: shanghaiToday,
     }],
   } }))
+  await page.addInitScript(() => {
+    if (localStorage.getItem('brand-radar.following') === null) {
+      localStorage.setItem('brand-radar.following', JSON.stringify(['coffee-01']))
+    }
+  })
+  await page.goto('./')
+  const feed = page.locator('.latest')
+  const fixture = feed.getByRole('link', { name: '测试样本联名' })
+  await expect(feed.getByText(/已关注 1 个品牌/)).toBeVisible()
+  await expect(fixture).toHaveCount(0)
+  await feed.getByRole('button', { name: '全部资讯', exact: true }).click()
+  await expect(fixture).toBeVisible()
+  await feed.getByRole('button', { name: '我的关注', exact: true }).click()
+  await expect(fixture).toHaveCount(0)
+  await feed.getByRole('button', { name: /一键关注全部/ }).click()
+  await expect(fixture).toBeVisible()
+  await page.reload()
+  await expect(fixture).toBeVisible()
   await page.goto('./#news')
   await expect(page.getByText('发布 未知')).toBeVisible()
   await expect(page.getByRole('link', { name: '测试样本联名' })).toHaveAttribute('href', 'https://example.invalid/fixture')

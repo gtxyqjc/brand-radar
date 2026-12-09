@@ -2,30 +2,45 @@
   {
     "id": "apple-cn-rss",
     "brandId": "tech-01",
-    "name": "Apple 中国大陆 Newsroom RSS",
+    "name": "Apple 中国大陆新闻室",
     "url": "https://www.apple.com.cn/newsroom/rss-feed.rss",
+    "siteUrl": "https://www.apple.com.cn/newsroom/",
     "allowedHosts": ["www.apple.com.cn"],
-    "format": "rss",
-    "status": "unavailable",
-    "note": "云环境出口拒绝连接，待核验官方归属、内容与自动访问许可。"
+    "format": "atom",
+    "status": "verified_auto",
+    "verifiedAt": "2026-12-09",
+    "verificationEvidence": [
+      "https://www.apple.com.cn/newsroom/",
+      "https://www.apple.com.cn/robots.txt",
+      "https://www.apple.com.cn/legal/internet-services/terms/site.html",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/48286913459"
+    ],
+    "note": "官网公开订阅源。仅索引标题、原文链接和日期元数据。源未提供的发布时间保持未知。"
   },
   {
     "id": "apple-global-rss",
     "brandId": "tech-01",
-    "name": "Apple 全球 Newsroom RSS",
-    "url": "https://www.apple.com/newsroom/rss-feed.rss",
-    "allowedHosts": ["www.apple.com"],
-    "format": "rss",
-    "status": "unavailable",
-    "note": "云环境出口拒绝连接，待核验官方归属、内容与自动访问许可。"
+    "name": "Apple 全球新闻室",
+    "url": "https://www.apple.com/newsroom/",
+    "siteUrl": "https://www.apple.com/newsroom/",
+    "status": "verified_link",
+    "note": "已核验官方入口。当前自动采集优先使用中国大陆版，减少同条资讯重复。"
+  },
+  {
+    "id": "sony-playstation-blog",
+    "brandId": "tech-06",
+    "name": "PlayStation 官方博客",
+    "url": "https://blog.playstation.com/",
+    "siteUrl": "https://blog.playstation.com/",
+    "status": "verified_link",
+    "note": "已核验官方入口。网站条款限制自动访问和转载，仅提供官方链接。"
   },
   {
     "id": "lego-news",
     "brandId": "toys-04",
-    "name": "LEGO 全球新闻公告",
+    "name": "LEGO 全球新闻公告候选",
     "url": "https://www.lego.com/en-us/aboutus/news",
-    "allowedHosts": ["www.lego.com"],
     "status": "unavailable",
-    "note": "云环境出口拒绝连接，待核验官方入口。"
+    "note": "候选地址在采集环境返回 404，待核验新的官方入口。"
   }
 ]

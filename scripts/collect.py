@@ -210,7 +210,7 @@ def collect(previous, sources, now, download=fetch):
     return {
         "schemaVersion": 1,
         "lastSuccessfulCheckAt": last_success,
-        "articles": sorted(articles.values(), key=lambda i: (i["firstSeenAt"], i["id"]), reverse=True),
+        "articles": sorted(articles.values(), key=lambda item: item["firstSeenAt"], reverse=True),
         "checks": checks,
     }
 

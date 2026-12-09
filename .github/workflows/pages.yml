@@ -36,13 +36,19 @@ jobs:
       - run: npm ci
       - run: npm test
       - name: Run verified feed collection
-        if: github.event_name != 'push'
-        run: python3 scripts/collect.py
+        run: |
+          python3 scripts/collect.py
+          python3 - <<'PY'
+          import json
+          with open('public/data/snapshot.json') as file:
+              snapshot = json.load(file)
+          successful = [key for key, check in snapshot['checks'].items() if check['status'] == 'success']
+          print(f"::notice title=Collection snapshot::{len(snapshot['articles'])} archived items; successful feeds: {', '.join(successful) or 'none'}")
+          PY
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
       - name: Persist updated archive and source checks
-        if: github.event_name != 'push'
         run: |
           if ! git diff --quiet -- public/data/snapshot.json; then
             git config user.name 'github-actions[bot]'

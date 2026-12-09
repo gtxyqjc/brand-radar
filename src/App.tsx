@@ -17,6 +17,8 @@ const nav = [
 ] as const
 type Page = (typeof nav)[number]['id'] | 'saved'
 const pageTitles: Record<Page, string> = { home: '首页', news: '资讯归档', calendar: '发售与活动日历', brands: '品牌库', sources: '信息源', saved: '我的收藏' }
+const selectedBrandIds = brands.filter(brand => brand.enabled).map(brand => brand.id)
+const monitoredBrandIds = new Set(sources.filter(source => source.status === 'verified_auto').map(source => source.brandId))
 const topicIds = ['coffee', 'sports', 'fashion']
 const topicMeta = [
   { icon: Coffee, color: 'peach', name: 'COFFEE & TEA', description: '咖啡馆、茶饮与品牌联名' },
@@ -107,7 +109,7 @@ function ArticleList({ items, saved, onSave, empty }: { items: Article[]; saved:
 }
 
 function Filters({ selected, onSelect }: { selected: string; onSelect: (id: string) => void }) {
-  return <div className="filters" aria-label="资讯分类">{[{ id: '', label: '全部资讯' }, ...types].map(item =>
+  return <div className="filters" aria-label="资讯分类">{[{ id: '', label: '所有分类' }, ...types].map(item =>
     <button key={item.id} type="button" className={selected === item.id ? 'active' : ''} aria-pressed={selected === item.id} onClick={() => onSelect(item.id)}>{item.label}</button>
   )}</div>
 }
@@ -151,7 +153,8 @@ function BrandCard({ brand, following, onFollow }: { brand: Brand; following: bo
   return <article className="brand-card">
     <div className="brand-mark" aria-hidden="true">{Array.from(brand.name).slice(0, 2).join('').toUpperCase()}</div>
     <div><h3>{brand.name}</h3><p>{brand.category} · {brand.market_priority.join(' / ')}</p>
-      {linked.map(source => <a key={source.id} href={httpsLink(source.url)} target="_blank" rel="noreferrer">{source.name} <ArrowUpRight size={12} /></a>)}
+      <p>{monitoredBrandIds.has(brand.id) ? '已开通自动采集' : '暂无自动采集源'}</p>
+      {linked.map(source => <a key={source.id} href={httpsLink(source.siteUrl ?? source.url)} target="_blank" rel="noreferrer">{source.name} <ArrowUpRight size={12} /></a>)}
     </div>
     <Button variant="outline" size="small" aria-label={(following ? '取消关注 ' : '关注 ') + brand.name} aria-pressed={following} onClick={onFollow}>{following ? <Check size={14} /> : <Plus size={14} />}{following ? '已关注' : '关注'}</Button>
   </article>
@@ -162,7 +165,7 @@ function SourceList({ snapshot }: { snapshot: Snapshot | null }) {
   const [query, setQuery] = useState('')
   const statusLabels: Record<string, string> = { verified_auto: '已验证 · 自动采集', verified_link: '已验证 · 官方入口', unavailable: '暂不可访问', unverified: '尚未验证' }
   const rows = brands.flatMap(brand => [
-    ...sources.filter(source => source.brandId === brand.id).map(source => ({ ...source, brandName: brand.name })),
+    ...sources.filter(source => source.brandId === brand.id).map(source => ({ ...source, url: source.siteUrl ?? source.url, brandName: brand.name })),
     ...brand.source_candidates.map((candidate, index) => ({
       id: brand.id + '-candidate-' + index,
       brandName: brand.name,
@@ -213,7 +216,7 @@ export function App() {
   const { page, params } = useRoute()
   const { data, loading, error, retry } = useSnapshot()
   const [saved, setSaved] = useStored<string[]>('saved', [])
-  const [following, setFollowing] = useStored<string[]>('following', [])
+  const [following, setFollowing] = useStored<string[]>('following', selectedBrandIds)
   const [theme, setTheme] = useStored<'system' | 'dark' | 'light'>('theme', 'system')
   const [systemDark, setSystemDark] = useState(() => matchMedia('(prefers-color-scheme: dark)').matches)
   const dark = theme === 'system' ? systemDark : theme === 'dark'
@@ -222,6 +225,8 @@ export function App() {
     (b.publishedAt ?? b.firstSeenAt).localeCompare(a.publishedAt ?? a.firstSeenAt)), [data])
   const onSave = (id: string) => setSaved(items => toggle(items, id))
   const onFollow = (id: string) => setFollowing(items => toggle(items, id))
+  const onFollowAll = () => setFollowing(items => [...new Set([...items, ...selectedBrandIds])])
+  const allFollowing = selectedBrandIds.every(id => following.includes(id))
   const openSearch = () => { if (dialog.current && !dialog.current.open) dialog.current.showModal() }
   useEffect(() => {
     const media = matchMedia('(prefers-color-scheme: dark)')
@@ -256,12 +261,12 @@ export function App() {
     <main className="shell" id="main">
       {loading && <div className="notice" role="status"><LoaderCircle size={16} className="spin" />正在读取资讯…</div>}
       {error && <div className="notice error" role="alert">无法读取资讯快照。{data ? '正在显示上次载入的数据。' : '品牌库仍可浏览。'}<Button size="small" variant="outline" onClick={retry}>重试</Button></div>}
-      {page === 'home' && <Home articles={articles} saved={saved} following={following} onSave={onSave} />}
+      {page === 'home' && <Home articles={articles} saved={saved} following={following} allFollowing={allFollowing} onFollowAll={onFollowAll} onSave={onSave} />}
       {page !== 'home' && <>
         <div className="page-heading"><a href="#home"><ArrowLeft size={15} /> 返回首页</a><h1>{pageTitles[page]}</h1></div>
-        {page === 'news' && <News key={params.toString()} articles={articles} saved={saved} onSave={onSave} params={params} />}
+        {page === 'news' && <News key={params.toString()} articles={params.get('following') === '1' ? articles.filter(article => following.includes(article.brandId)) : articles} saved={saved} onSave={onSave} params={params} />}
         {page === 'calendar' && <Calendar articles={articles} />}
-        {page === 'brands' && <BrandLibrary key={params.toString()} params={params} following={following} onFollow={onFollow} />}
+        {page === 'brands' && <BrandLibrary key={params.toString()} params={params} following={following} allFollowing={allFollowing} onFollowAll={onFollowAll} onFollow={onFollow} />}
         {page === 'sources' && <SourceList snapshot={data} />}
         {page === 'saved' && <ArticleList items={articles.filter(item => saved.includes(item.id))} saved={saved} onSave={onSave} empty={<Empty title="暂无收藏" detail="在资讯列表中点击书签，随时回到感兴趣的原文。" />} />}
       </>}
@@ -271,10 +276,38 @@ export function App() {
   </>
 }
 
-function Home({ articles, saved, following, onSave }: { articles: Article[]; saved: string[]; following: string[]; onSave: (id: string) => void }) {
+interface FollowProps {
+  following: string[]
+  allFollowing: boolean
+  onFollowAll: () => void
+}
+
+function FollowAll({ allFollowing, onFollowAll }: Omit<FollowProps, 'following'>) {
+  return <Button variant="outline" onClick={onFollowAll} disabled={allFollowing}>
+    {allFollowing ? <Check size={16} /> : <Plus size={16} />}
+    {allFollowing ? `已关注全部 ${selectedBrandIds.length} 个品牌` : `一键关注全部 ${selectedBrandIds.length} 个品牌`}
+  </Button>
+}
+
+function Home({ articles, saved, following, allFollowing, onFollowAll, onSave }: FollowProps & { articles: Article[]; saved: string[]; onSave: (id: string) => void }) {
   const [category, setCategory] = useState('')
-  const featured = articles.find(article => article.publishedAt)
-  const latest = articles.filter(article => !category || article.category === category).slice(0, 6)
+  const [feedMode, setFeedMode] = useStored<'following' | 'all'>('home-feed', 'following')
+  const followingOnly = feedMode === 'following'
+  const coverage = following.filter(id => monitoredBrandIds.has(id)).length
+  const visible = followingOnly ? articles.filter(article => following.includes(article.brandId)) : articles
+  const featured = visible[0]
+  const latest = visible.filter(article => !category || article.category === category).slice(0, 6)
+  let emptyTitle = '暂无已采集资讯'
+  let emptyDetail = '经核验的官方资讯会在此显示。'
+  if (followingOnly && !following.length) {
+    emptyTitle = '还没有关注品牌'
+    emptyDetail = '关注品牌后，首页会展示这些品牌的已采集资讯。'
+  } else if (followingOnly && !coverage && !visible.length) {
+    emptyTitle = '关注的品牌暂无可采集来源'
+    emptyDetail = '可以切换到全部资讯，也可以在信息源页面查看各品牌的核验进度。'
+  } else if (category) {
+    emptyTitle = '此分类暂无资讯'
+  }
   return <>
     <div className="home-grid">
       <div className="main-column">
@@ -282,15 +315,23 @@ function Home({ articles, saved, following, onSave }: { articles: Article[]; sav
           <div className="hero-content">
             <span className="hero-label"><span /> {featured ? '编辑精选 / RADAR PICK' : '品牌发现 / THE RADAR'}</span>
             <h1>{featured ? featured.title : <>好东西，<br />别错过<span className="hero-period">。</span></>}</h1>
-            <p>{featured ? `${featured.sourceName} · ${dateLabel(featured.publishedAt)}` : '追踪品牌联名、限量新品和线下活动。'}</p>
+            <p>{featured ? `${featured.sourceName} · ${featured.publishedAt ? dateLabel(featured.publishedAt) : `发现于 ${dateLabel(featured.firstSeenAt)}`}` : '追踪品牌联名、限量新品和线下活动。'}</p>
             {featured ? <a className="button hero-link" href={httpsLink(featured.url)} target="_blank" rel="noreferrer">阅读官方原文 <ArrowUpRight size={16} /></a> : <a className="button hero-link" href="#brands">探索品牌库 <ArrowUpRight size={16} /></a>}
           </div>
           <span className="hero-coordinate" aria-hidden="true"><ArrowDownRight size={22} /></span>
         </section>
         <section className="latest">
-          <SectionTitle icon={<Activity size={21} />} title="最新资讯"><a href="#news">查看归档 <ArrowRight size={15} /></a></SectionTitle>
+          <SectionTitle icon={<Activity size={21} />} title="最新资讯"><a href={followingOnly ? path('news', { following: '1' }) : '#news'}>查看归档 <ArrowRight size={15} /></a></SectionTitle>
+          <div className="feed-controls">
+            <div className="feed-modes" role="group" aria-label="首页资讯范围">
+              <Button variant="ghost" aria-pressed={followingOnly} onClick={() => setFeedMode('following')}><Bell size={15} /> 我的关注</Button>
+              <Button variant="ghost" aria-pressed={!followingOnly} onClick={() => setFeedMode('all')}>全部资讯</Button>
+            </div>
+            <FollowAll allFollowing={allFollowing} onFollowAll={onFollowAll} />
+          </div>
+          <p className="feed-coverage" aria-live="polite">已关注 {following.length} 个品牌 · 其中 {coverage} 个已开通自动采集 <a href="#sources">查看覆盖 <ArrowUpRight size={12} /></a></p>
           <Filters selected={category} onSelect={setCategory} />
-          <ArticleList items={latest} saved={saved} onSave={onSave} empty={<Empty title={category ? '此分类暂无资讯' : '暂无已采集资讯'} detail="经核验的官方资讯会在此显示。" />} />
+          <ArticleList items={latest} saved={saved} onSave={onSave} empty={<Empty title={emptyTitle} detail={emptyDetail} />} />
         </section>
         <section className="topics">
           <SectionTitle icon={<Grid2X2 size={19} />} title="品牌专题"><a href="#brands">全部品牌 <ArrowRight size={15} /></a></SectionTitle>
@@ -336,7 +377,7 @@ function News({ articles, saved, onSave, params }: { articles: Article[]; saved:
   </>
 }
 
-function BrandLibrary({ params, following, onFollow }: { params: URLSearchParams; following: string[]; onFollow: (id: string) => void }) {
+function BrandLibrary({ params, following, allFollowing, onFollowAll, onFollow }: FollowProps & { params: URLSearchParams; onFollow: (id: string) => void }) {
   const [query, setQuery] = useState(params.get('q') ?? '')
   const [category, setCategory] = useState(params.get('category') ?? '')
   const [onlyFollowing, setOnlyFollowing] = useState(params.get('following') === '1')
@@ -348,6 +389,7 @@ function BrandLibrary({ params, following, onFollow }: { params: URLSearchParams
     <div className="controls"><label><Search size={16} /><input aria-label="筛选品牌" placeholder="搜索品牌名称或别名" value={query} onChange={event => setQuery(event.target.value)} /></label>
       <select aria-label="品牌分类" value={category} onChange={event => setCategory(event.target.value)}><option value="">所有品牌分类</option>{categories.map(item => <option key={item.id} value={item.id}>{item.name}</option>)}</select>
       <Button variant="outline" aria-pressed={onlyFollowing} onClick={() => setOnlyFollowing(!onlyFollowing)}><Bell size={16} /> 只看关注</Button>
+      <FollowAll allFollowing={allFollowing} onFollowAll={onFollowAll} />
     </div>
     <p className="results-count"><ArrowDown size={14} /> {results.length} 个品牌</p>
     {results.length ? <div className="brand-grid">{results.map(brand => <BrandCard key={brand.id} brand={brand} following={following.includes(brand.id)} onFollow={() => onFollow(brand.id)} />)}</div> : <Empty title={onlyFollowing ? '没有匹配的关注品牌' : '未找到品牌'} detail="调整搜索词或分类筛选。" />}
