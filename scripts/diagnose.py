@@ -106,7 +106,7 @@ def inspect(candidate):
                 links = sorted({link for link in page.links if re.search(r"rss|/feed/?$", link, re.I)})
                 results.append(f"official page {status} {mime} {address}; RSS links: {' '.join(links[:5])}")
             else:
-                pattern = r"robot|automat|scrap|text.and.data|syndicat|redistribut|RSS|转载|抓取|订阅"
+                pattern = r"robot|automat|scrap|text.and.data|syndicat|redistribut|RSS|转载|抓取|订阅|自动|复制"
                 notes = [part[:500] for part in page.text if re.search(pattern, part, re.I)]
                 results.append(f"terms {status} {address}: {' | '.join(notes[:5]) or 'manual review needed'}")
         except (OSError, ValueError) as error:
@@ -116,6 +116,8 @@ def inspect(candidate):
 
 def main():
     candidates = json.loads((ROOT / "config/source-candidates.json").read_text())
+    part = int(os.environ.get("AUDIT_PART", "0"))
+    candidates = candidates[part * 8:(part + 1) * 8]
     summary = []
     with ThreadPoolExecutor(max_workers=3) as pool:
         for key, details in pool.map(inspect, candidates):

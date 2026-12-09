@@ -1,18 +1,172 @@
 [
-  {"id":"apple-cn-rss","url":"https://www.apple.com.cn/newsroom/rss-feed.rss","siteUrl":"https://www.apple.com.cn/newsroom/","termsUrl":"https://www.apple.com.cn/legal/internet-services/terms/site.html","format":"atom"},
-  {"id":"apple-global-rss","url":"https://www.apple.com/newsroom/rss-feed.rss","siteUrl":"https://www.apple.com/newsroom/","format":"atom"},
-  {"id":"sony-press","url":"https://www.sony.com/en/SonyInfo/News/Press/","siteUrl":"https://www.sony.com/en/SonyInfo/News/Press/","termsUrl":"https://www.sony.com/en/SonyInfo/Terms/","format":"html","linkPattern":"/SonyInfo/News/Press/[0-9]"},
-  {"id":"sony-feed","url":"https://www.sony.com/en/SonyInfo/rss.xml","format":"rss"},
-  {"id":"dji-news","url":"https://www.dji.com/cn/newsroom","siteUrl":"https://www.dji.com/cn/newsroom","termsUrl":"https://www.dji.com/terms-and-conditions","format":"html","linkPattern":"/newsroom/news/"},
-  {"id":"nike-news","url":"https://about.nike.com/en/newsroom/releases","siteUrl":"https://about.nike.com/en/newsroom","termsUrl":"https://www.nike.com/help/a/terms-of-use","format":"html","linkPattern":"/newsroom/releases/"},
-  {"id":"starbucks-china","url":"https://about.starbucks.com/press/china/","termsUrl":"https://www.starbucks.com/terms/","format":"html","linkPattern":"/stories/"},
-  {"id":"lego-news","url":"https://www.lego.com/en-us/aboutus/news","siteUrl":"https://www.lego.com/en-us/aboutus","termsUrl":"https://www.lego.com/en-us/legal/notices-and-policies/terms-of-use","format":"html","linkPattern":"/aboutus/news/"},
-  {"id":"lego-pressroom","url":"https://www.lego.com/en-us/aboutus/lego-press-room","format":"html","linkPattern":"/aboutus/news/"},
-  {"id":"hypebeast","url":"https://hypebeast.com/feed","siteUrl":"https://hypebeast.com/","termsUrl":"https://hypebeast.com/terms","format":"rss"},
-  {"id":"highsnobiety","url":"https://www.highsnobiety.com/feed/","siteUrl":"https://www.highsnobiety.com/","termsUrl":"https://www.highsnobiety.com/terms-of-use/","format":"rss"},
-  {"id":"sspai","url":"https://sspai.com/feed","siteUrl":"https://sspai.com/","termsUrl":"https://sspai.com/page/disclaimer","format":"rss"},
-  {"id":"ithome","url":"https://www.ithome.com/rss/","siteUrl":"https://www.ithome.com/","termsUrl":"https://www.ithome.com/ithome/contact.html","format":"rss"},
-  {"id":"9to5mac","url":"https://9to5mac.com/feed/","siteUrl":"https://9to5mac.com/","termsUrl":"https://9to5mac.com/terms-of-use/","format":"rss"},
-  {"id":"macrumors","url":"https://www.macrumors.com/macrumors.xml","siteUrl":"https://www.macrumors.com/","termsUrl":"https://www.macrumors.com/terms/","format":"rss"},
-  {"id":"theverge","url":"https://www.theverge.com/rss/index.xml","siteUrl":"https://www.theverge.com/","termsUrl":"https://www.voxmedia.com/legal/terms-of-use","format":"atom"}
+  {
+    "id": "apple-cn-rss",
+    "url": "https://www.apple.com.cn/newsroom/rss-feed.rss",
+    "siteUrl": "https://www.apple.com.cn/newsroom/",
+    "termsUrl": "https://www.apple.com.cn/legal/internet-services/terms/site.html",
+    "format": "atom"
+  },
+  {
+    "id": "apple-global-rss",
+    "url": "https://www.apple.com/newsroom/rss-feed.rss",
+    "siteUrl": "https://www.apple.com/newsroom/",
+    "format": "atom"
+  },
+  {
+    "id": "sony-press",
+    "url": "https://www.sony.com/en/SonyInfo/News/Press/",
+    "siteUrl": "https://www.sony.com/en/SonyInfo/News/Press/",
+    "termsUrl": "https://www.sony.com/en/SonyInfo/Terms/",
+    "format": "html",
+    "linkPattern": "/SonyInfo/News/Press/[0-9]"
+  },
+  {
+    "id": "sony-feed",
+    "url": "https://www.sony.com/en/SonyInfo/rss.xml",
+    "format": "rss"
+  },
+  {
+    "id": "dji-news",
+    "url": "https://www.dji.com/cn/newsroom",
+    "siteUrl": "https://www.dji.com/cn/newsroom",
+    "termsUrl": "https://www.dji.com/terms-and-conditions",
+    "format": "html",
+    "linkPattern": "/newsroom/news/"
+  },
+  {
+    "id": "nike-news",
+    "url": "https://about.nike.com/en/newsroom/releases",
+    "siteUrl": "https://about.nike.com/en/newsroom",
+    "termsUrl": "https://www.nike.com/help/a/terms-of-use",
+    "format": "html",
+    "linkPattern": "/newsroom/releases/"
+  },
+  {
+    "id": "starbucks-china",
+    "url": "https://about.starbucks.com/press/china/",
+    "termsUrl": "https://www.starbucks.com/terms/",
+    "format": "html",
+    "linkPattern": "/stories/"
+  },
+  {
+    "id": "lego-news",
+    "url": "https://www.lego.com/en-us/aboutus/news",
+    "siteUrl": "https://www.lego.com/en-us/aboutus",
+    "termsUrl": "https://www.lego.com/en-us/legal/notices-and-policies/terms-of-use",
+    "format": "html",
+    "linkPattern": "/aboutus/news/"
+  },
+  {
+    "id": "lego-pressroom",
+    "url": "https://www.lego.com/en-us/aboutus/lego-press-room",
+    "format": "html",
+    "linkPattern": "/aboutus/news/"
+  },
+  {
+    "id": "hypebeast",
+    "url": "https://hypebeast.com/feed",
+    "siteUrl": "https://hypebeast.com/",
+    "termsUrl": "https://hypebeast.com/terms",
+    "format": "rss"
+  },
+  {
+    "id": "highsnobiety",
+    "url": "https://www.highsnobiety.com/feed/",
+    "siteUrl": "https://www.highsnobiety.com/",
+    "termsUrl": "https://www.highsnobiety.com/terms-of-use/",
+    "format": "rss"
+  },
+  {
+    "id": "sspai",
+    "url": "https://sspai.com/feed",
+    "siteUrl": "https://sspai.com/",
+    "termsUrl": "https://sspai.com/page/disclaimer",
+    "format": "rss"
+  },
+  {
+    "id": "ithome",
+    "url": "https://www.ithome.com/rss/",
+    "siteUrl": "https://www.ithome.com/",
+    "termsUrl": "https://www.ithome.com/ithome/contact.html",
+    "format": "rss"
+  },
+  {
+    "id": "9to5mac",
+    "url": "https://9to5mac.com/feed/",
+    "siteUrl": "https://9to5mac.com/",
+    "termsUrl": "https://9to5mac.com/terms-of-use/",
+    "format": "rss"
+  },
+  {
+    "id": "macrumors",
+    "url": "https://www.macrumors.com/macrumors.xml",
+    "siteUrl": "https://www.macrumors.com/",
+    "termsUrl": "https://www.macrumors.com/terms/",
+    "format": "rss"
+  },
+  {
+    "id": "theverge",
+    "url": "https://www.theverge.com/rss/index.xml",
+    "siteUrl": "https://www.theverge.com/",
+    "termsUrl": "https://www.voxmedia.com/legal/terms-of-use",
+    "format": "atom"
+  },
+  {
+    "id": "macstories",
+    "url": "https://www.macstories.net/feed/",
+    "siteUrl": "https://www.macstories.net/",
+    "termsUrl": "https://www.macstories.net/privacy/",
+    "format": "rss"
+  },
+  {
+    "id": "notebookcheck",
+    "url": "https://www.notebookcheck.net/News.152.100.html",
+    "siteUrl": "https://www.notebookcheck.net/RSS-feeds.8156.0.html",
+    "format": "html",
+    "linkPattern": "\\.\\d+\\.0\\.html$"
+  },
+  {
+    "id": "gematsu",
+    "url": "https://www.gematsu.com/feed",
+    "siteUrl": "https://www.gematsu.com/",
+    "termsUrl": "https://www.gematsu.com/privacy-policy",
+    "format": "rss"
+  },
+  {
+    "id": "prnewswire",
+    "url": "https://www.prnewswire.com/rss/consumer-technology-latest-news/consumer-technology-latest-news-list.rss",
+    "siteUrl": "https://www.prnewswire.com/rss/",
+    "termsUrl": "https://www.prnewswire.com/terms-of-use/",
+    "format": "rss"
+  },
+  {
+    "id": "sony-japan",
+    "url": "https://www.sony.com/ja/SonyInfo/News/Press/",
+    "siteUrl": "https://www.sony.com/ja/SonyInfo/",
+    "termsUrl": "https://www.sony.com/ja/SonyInfo/Terms/",
+    "format": "html",
+    "linkPattern": "/SonyInfo/News/Press/[0-9]"
+  },
+  {
+    "id": "starbucks-cn",
+    "url": "https://www.starbucks.com.cn/about/news/",
+    "siteUrl": "https://www.starbucks.com.cn/",
+    "format": "html",
+    "linkPattern": "/about/news/"
+  },
+  {
+    "id": "dji-international",
+    "url": "https://www.dji.com/newsroom",
+    "siteUrl": "https://www.dji.com/",
+    "termsUrl": "https://www.dji.com/policy",
+    "format": "html",
+    "linkPattern": "/newsroom/"
+  },
+  {
+    "id": "dji-developer",
+    "url": "https://github.com/dji-sdk/Mobile-SDK-Android-V5/releases.atom",
+    "siteUrl": "https://github.com/dji-sdk/Mobile-SDK-Android-V5",
+    "termsUrl": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+    "format": "atom"
+  }
 ]
