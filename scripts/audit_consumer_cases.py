@@ -12,12 +12,12 @@ from diagnose import read
 HOSTS = {"socialbeta.com", "radar.brandstar.com.cn", "www.brandstar.com.cn"}
 CASES = {
     "M Stand × Barbour": (r"M\s*Stand", r"Barbour"),
-    "瑞幸 × 海绵宝宝第二弹": (r"瑞幸", r"海绵宝宝"),
-    "瑞幸 × 原神预告": (r"瑞幸", r"原神"),
-    "瑞幸即享 × 面包超人": (r"瑞幸", r"面包超人"),
-    "蜜雪冰城 × 盗墓笔记预告": (r"蜜雪冰城|蜜雪", r"盗墓笔记"),
+    "瑞幸 × 海绵宝宝第二弹": (r"瑞幸|Luckin", r"海绵宝宝|SpongeBob"),
+    "瑞幸 × 原神预告": (r"瑞幸|Luckin", r"原神|Genshin"),
+    "瑞幸即享 × 面包超人": (r"瑞幸|Luckin", r"面包超人|Anpanman"),
+    "蜜雪冰城 × 盗墓笔记预告": (r"蜜雪冰城|蜜雪|Mixue", r"盗墓笔记|Daomu|Lost Tomb"),
     "Shake Shack × 泡泡玛特 NYOTA": (r"Shake\s*Shack|昔客堡", r"泡泡玛特|NYOTA"),
-    "爷爷不泡茶 × 以闪亮之名": (r"爷爷不泡茶", r"以闪亮之名"),
+    "爷爷不泡茶 × 以闪亮之名": (r"爷爷不泡茶|Grandpa", r"以闪亮之名|Life Makeover|Shining Nikki"),
 }
 
 
@@ -90,12 +90,14 @@ def audit():
         except (OSError, ValueError, SyntaxError) as error:
             print(f"{type(error).__name__} {url}: {error}")
         time.sleep(1)
+    reports = {}
     for case, terms in CASES.items():
         def matches(item):
             return all(re.search(pattern, item[0], re.I) for pattern in terms)
         def matches_in(rows):
             return list({url: (title[:145], url, day) for title, url, day in rows if matches((title, url, day))}.values())[:5]
-        print(f"::notice title={case}::订阅或站内 RSS 搜索: {matches_in(feeds)}；公开列表: {matches_in(listings)}")
+        reports[case] = (matches_in(feeds), matches_in(listings))
+    print(f"::notice title=Seven public list and RSS outcomes::{reports}")
 
 
 if __name__ == "__main__":
@@ -106,6 +108,16 @@ if __name__ == "__main__":
     timeline = WikiTimeline(address)
     timeline.feed(body)
     print(f"::notice title=Wiki timeline structure::{address}; rows={len(timeline.rows)}; license/navigation={sorted(timeline.navigation)}; first rows={timeline.rows[:3]}")
+    # One annotation avoids the runner's per-step cap while keeping all seven outcomes available.
+    found = {}
     for case, terms in CASES.items():
-        matches = [row for row in timeline.rows if all(re.search(pattern, " ".join(row[0]), re.I) for pattern in terms)]
-        print(f"::notice title=Wiki {case}::{matches[:3]}")
+        found[case] = [(cells[:4], cells[4][:560], refs) for cells, refs in timeline.rows if len(cells) >= 5 and
+                       all(re.search(pattern, " ".join(cells[:3]), re.I) for pattern in terms)][:3]
+    print(f"::notice title=Seven wiki case matches::{found}")
+    from diagnose import InspectPage
+    for url in ("https://www.chinesefoodwiki.org/About_Us", "https://www.chinesefoodwiki.org/Chinese_Food_Wiki:About"):
+        _, _, _, text = read(url, {"www.chinesefoodwiki.org"})
+        page = InspectPage()
+        page.feed(text)
+        notes = [part[:480] for part in page.text if re.search(r"copyright|licen[cs]|reuse|Creative Commons|all rights reserved", part, re.I)]
+        print(f"{url}: {notes[:8]}")

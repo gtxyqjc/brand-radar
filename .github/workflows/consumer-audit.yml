@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [consumer-edition]
-    paths: [config/consumer-audit.json, scripts/diagnose.py, scripts/audit_consumer_cases.py, .github/workflows/consumer-audit.yml]
+    paths: [config/consumer-audit.json, scripts/diagnose.py, scripts/audit_consumer_cases.py, scripts/audit_case_citations.py, .github/workflows/consumer-audit.yml]
 permissions:
   contents: read
 jobs:
@@ -32,3 +32,4 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/audit_consumer_cases.py
+      - run: python3 scripts/audit_case_citations.py
