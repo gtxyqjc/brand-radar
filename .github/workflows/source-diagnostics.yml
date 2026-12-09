@@ -1,12 +1,6 @@
 name: Audit candidate sources
 on:
   workflow_dispatch:
-  push:
-    branches: [brand-radar-v2]
-    paths:
-      - .github/workflows/source-diagnostics.yml
-      - config/source-candidates.json
-      - scripts/diagnose.py
 
 permissions:
   contents: read

@@ -17,15 +17,23 @@ export const typeLabel = (id: Category) => types.find(type => type.id === id)?.l
 export interface Article {
   id: string
   brandId: string
+  brandIds?: string[]
   sourceId: string
   sourceName: string
+  sourceKind?: 'official' | 'media'
   title: string
   category: Category
   url: string
   publishedAt: string | null
   firstSeenAt: string
   eventDate: string | null
+  city?: '上海' | '北京'
+  imageUrl?: string
+  imageAlt?: string
 }
+export const articleBrands = (article: Article) => article.brandIds ?? [article.brandId]
+export const sourceLabel = (article: Article) => article.sourceKind === 'media' ? '媒体报道' : '官方公告'
+
 export interface Snapshot {
   schemaVersion: 1
   lastSuccessfulCheckAt: string | null
@@ -54,6 +62,9 @@ export function isSnapshot(value: unknown): value is Snapshot {
     && typeof data.checks === 'object' && !Array.isArray(data.checks)
     && Array.isArray(data.articles) && data.articles.every(item => item
       && typeof item.id === 'string' && typeof item.brandId === 'string'
+      && (item.brandIds === undefined || (Array.isArray(item.brandIds) && item.brandIds.length > 0 && item.brandIds.every(id => typeof id === 'string')))
+      && (item.sourceKind === undefined || item.sourceKind === 'official' || item.sourceKind === 'media')
+      && (item.imageUrl === undefined || (typeof item.imageUrl === 'string' && httpsLink(item.imageUrl)))
       && typeof item.sourceId === 'string' && typeof item.sourceName === 'string'
       && typeof item.title === 'string' && typeof item.url === 'string' && httpsLink(item.url)
       && types.some(type => type.id === item.category)
