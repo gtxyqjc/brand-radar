@@ -306,5 +306,17 @@
     "url": "https://www.brandstar.com.cn/wp-sitemap.xml",
     "format": "sitemap",
     "details": true
+  },
+  {
+    "id": "brandstar-curated-wp-feed",
+    "url": "https://www.brandstar.com.cn/feed/?post_type=brandstar_select",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "brandstar-curated-sitemap",
+    "url": "https://www.brandstar.com.cn/wp-sitemap-posts-brandstar_select-1.xml",
+    "format": "sitemap",
+    "details": true
   }
 ]

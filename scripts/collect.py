@@ -17,18 +17,14 @@ import xml.etree.ElementTree as ET
 
 if __package__:
     from .article_metadata import html_entries
+    from .intelligence import campaign_marker, category_for, combine_reports, explicit_event_date, markets_in, relevance, same_campaign
 else:
     from article_metadata import html_entries
+    from intelligence import campaign_marker, category_for, combine_reports, explicit_event_date, markets_in, relevance, same_campaign
 
 ROOT = Path(__file__).resolve().parents[1]
-BRANDS = json.loads((ROOT / "config/brand-radar-selected.json").read_text(encoding="utf-8"))["brands"]
+BRANDS = json.loads((ROOT / "config/brand-radar-selected.json").read_text(encoding="utf-8"))["brands"] + json.loads((ROOT / "config/partner-brands.json").read_text(encoding="utf-8"))
 TRACKING = {"fbclid", "gclid", "mc_cid", "mc_eid"}
-RULES = (
-    ("collab", r"联名|聯名|合作推出|共同推出|携手推出|\bcollaborat(?:ion|ions|es|e)\b|\bteam(?:s|ed)? up\b"),
-    ("limited", r"限量|限定|周边|周邊|\blimited.edition\b|\bmerchandise\b"),
-    ("event", r"快闪|快閃|展览|展覽|线下活动|線下活動|见面会|\bpop.up\b|\bexhibition\b|\bin.store event\b"),
-    ("launch", r"新品|推出|发售|發售|发布|發布|开售|開售|登场|上市|上架|亮相|\b(?:introduces?|unveils?|launch(?:es|ed)?|new (?:collection|product))\b"),
-)
 MAX_BYTES = 2_000_000
 
 
@@ -123,11 +119,9 @@ def child_text(node, *names):
 
 def brands_in(title, hint, source):
     official = source.get("brandId")
-    if official:
-        return [official]
-    matches = []
+    matches = [official] if official else []
     for brand in BRANDS:
-        if not brand["enabled"]:
+        if not brand["enabled"] or brand["id"] in matches:
             continue
         aliases = [brand["name"], *brand["aliases"], *source.get("brandAliases", {}).get(brand["id"], [])]
         for alias in aliases:
@@ -181,10 +175,15 @@ def items_from_feed(data, source, now):
             continue
         parsed_count += 1
         matched = brands_in(title, hint if not source.get("brandId") else "", source)
-        category = next((key for key, rule in RULES if re.search(rule, title, re.I)), None)
+        category = category_for(title, matched)
         if not matched or not category or url in found:
             continue
-        cities = [city for city in ("上海", "北京") if city in title] if category == "event" else []
+        tier = relevance(title, category, matched)
+        if source.get("consumerOnly") and tier != "consumer":
+            continue
+        event_date = explicit_event_date(title)
+        markets = markets_in(title)
+        cities = [city for city in ("上海", "北京") if city in markets] if category == "event" else []
         found[url] = {
             "id": hashlib.sha256(url.encode()).hexdigest()[:24],
             "brandId": matched[0],
@@ -197,7 +196,10 @@ def items_from_feed(data, source, now):
             "url": url,
             "publishedAt": publication_date(published),
             "firstSeenAt": now,
-            "eventDate": None,
+            "eventDate": event_date,
+            "priority": tier,
+            "regions": markets,
+            "campaignMarker": campaign_marker(title),
             **({"city": cities[0]} if len(cities) == 1 else {}),
         }
     if not parsed_count:
@@ -213,9 +215,12 @@ def identity(url):
 
 
 def collect(previous, sources, now, download=fetch, backfill_days=None):
-    articles = {item["id"]: item for item in previous["articles"]}
-    by_url = {identity(item["url"]): item for item in reversed(articles.values())}
-    checks = dict(previous["checks"])
+    articles = {item["id"]: dict(item, priority=relevance(item["title"], item["category"], item.get("brandIds", [item["brandId"]])))
+                for item in previous["articles"]}
+    by_url = {identity(url): item for item in reversed(articles.values())
+              for url in [item["url"], *(ref["url"] for ref in item.get("references", []))]}
+    checks = {source["id"]: previous["checks"][source["id"]] for source in sources
+              if source["status"] == "verified_auto" and source["id"] in previous["checks"]}
     last_success = previous["lastSuccessfulCheckAt"]
     next_request = {}
     cutoff = utc(datetime.fromisoformat(now) - timedelta(days=backfill_days)) if backfill_days else None
@@ -248,16 +253,20 @@ def collect(previous, sources, now, download=fetch, backfill_days=None):
             items = list({item["id"]: item for item in items}.values())
             for item in items:
                 key_url = identity(item["url"])
-                existing = by_url.get(key_url)
+                existing = by_url.get(key_url) or next(
+                    (stored for stored in articles.values() if same_campaign(stored, item)), None)
                 if existing:
-                    # Do not erase an explicit event date, original attribution or discovery timestamp.
-                    if existing.get("publishedAt") is None and item["publishedAt"]:
-                        articles[existing["id"]] = dict(existing, publishedAt=item["publishedAt"])
-                        by_url[key_url] = articles[existing["id"]]
+                    result = combine_reports(existing, item)
+                    articles[existing["id"]] = result
+                    by_url[key_url] = result
+                    for ref in result["references"]:
+                        by_url[identity(ref["url"])] = result
                 else:
                     articles[item["id"]] = item
                     by_url[key_url] = item
-            check.update(status="success", lastSuccessAt=now, matched=len(items))
+            observed = set(check.get("brandIds", []))
+            observed.update(brand for item in items for brand in item["brandIds"])
+            check.update(status="success", lastSuccessAt=now, matched=len(items), brandIds=sorted(observed))
             check.pop("error", None)
             last_success = now
             logging.info("%s: %d matching items", key, len(items))

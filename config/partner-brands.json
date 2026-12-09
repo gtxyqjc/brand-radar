@@ -1,0 +1,13 @@
+[
+  {
+    "id": "partner-barbour",
+    "name": "Barbour",
+    "aliases": ["巴伯尔", "巴伯"],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": ["中国大陆"],
+    "source_status": "unverified",
+    "source_candidates": []
+  }
+]
