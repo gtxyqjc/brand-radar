@@ -89,6 +89,9 @@ def inspect(candidate):
                 page.feed(body)
                 links = sorted({link for link in page.links if re.search(candidate["linkPattern"], link)})
                 results.append(f"HTML candidates: {len(links)}; sample: {' '.join(links[:4])}")
+                if candidate["id"] in ("socialbeta", "brandstar-radar"):
+                    expected_path = "/campaign/29194" if candidate["id"] == "socialbeta" else "/select/11078"
+                    results.append(f"acceptance case found in page links: {any(urlsplit(link).path.rstrip('/') == expected_path for link in links)}")
                 if candidate.get("details"):
                     results.append(f"metadata: {page.metadata}")
                     feeds = sorted({link for link in page.links if re.search(r"rss|feed|sitemap|terms|agreement|copyright|about|privacy|service", link, re.I)})
@@ -105,6 +108,9 @@ def inspect(candidate):
                 if candidate.get("details"):
                     titles = [(node.text or "").strip() for node in root.iter() if local(node.tag) == "title"]
                     results.append(f"titles: {' | '.join(titles[:15])}")
+                    if candidate["format"] == "sitemap":
+                        locs = [node.text for node in root.iter() if local(node.tag) == "loc" and node.text]
+                        results.append(f"locs: {' '.join(locs[:25])}")
         except (OSError, ValueError, ET.ParseError) as error:
             results.append(describe_error(error))
     else:
@@ -125,7 +131,7 @@ def inspect(candidate):
                     notes = [text[:320] for text in page.text if re.search(r"RSS.{0,60}(free|subscrib|syndicat|website)|订阅", text, re.I)]
                     results.extend(notes[:5])
             else:
-                pattern = r"robots?\b|spider|crawl|scrap|text.and.data|syndicat|redistribut|RSS.{0,50}(feed|use)|版权|授权|开放|转载|抓取|订阅|复制|自动.{0,20}(获取|访问)"
+                pattern = r"robots?\b|spider|crawl|scrap|text.and.data|syndicat|redistribut|RSS.{0,50}(feed|use)|知识产权|自动化|使用内容|未经|版权|授权|开放|转载|抓取|订阅|复制|自动.{0,20}(获取|访问)"
                 notes = [part[:500] for part in page.text if re.search(pattern, part, re.I)]
                 results.append(f"terms {status} {address}: {' | '.join(notes[:5]) or 'manual review needed'}")
         except (OSError, ValueError) as error:

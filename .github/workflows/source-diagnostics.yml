@@ -25,15 +25,3 @@ jobs:
         env:
           AUDIT_PART: ${{ matrix.part }}
 
-  translation-model:
-    if: github.event.repository.visibility == 'public'
-    runs-on: ubuntu-latest
-    timeout-minutes: 6
-    steps:
-      - name: Check the public Argos English to Chinese package
-        run: |
-          curl --fail --location --proto '=https' --max-time 90 --max-filesize 150000000 https://argos-net.com/v1/translate-en_zh-1_9.argosmodel -o /tmp/en-zh.argosmodel
-          digest=$(sha256sum /tmp/en-zh.argosmodel | cut -d ' ' -f 1)
-          echo "::notice title=Argos model SHA-256::$digest"
-          files=$(unzip -Z1 /tmp/en-zh.argosmodel | grep -E '(sentencepiece|source\.spm|target\.spm|model\.bin|metadata\.json)' | paste -sd ',' -)
-          echo "::notice title=Argos model layout::$files"

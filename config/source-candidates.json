@@ -217,7 +217,8 @@
   {
     "id": "brandstar-feed",
     "url": "https://www.brandstar.com.cn/feed",
-    "format": "rss"
+    "format": "rss",
+    "details": true
   },
   {
     "id": "brandstar-radar",
@@ -287,5 +288,23 @@
     "id": "socialbeta-campaign-feed",
     "url": "https://socialbeta.com/campaign/feed",
     "format": "rss"
+  },
+  {
+    "id": "brandstar-select-feed",
+    "url": "https://www.brandstar.com.cn/select/feed/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "brandstar-custom-select-feed",
+    "url": "https://www.brandstar.com.cn/?post_type=select&feed=rss2",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "brandstar-sitemap-direct",
+    "url": "https://www.brandstar.com.cn/wp-sitemap.xml",
+    "format": "sitemap",
+    "details": true
   }
 ]
