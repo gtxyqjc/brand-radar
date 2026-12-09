@@ -73,28 +73,28 @@
     "id": "highsnobiety",
     "url": "https://www.highsnobiety.com/feed/",
     "siteUrl": "https://www.highsnobiety.com/",
-    "termsUrl": "https://www.highsnobiety.com/terms-of-use/",
+    "termsUrl": "https://www.highsnobiety.com/en-us/pages/terms/",
     "format": "rss"
   },
   {
     "id": "sspai",
     "url": "https://sspai.com/feed",
     "siteUrl": "https://sspai.com/",
-    "termsUrl": "https://sspai.com/page/disclaimer",
+    "termsUrl": "https://sspai.com/page/agreement",
     "format": "rss"
   },
   {
     "id": "ithome",
     "url": "https://www.ithome.com/rss/",
     "siteUrl": "https://www.ithome.com/",
-    "termsUrl": "https://www.ithome.com/ithome/contact.html",
+    "termsUrl": "https://www.ithome.com/about.htm",
     "format": "rss"
   },
   {
     "id": "9to5mac",
     "url": "https://9to5mac.com/feed/",
     "siteUrl": "https://9to5mac.com/",
-    "termsUrl": "https://9to5mac.com/terms-of-use/",
+    "termsUrl": "https://9to5mac.com/about/",
     "format": "rss"
   },
   {
@@ -108,14 +108,14 @@
     "id": "theverge",
     "url": "https://www.theverge.com/rss/index.xml",
     "siteUrl": "https://www.theverge.com/",
-    "termsUrl": "https://www.voxmedia.com/legal/terms-of-use",
+    "termsUrl": "https://www.pmc.com/terms-of-use/",
     "format": "atom"
   },
   {
     "id": "macstories",
     "url": "https://www.macstories.net/feed/",
     "siteUrl": "https://www.macstories.net/",
-    "termsUrl": "https://www.macstories.net/privacy/",
+    "termsUrl": "https://www.macstories.net/terms-of-service/",
     "format": "rss"
   },
   {
@@ -128,8 +128,8 @@
   {
     "id": "gematsu",
     "url": "https://www.gematsu.com/feed",
-    "siteUrl": "https://www.gematsu.com/",
-    "termsUrl": "https://www.gematsu.com/privacy-policy",
+    "siteUrl": "https://www.gematsu.com/rss/",
+    "termsUrl": "https://www.gematsu.com/privacy",
     "format": "rss"
   },
   {
