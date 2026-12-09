@@ -1,7 +1,95 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-09T11:32:45Z",
+  "lastSuccessfulCheckAt": "2026-12-09T11:49:16Z",
   "articles": [
+    {
+      "id": "974f75f98fff9ba2009bb0e3",
+      "brandId": "sports-08",
+      "brandIds": [
+        "sports-08"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "lululemon 推出 Ventscape™ 跑步马甲，将于 12 月 8 日在中国率先上市",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/articles/lululemon-ventscape-running-vest-20261201/",
+      "publishedAt": "2026-12-01T11:54:46Z",
+      "firstSeenAt": "2026-12-09T11:49:16Z",
+      "eventDate": "2026-12-08",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "summaryZh": "活动或发售日期：2026-12-08。"
+    },
+    {
+      "id": "e9bd88697b5495e38a7ea693",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "耐克上海新乐路跑步店焕新开业，集结装备体验、专业测试与跑者社群",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/articles/nike-shanghai-xinle-road-running-store-20261201/",
+      "publishedAt": "2026-12-01T11:54:41Z",
+      "firstSeenAt": "2026-12-09T11:49:16Z",
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "上海"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：上海。",
+      "city": "上海"
+    },
+    {
+      "id": "7a98fb869a283fbe909379fb",
+      "sourceId": "brandstar-radar",
+      "sourceName": "品牌星球精选",
+      "sourceKind": "media",
+      "brandId": "coffee-01",
+      "brandIds": [
+        "coffee-01",
+        "partner-barbour"
+      ],
+      "title": "M Stand 联名 Barbour 推出宠物斗篷与格纹咖啡杯",
+      "titleZh": "M Stand × Barbour 圣诞限定宠物斗篷与格纹咖啡杯",
+      "summaryZh": "圣诞联名以 Barbour 格纹装饰咖啡杯，并推出 S、M 两种尺码的 Tartan 宠物斗篷。系列自 12 月 9 日起在中国大陆全国门店上新。",
+      "priority": "consumer",
+      "url": "https://www.brandstar.com.cn/select/11078/",
+      "references": [
+        {
+          "sourceId": "brandstar-radar",
+          "name": "品牌星球精选",
+          "url": "https://www.brandstar.com.cn/select/11078/",
+          "title": "M Stand 联名 Barbour 推出宠物斗篷与格纹咖啡杯",
+          "ingest": "editorial"
+        },
+        {
+          "sourceId": "socialbeta",
+          "name": "SocialBeta",
+          "url": "https://socialbeta.com/campaign/29194",
+          "title": "M Stand × Barbour 和「汪」一起赶时髦",
+          "ingest": "editorial"
+        }
+      ],
+      "ingest": "editorial",
+      "reviewedAt": "2026-12-09",
+      "eventDate": "2026-12-09",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:49:16Z",
+      "publishedOn": "2026-12-09",
+      "regions": [
+        "中国大陆"
+      ],
+      "category": "collab",
+      "campaignMarker": "宠物斗篷"
+    },
     {
       "id": "afd1f45069cbfff5ff706ae7",
       "brandId": "tech-01",
@@ -16,7 +104,10 @@
       "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "Apple 揭幕全新(RED)产品收集",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "3678190ae95f47b259e5d05d",
@@ -32,7 +123,10 @@
       "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "Apple 启动研究,探索利用AI促进健康",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "77c719d8ae71944c78a570eb",
@@ -48,7 +142,10 @@
       "url": "https://www.apple.com/newsroom/2026/11/apple-tv-introduces-new-sign-language-interpretation-feature/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "Apple TV 引入新的手语解释功能",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "eeeed2908f26fe4f4dffdcde",
@@ -64,7 +161,8 @@
       "url": "https://www.ithome.com/1/039/485.htm",
       "publishedAt": "2026-12-09T11:21:07Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive"
     },
     {
       "id": "6a27976ad916cebc5d72a8e9",
@@ -80,7 +178,18 @@
       "url": "https://www.ithome.com/1/039/189.htm",
       "publishedAt": "2026-12-09T07:43:15Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "consumer",
+      "references": [
+        {
+          "sourceId": "ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/039/189.htm",
+          "title": "Mophie 推出 iPhone 18 Pro 系列手机壳 Juice Pack Extreme，自带 3,800 mAh 电池",
+          "ingest": "automatic"
+        }
+      ],
+      "ingest": "automatic"
     },
     {
       "id": "b58801490867d824d1b00090",
@@ -96,7 +205,10 @@
       "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
       "publishedAt": "2026-12-08T21:01:48Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "报告: Apple ▁在机器人HomeView, 眼睛2027发射上取得进展",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "c84e60ded1206b947b9bb1db",
@@ -112,7 +224,10 @@
       "url": "https://9to5mac.com/2026/12/08/three-new-ipads-will-launch-early-next-year-heres-whats-coming/",
       "publishedAt": "2026-12-08T18:41:49Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "明年年初将推出3个新iPad,",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "ff99d82c1e6c86e07ea457f6",
@@ -128,7 +243,10 @@
       "url": "https://9to5mac.com/2026/12/07/daily-december-7-2026/",
       "publishedAt": "2026-12-07T23:03:59Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "9to5Mac日报:2026年12月7日 – iPhone 附属产品和新产品谣言",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "3b4a893f945c8a9fda2c2651",
@@ -144,7 +262,10 @@
       "url": "https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches/",
       "publishedAt": "2026-12-07T17:50:30Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "consumer",
+      "titleZh": "Apple Watch 6个受欢迎的应用程序发布会越来越聪明",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "8237ee90c9e8569642ca2642",
@@ -160,7 +281,10 @@
       "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
       "publishedAt": "2026-12-07T14:28:41Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "Apple 推出新的购买方式 iPhone \" 管理下的融资 \"",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "d1b7191afa6fefe2414e893f",
@@ -176,7 +300,10 @@
       "url": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/",
       "publishedAt": "2026-12-07T14:09:25Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "Apple ▁在2027年上半年推出八种新产品,",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "6f7c27d5c1c7f38bd50575ac",
@@ -192,7 +319,10 @@
       "url": "https://www.gematsu.com/2026/12/talaka-launches-january-21-2027",
       "publishedAt": "2026-12-09T01:29:21Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "2027年1月21日塔拉卡发射.",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "fa2c1530eaaaf2eeb01c44d7",
@@ -208,7 +338,10 @@
       "url": "https://www.gematsu.com/2026/12/action-adventure-metroidvania-game-xplorite-launches-march-18-2027-for-ps5-xbox-series-switch-and-pc",
       "publishedAt": "2026-12-09T01:22:45Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "动作冒险 Metroidvania 游戏▁Xplorite 2027年3月18日发行,为 PS5,▁Xbox 系列, Switch, 和 PC",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "34f7b7631256262e4d1f9bb4",
@@ -224,7 +357,10 @@
       "url": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15",
       "publishedAt": "2026-12-08T19:34:10Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "FlatOut 4: PS VR2发射的全无神经VR 12月15日",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "abcfa27733d6c5a3a9cd292b",
@@ -240,7 +376,10 @@
       "url": "https://www.gematsu.com/2026/12/meteora-the-race-against-spacetime-launches-in-spring-2027",
       "publishedAt": "2026-12-08T19:14:07Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive",
+      "titleZh": "METEORA: 2027年春季空间时空发射的竞赛",
+      "translationModel": "argos-en-zh-1.9"
     },
     {
       "id": "b029f643b001d9cc2fc85280",
@@ -252,7 +391,8 @@
       "url": "https://www.apple.com.cn/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive"
     },
     {
       "id": "34c4b6549162ad027a75c306",
@@ -264,7 +404,8 @@
       "url": "https://www.apple.com.cn/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive"
     },
     {
       "id": "9ebb652f4bce70a9df8c6641",
@@ -276,7 +417,21 @@
       "url": "https://www.apple.com.cn/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "consumer",
+      "references": [
+        {
+          "sourceId": "apple-cn-rss",
+          "name": "Apple 中国大陆新闻室",
+          "url": "https://www.apple.com.cn/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
+          "title": "Apple 发布配备 PROLED XDR 显示屏的突破性 MacBook Pro",
+          "ingest": "automatic"
+        }
+      ],
+      "ingest": "automatic",
+      "brandIds": [
+        "tech-01"
+      ]
     },
     {
       "id": "0cdaf1d076ac63907a9beffb",
@@ -288,7 +443,21 @@
       "url": "https://www.apple.com.cn/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "consumer",
+      "references": [
+        {
+          "sourceId": "apple-cn-rss",
+          "name": "Apple 中国大陆新闻室",
+          "url": "https://www.apple.com.cn/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/",
+          "title": "Apple 发布搭载 M6 芯片的新款 14 英寸 MacBook Pro",
+          "ingest": "automatic"
+        }
+      ],
+      "ingest": "automatic",
+      "brandIds": [
+        "tech-01"
+      ]
     },
     {
       "id": "f3eaea9541d52150864ae1f5",
@@ -300,7 +469,8 @@
       "url": "https://www.apple.com.cn/newsroom/2026/10/apple-unveils-new-imac-with-m6/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive"
     },
     {
       "id": "f1033bd196954507d17d54c4",
@@ -312,7 +482,21 @@
       "url": "https://www.apple.com.cn/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "consumer",
+      "references": [
+        {
+          "sourceId": "apple-cn-rss",
+          "name": "Apple 中国大陆新闻室",
+          "url": "https://www.apple.com.cn/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/",
+          "title": "iPhone Duo 在全球 Apple Store 零售店正式发售",
+          "ingest": "automatic"
+        }
+      ],
+      "ingest": "automatic",
+      "brandIds": [
+        "tech-01"
+      ]
     },
     {
       "id": "98d1598760ce9bd958f20ba4",
@@ -324,7 +508,21 @@
       "url": "https://www.apple.com.cn/newsroom/2026/10/bunyamin-aydins-new-collection-from-earth-to-sky-soars-with-ipad-pro/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "consumer",
+      "references": [
+        {
+          "sourceId": "apple-cn-rss",
+          "name": "Apple 中国大陆新闻室",
+          "url": "https://www.apple.com.cn/newsroom/2026/10/bunyamin-aydins-new-collection-from-earth-to-sky-soars-with-ipad-pro/",
+          "title": "Bünyamin Aydın 携 iPad Pro 推出全新时装系列“From Earth to Sky”",
+          "ingest": "automatic"
+        }
+      ],
+      "ingest": "automatic",
+      "brandIds": [
+        "tech-01"
+      ]
     },
     {
       "id": "7eaf34cf4e045c7d8197e242",
@@ -336,39 +534,45 @@
       "url": "https://www.apple.com.cn/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/",
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
-      "eventDate": null
+      "eventDate": null,
+      "priority": "archive"
     }
   ],
   "checks": {
     "apple-cn-rss": {
-      "checkedAt": "2026-12-09T11:32:45Z",
+      "checkedAt": "2026-12-09T11:49:16Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-09T11:32:45Z",
-      "matched": 8
-    },
-    "apple-global-rss": {
-      "checkedAt": "2026-12-09T11:32:45Z",
-      "status": "success",
-      "lastSuccessAt": "2026-12-09T11:32:45Z",
-      "matched": 8
+      "lastSuccessAt": "2026-12-09T11:49:16Z",
+      "matched": 4,
+      "brandIds": [
+        "tech-01"
+      ]
     },
     "ithome": {
-      "checkedAt": "2026-12-09T11:32:45Z",
+      "checkedAt": "2026-12-09T11:49:16Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-09T11:32:45Z",
-      "matched": 2
+      "lastSuccessAt": "2026-12-09T11:49:16Z",
+      "matched": 1,
+      "brandIds": [
+        "tech-01"
+      ]
     },
-    "9to5mac": {
-      "checkedAt": "2026-12-09T11:32:45Z",
+    "brandstar-editorial": {
+      "checkedAt": "2026-12-09T11:49:16Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-09T11:32:45Z",
-      "matched": 6
+      "lastSuccessAt": "2026-12-09T11:49:16Z",
+      "matched": 2,
+      "brandIds": [
+        "sports-01",
+        "sports-08"
+      ]
     },
-    "gematsu": {
-      "checkedAt": "2026-12-09T11:32:45Z",
+    "brandstar-curation": {
+      "checkedAt": "2026-12-09T11:49:16Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-09T11:32:45Z",
-      "matched": 4
+      "lastSuccessAt": "2026-12-09T11:49:16Z",
+      "matched": 0,
+      "brandIds": []
     }
   }
 }
