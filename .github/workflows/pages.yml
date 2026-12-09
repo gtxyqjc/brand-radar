@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: '17 * * * *'
   workflow_dispatch:
+    inputs:
+      backfill:
+        description: 'Review up to 30 days of available items and approved archives'
+        type: boolean
+        default: false
 
 concurrency:
   group: brand-radar-pages
@@ -36,8 +41,14 @@ jobs:
       - run: npm ci
       - run: npm test
       - name: Run verified feed collection
+        env:
+          BACKFILL: ${{ inputs.backfill }}
         run: |
-          python3 scripts/collect.py
+          if [ "$BACKFILL" = true ]; then
+            python3 scripts/collect.py --backfill-days 30
+          else
+            python3 scripts/collect.py
+          fi
           python3 - <<'PY'
           import json
           with open('public/data/snapshot.json') as file:

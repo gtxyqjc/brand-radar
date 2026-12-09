@@ -5,7 +5,9 @@
     "name": "Apple 中国大陆新闻室",
     "url": "https://www.apple.com.cn/newsroom/rss-feed.rss",
     "siteUrl": "https://www.apple.com.cn/newsroom/",
-    "allowedHosts": ["www.apple.com.cn"],
+    "allowedHosts": [
+      "www.apple.com.cn"
+    ],
     "format": "atom",
     "status": "verified_auto",
     "verifiedAt": "2026-12-09",
@@ -15,16 +17,95 @@
       "https://www.apple.com.cn/legal/internet-services/terms/site.html",
       "https://github.com/gtxyqjc/brand-radar/actions/runs/48286913459"
     ],
-    "note": "官网公开订阅源。仅索引标题、原文链接和日期元数据。源未提供的发布时间保持未知。"
+    "note": "官网公开订阅源。仅索引标题、原文链接和日期元数据。源未提供的发布时间保持未知。",
+    "kind": "official"
   },
   {
     "id": "apple-global-rss",
     "brandId": "tech-01",
     "name": "Apple 全球新闻室",
-    "url": "https://www.apple.com/newsroom/",
+    "url": "https://www.apple.com/newsroom/rss-feed.rss",
     "siteUrl": "https://www.apple.com/newsroom/",
-    "status": "verified_link",
-    "note": "已核验官方入口。当前自动采集优先使用中国大陆版，减少同条资讯重复。"
+    "status": "verified_auto",
+    "note": "官网公开订阅源，补充全球动态。与中国大陆新闻室原文路径相同的条目合并，优先保留中国大陆版。",
+    "kind": "official",
+    "allowedHosts": [
+      "www.apple.com"
+    ],
+    "format": "atom",
+    "verifiedAt": "2026-12-09",
+    "verificationEvidence": [
+      "https://www.apple.com/newsroom/",
+      "https://www.apple.com/robots.txt",
+      "https://www.apple.com/legal/internet-services/terms/site.html",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/48290661221"
+    ]
+  },
+  {
+    "id": "ithome",
+    "name": "IT之家",
+    "url": "https://www.ithome.com/rss/",
+    "siteUrl": "https://www.ithome.com/",
+    "kind": "media",
+    "allowedHosts": [
+      "www.ithome.com"
+    ],
+    "format": "rss",
+    "status": "verified_auto",
+    "verifiedAt": "2026-12-09",
+    "verificationEvidence": [
+      "https://www.ithome.com/",
+      "https://www.ithome.com/about.htm",
+      "https://www.ithome.com/robots.txt",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/48290661221"
+    ],
+    "note": "出版方主动提供的公开 RSS，robots 允许订阅访问；仅索引相关标题、官方时间字段与原文链接。"
+  },
+  {
+    "id": "9to5mac",
+    "name": "9to5Mac",
+    "url": "https://9to5mac.com/feed/",
+    "siteUrl": "https://9to5mac.com/",
+    "kind": "media",
+    "allowedHosts": [
+      "9to5mac.com"
+    ],
+    "format": "rss",
+    "status": "verified_auto",
+    "verifiedAt": "2026-12-09",
+    "verificationEvidence": [
+      "https://9to5mac.com/",
+      "https://9to5mac.com/about/",
+      "https://9to5mac.com/robots.txt",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/48290661221"
+    ],
+    "note": "出版方主动提供的公开 RSS，robots 允许订阅访问；仅索引相关标题、官方时间字段与原文链接。"
+  },
+  {
+    "id": "gematsu",
+    "name": "Gematsu",
+    "url": "https://www.gematsu.com/feed",
+    "siteUrl": "https://www.gematsu.com/",
+    "kind": "media",
+    "allowedHosts": [
+      "www.gematsu.com"
+    ],
+    "format": "rss",
+    "status": "verified_auto",
+    "verifiedAt": "2026-12-09",
+    "verificationEvidence": [
+      "https://www.gematsu.com/",
+      "https://www.gematsu.com/privacy",
+      "https://www.gematsu.com/robots.txt",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/48290661221"
+    ],
+    "note": "出版方主动提供的公开 RSS，robots 允许订阅访问；仅索引相关标题、官方时间字段与原文链接。",
+    "brandAliases": {
+      "tech-06": [
+        "PlayStation",
+        "PlayStation 5"
+      ]
+    }
   },
   {
     "id": "sony-playstation-blog",
@@ -33,7 +114,8 @@
     "url": "https://blog.playstation.com/",
     "siteUrl": "https://blog.playstation.com/",
     "status": "verified_link",
-    "note": "已核验官方入口。网站条款限制自动访问和转载，仅提供官方链接。"
+    "note": "已核验官方入口。网站条款限制自动访问和转载，仅提供官方链接。",
+    "kind": "official"
   },
   {
     "id": "lego-news",
@@ -41,6 +123,83 @@
     "name": "LEGO 全球新闻公告候选",
     "url": "https://www.lego.com/en-us/aboutus/news",
     "status": "unavailable",
-    "note": "候选地址在采集环境返回 404，待核验新的官方入口。"
+    "note": "两个候选公告地址在 runner 返回 404；提供已核验的品牌官方入口。",
+    "kind": "official",
+    "siteUrl": "https://www.lego.com/en-us/aboutus"
+  },
+  {
+    "id": "sspai",
+    "name": "少数派",
+    "url": "https://sspai.com/",
+    "siteUrl": "https://sspai.com/",
+    "status": "verified_link",
+    "note": "公开 RSS 可解析；使用协议限制自动工具访问，保留媒体入口。",
+    "kind": "media"
+  },
+  {
+    "id": "hypebeast",
+    "name": "Hypebeast",
+    "url": "https://hypebeast.com/",
+    "siteUrl": "https://hypebeast.com/",
+    "status": "verified_link",
+    "note": "RSS 可解析；使用条款限制自动采集。",
+    "kind": "media"
+  },
+  {
+    "id": "highsnobiety",
+    "name": "Highsnobiety",
+    "url": "https://www.highsnobiety.com/",
+    "siteUrl": "https://www.highsnobiety.com/",
+    "status": "verified_link",
+    "note": "RSS 可解析；使用条款明确限制自动抓取。",
+    "kind": "media"
+  },
+  {
+    "id": "macstories",
+    "name": "MacStories",
+    "url": "https://www.macstories.net/",
+    "siteUrl": "https://www.macstories.net/",
+    "status": "verified_link",
+    "note": "RSS 可解析；条款限制文本与数据挖掘，待明确聚合范围。",
+    "kind": "media"
+  },
+  {
+    "id": "theverge",
+    "name": "The Verge",
+    "url": "https://www.theverge.com/",
+    "siteUrl": "https://www.theverge.com/",
+    "status": "verified_link",
+    "note": "Atom 可解析；出版方订阅条款对二次使用有附加条件，暂仅提供媒体入口。",
+    "kind": "media"
+  },
+  {
+    "id": "nike-news",
+    "name": "Nike Newsroom",
+    "url": "https://about.nike.com/en/newsroom",
+    "siteUrl": "https://about.nike.com/en/newsroom",
+    "status": "verified_link",
+    "note": "公告列表可访问；当前 HTML 未提取到稳定的公告入口且权限待核验。",
+    "kind": "official",
+    "brandId": "sports-01"
+  },
+  {
+    "id": "dji-news",
+    "name": "DJI Newsroom",
+    "url": "https://www.dji.com/newsroom",
+    "siteUrl": "https://www.dji.com/newsroom",
+    "status": "verified_link",
+    "note": "新闻室可访问；中国区公告列表与采集许可尚未核验。",
+    "kind": "official",
+    "brandId": "tech-08"
+  },
+  {
+    "id": "starbucks-cn",
+    "name": "星巴克中国",
+    "url": "https://www.starbucks.com.cn/",
+    "siteUrl": "https://www.starbucks.com.cn/",
+    "status": "unavailable",
+    "note": "官网可访问；公告域的 robots 请求超时/403，保留中国官网入口。",
+    "kind": "official",
+    "brandId": "coffee-02"
   }
 ]

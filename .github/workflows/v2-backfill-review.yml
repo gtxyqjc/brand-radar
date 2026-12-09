@@ -1,0 +1,39 @@
+name: Validate V2 backfill
+on:
+  push:
+    branches: [brand-radar-v2]
+    paths: ['.github/workflows/v2-backfill-review.yml', 'config/sources.json']
+
+permissions:
+  contents: write
+
+jobs:
+  backfill:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/collect.py --backfill-days 30
+      - name: Record the measured source and article counts
+        run: |
+          python3 - <<'PY'
+          import collections, json
+          from datetime import datetime, timedelta, timezone
+          with open('public/data/snapshot.json') as file:
+              result = json.load(file)
+          cutoff = datetime.now(timezone.utc) - timedelta(days=30)
+          known = sum(bool(item['publishedAt'] and datetime.fromisoformat(item['publishedAt']) >= cutoff) for item in result['articles'])
+          print(f"::notice title=V2 backfill::{len(result['articles'])} total; {known} dated within 30 days; {collections.Counter(item['sourceId'] for item in result['articles'])}")
+          for source, check in result['checks'].items():
+              print(f"::notice title={source}::{check['status']}; matched={check.get('matched')}; error={check.get('error')}")
+          PY
+      - name: Preserve the validation snapshot on a non-deploying branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --quiet -- public/data/snapshot.json; then
+            git add public/data/snapshot.json
+            git commit -m 'Save the V2 backfill validation snapshot'
+          fi
+          git push origin HEAD:refs/heads/v2-backfill-review
