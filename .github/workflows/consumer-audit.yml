@@ -1,0 +1,34 @@
+name: Validate lifestyle source candidates
+on:
+  workflow_dispatch:
+  push:
+    branches: [consumer-edition]
+    paths: [config/consumer-audit.json, scripts/diagnose.py, scripts/audit_consumer_cases.py, .github/workflows/consumer-audit.yml]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/diagnose.py
+        env:
+          AUDIT_PART: ${{ matrix.part }}
+          AUDIT_CONFIG: config/consumer-audit.json
+  case-discovery:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 scripts/audit_consumer_cases.py

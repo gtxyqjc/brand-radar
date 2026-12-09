@@ -140,7 +140,8 @@ def inspect(candidate):
 
 
 def main():
-    candidates = json.loads((ROOT / "config/source-candidates.json").read_text())
+    candidate_path = os.environ.get("AUDIT_CONFIG", "config/source-candidates.json")
+    candidates = json.loads((ROOT / candidate_path).read_text())
     part = int(os.environ.get("AUDIT_PART", "0"))
     candidates = candidates[part * 8:(part + 1) * 8]
     summary = []
