@@ -1,5 +1,5 @@
 import { useState, type ReactNode } from 'react'
-import { ArrowRight, ArrowUpRight, Bookmark, CalendarDays, LayoutGrid, List, MapPin } from 'lucide-react'
+import { ArrowRight, ArrowUpRight, Bookmark, CalendarDays, ChevronLeft, ChevronRight, LayoutGrid, List, MapPin } from 'lucide-react'
 import { Button } from './components/button'
 import { articleBrands, brandsById, dateLabel, httpsLink, sourceLabel, type Article, typeLabel, types } from './data'
 
@@ -42,6 +42,7 @@ function DeskHeading({ title, href, label }: { title: string; href?: string; lab
 export function EditorialHome({ articles, following, saved, onSave, view, setView, followAction }: Props) {
   const [followingOnly, setFollowingOnly] = useState(false)
   const [category, setCategory] = useState('')
+  const [focusIndex, setFocusIndex] = useState(0)
   const today = todayInShanghai()
   const followed = new Set(following)
   const personal = articles.filter(article => articleBrands(article).some(id => followed.has(id)))
@@ -49,15 +50,21 @@ export function EditorialHome({ articles, following, saved, onSave, view, setVie
   const visible = edition.filter(article => !category || article.category === category)
     .sort((a, b) => (b.publishedAt ?? '').localeCompare(a.publishedAt ?? '') || b.firstSeenAt.localeCompare(a.firstSeenAt))
   const todayArticles = visible.filter(article => article.publishedAt && shanghaiDay(article.publishedAt) === today)
-  const lead = todayArticles[0] ?? visible[0]
-  const highlights = edition.filter(article => article.category === 'collab' && article.id !== lead?.id).slice(0, 3)
-  const releases = edition.filter(article => (article.category === 'launch' || article.category === 'limited') && article.id !== lead?.id).slice(0, 3)
-  const local = edition.filter(article => article.category === 'event' && article.city && article.id !== lead?.id).slice(0, 3)
+  const todayIds = new Set(todayArticles.map(article => article.id))
+  const focusStories = [...todayArticles, ...visible.filter(article => !todayIds.has(article.id))].slice(0, 5)
+  const index = Math.min(focusIndex, Math.max(0, focusStories.length - 1))
+  const lead = focusStories[index]
+  const initialLead = focusStories[0]
+  const changeScope = (next: boolean) => { setFollowingOnly(next); setFocusIndex(0) }
+  const changeCategory = (next: string) => { setCategory(next); setFocusIndex(0) }
+  const highlights = edition.filter(article => article.category === 'collab' && article.id !== initialLead?.id).slice(0, 3)
+  const releases = edition.filter(article => (article.category === 'launch' || article.category === 'limited') && article.id !== initialLead?.id).slice(0, 3)
+  const local = edition.filter(article => article.category === 'event' && article.city && article.id !== initialLead?.id).slice(0, 3)
   const upcoming = edition.filter(article => article.eventDate && article.eventDate >= today)
     .sort((a, b) => a.eventDate!.localeCompare(b.eventDate!)).slice(0, 3)
   const recentBrands = [...new Set(personal.flatMap(articleBrands).filter(id => followed.has(id)))].slice(0, 4)
   const archive = '#news?' + new URLSearchParams({ ...(followingOnly ? { following: '1' } : {}), ...(category ? { category } : {}) })
-  const stream = (view === 'magazine' ? visible.filter(article => article.id !== lead?.id) : visible).slice(0, 14)
+  const stream = (view === 'magazine' ? visible.filter(article => article.id !== initialLead?.id) : visible).slice(0, 14)
 
   return <div className="editorial">
     <div className="editorial-masthead">
@@ -69,20 +76,27 @@ export function EditorialHome({ articles, following, saved, onSave, view, setVie
     </div>
     <div className="editorial-toolbar">
       <div className="edition-picker" role="group" aria-label="首页资讯范围">
-        <button aria-pressed={!followingOnly} onClick={() => setFollowingOnly(false)}>全部资讯</button>
-        <button aria-pressed={followingOnly} onClick={() => setFollowingOnly(true)}>我的关注</button>
+        <button aria-pressed={!followingOnly} onClick={() => changeScope(false)}>全部资讯</button>
+        <button aria-pressed={followingOnly} onClick={() => changeScope(true)}>我的关注</button>
       </div>
       <div className="edition-categories" role="group" aria-label="资讯分类">
-        {[{ id: '', label: '所有分类' }, ...types].map(item => <button key={item.id} aria-pressed={category === item.id} onClick={() => setCategory(item.id)}>{item.label}</button>)}
+        {[{ id: '', label: '所有分类' }, ...types].map(item => <button key={item.id} aria-pressed={category === item.id} onClick={() => changeCategory(item.id)}>{item.label}</button>)}
       </div>
     </div>
     <div className={`newsdesk ${view}`}>
       {view === 'magazine' && lead && <section className="desk-feature" aria-label="重点资讯">
-        <DeskHeading title={todayArticles.length ? '今日重点' : '焦点资讯'} />
+        <div className="desk-heading">
+          <h2>重点资讯</h2>
+          {focusStories.length > 1 && <div className="desk-pagination" role="group" aria-label="重点资讯翻页">
+            <Button variant="ghost" size="icon" aria-label="上一条重点" disabled={index === 0} onClick={() => setFocusIndex(index - 1)}><ChevronLeft size={16} /></Button>
+            <span aria-live="polite" aria-atomic="true">{index + 1} / {focusStories.length}</span>
+            <Button variant="ghost" size="icon" aria-label="下一条重点" disabled={index === focusStories.length - 1} onClick={() => setFocusIndex(index + 1)}><ChevronRight size={16} /></Button>
+          </div>}
+        </div>
         <article className={lead.imageUrl ? 'lead-story with-image' : 'lead-story'}>
           {lead.imageUrl && httpsLink(lead.imageUrl) && <img src={lead.imageUrl} alt={lead.imageAlt ?? ''} />}
-          <div className="lead-copy">
-            <div className="lead-label"><span />{typeLabel(lead.category)}<Save article={lead} saved={saved} onSave={onSave} /></div>
+          <div className="lead-copy" aria-live="polite">
+            <div className="lead-label"><span />{todayIds.has(lead.id) ? '今日重点' : '焦点'} · {typeLabel(lead.category)}<Save article={lead} saved={saved} onSave={onSave} /></div>
             <h3><Headline article={lead} /></h3>
             <Source article={lead} />
             <a className="lead-original" href={httpsLink(lead.url)} target="_blank" rel="noreferrer">阅读原文 <ArrowUpRight size={15} /></a>
@@ -108,7 +122,7 @@ export function EditorialHome({ articles, following, saved, onSave, view, setVie
           <Save article={article} saved={saved} onSave={onSave} />
         </article>)}</div> : <div className="desk-empty">
           {!visible.length ? (followingOnly ? '关注的品牌暂无匹配资讯' : '暂无匹配资讯') : '更多动态将在这里更新'}
-          {followingOnly && !visible.length && <button onClick={() => setFollowingOnly(false)}>查看全部资讯 <ArrowRight size={14} /></button>}
+          {followingOnly && !visible.length && <button onClick={() => changeScope(false)}>查看全部资讯 <ArrowRight size={14} /></button>}
         </div>}
       </section>
       <aside className="desk-side" aria-label="关注、发售与分类">
