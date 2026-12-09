@@ -1,0 +1,92 @@
+name: Collect and publish Brand Radar
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: brand-radar-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  prepare:
+    if: ${{ github.event.repository.visibility == 'public' && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    permissions:
+      contents: write
+    outputs:
+      snapshot: ${{ steps.snapshot.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm test
+      - name: Run verified feed collection
+        if: github.event_name != 'push'
+        run: python3 scripts/collect.py
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - name: Persist updated archive and source checks
+        if: github.event_name != 'push'
+        run: |
+          if ! git diff --quiet -- public/data/snapshot.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add public/data/snapshot.json
+            git commit -m 'Update Brand Radar archive'
+            git push origin HEAD:main
+          fi
+      - id: snapshot
+        run: echo "sha=$(sha256sum dist/data/snapshot.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - id: deployment
+        uses: actions/deploy-pages@v4
+      - name: Verify public site and current snapshot
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          SNAPSHOT_SHA: ${{ needs.prepare.outputs.snapshot }}
+        run: |
+          set -euo pipefail
+          endpoint="${PAGE_URL%/}"
+          curl --fail --silent --show-error --retry 5 --max-time 20 "$endpoint/" -o /tmp/brand-radar-index
+          grep -q 'id="root"' /tmp/brand-radar-index
+          for attempt in {1..8}; do
+            if curl --fail --silent --show-error --max-time 20 "$endpoint/data/snapshot.json?sha=$SNAPSHOT_SHA" -o /tmp/brand-radar-snapshot &&
+               echo "$SNAPSHOT_SHA  /tmp/brand-radar-snapshot" | sha256sum --check --status; then
+              exit 0
+            fi
+            sleep 5
+          done
+          echo 'Public Pages snapshot does not match the deployment artifact.' >&2
+          exit 1

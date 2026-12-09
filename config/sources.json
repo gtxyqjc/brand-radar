@@ -1,0 +1,31 @@
+[
+  {
+    "id": "apple-cn-rss",
+    "brandId": "tech-01",
+    "name": "Apple 中国大陆 Newsroom RSS",
+    "url": "https://www.apple.com.cn/newsroom/rss-feed.rss",
+    "allowedHosts": ["www.apple.com.cn"],
+    "format": "rss",
+    "status": "unavailable",
+    "note": "云环境出口拒绝连接，待核验官方归属、内容与自动访问许可。"
+  },
+  {
+    "id": "apple-global-rss",
+    "brandId": "tech-01",
+    "name": "Apple 全球 Newsroom RSS",
+    "url": "https://www.apple.com/newsroom/rss-feed.rss",
+    "allowedHosts": ["www.apple.com"],
+    "format": "rss",
+    "status": "unavailable",
+    "note": "云环境出口拒绝连接，待核验官方归属、内容与自动访问许可。"
+  },
+  {
+    "id": "lego-news",
+    "brandId": "toys-04",
+    "name": "LEGO 全球新闻公告",
+    "url": "https://www.lego.com/en-us/aboutus/news",
+    "allowedHosts": ["www.lego.com"],
+    "status": "unavailable",
+    "note": "云环境出口拒绝连接，待核验官方入口。"
+  }
+]

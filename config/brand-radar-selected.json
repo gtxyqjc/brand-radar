@@ -1,0 +1,2379 @@
+{
+  "schema_version": "1.0",
+  "project": "Brand Radar",
+  "description": "用户选中的候选品牌配置；来源仍待核验。",
+  "default_keywords": [
+    "联名",
+    "新品",
+    "限定",
+    "限量",
+    "发售",
+    "快闪",
+    "周边",
+    "活动",
+    "展览",
+    "合作",
+    "预售",
+    "补货公告",
+    "collaboration",
+    "limited edition",
+    "pop-up",
+    "release"
+  ],
+  "source_policy": {
+    "paid_services_allowed": false,
+    "live_inventory": false,
+    "require_verified_source_url": true,
+    "only_collect_permitted_public_sources": true,
+    "restricted_sources": "link_only_if_verified; no bypass",
+    "unknown_source": "pending; never fabricate URL or events"
+  },
+  "categories": [
+    {
+      "id": "coffee",
+      "name": "咖啡与茶饮",
+      "count": 11
+    },
+    {
+      "id": "food",
+      "name": "餐饮与食品",
+      "count": 6
+    },
+    {
+      "id": "fashion",
+      "name": "服饰与潮流",
+      "count": 4
+    },
+    {
+      "id": "sports",
+      "name": "运动与户外",
+      "count": 9
+    },
+    {
+      "id": "toys",
+      "name": "潮玩与收藏",
+      "count": 4
+    },
+    {
+      "id": "ip",
+      "name": "IP与内容官方渠道",
+      "count": 6
+    },
+    {
+      "id": "lifestyle",
+      "name": "生活方式与家居",
+      "count": 3
+    },
+    {
+      "id": "pets",
+      "name": "宠物与宠物生活",
+      "count": 2
+    },
+    {
+      "id": "beauty",
+      "name": "香氛与美妆",
+      "count": 5
+    },
+    {
+      "id": "tech",
+      "name": "数码与设计硬件",
+      "count": 4
+    },
+    {
+      "id": "venues",
+      "name": "上海商业体与活动场地",
+      "count": 7
+    }
+  ],
+  "brands": [
+    {
+      "id": "coffee-01",
+      "name": "M Stand",
+      "aliases": [
+        "MStand"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-02",
+      "name": "星巴克",
+      "aliases": [
+        "Starbucks"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-03",
+      "name": "瑞幸咖啡",
+      "aliases": [
+        "Luckin Coffee"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-04",
+      "name": "Manner Coffee",
+      "aliases": [
+        "Manner"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-05",
+      "name": "Blue Bottle Coffee",
+      "aliases": [
+        "蓝瓶咖啡"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-06",
+      "name": "% Arabica",
+      "aliases": [
+        "Arabica"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-08",
+      "name": "Peet’s Coffee",
+      "aliases": [
+        "皮爷咖啡"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-09",
+      "name": "Tims 天好咖啡",
+      "aliases": [
+        "Tim Hortons"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-11",
+      "name": "喜茶",
+      "aliases": [
+        "HEYTEA"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-12",
+      "name": "奈雪的茶",
+      "aliases": [
+        "NAYUKI"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "coffee-13",
+      "name": "霸王茶姬",
+      "aliases": [
+        "CHAGEE"
+      ],
+      "category_id": "coffee",
+      "category": "咖啡与茶饮",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "food-01",
+      "name": "麦当劳",
+      "aliases": [
+        "McDonald's"
+      ],
+      "category_id": "food",
+      "category": "餐饮与食品",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "food-02",
+      "name": "肯德基",
+      "aliases": [
+        "KFC"
+      ],
+      "category_id": "food",
+      "category": "餐饮与食品",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "food-03",
+      "name": "必胜客",
+      "aliases": [
+        "Pizza Hut"
+      ],
+      "category_id": "food",
+      "category": "餐饮与食品",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "food-04",
+      "name": "Shake Shack",
+      "aliases": [],
+      "category_id": "food",
+      "category": "餐饮与食品",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "food-06",
+      "name": "达美乐",
+      "aliases": [
+        "Domino's Pizza"
+      ],
+      "category_id": "food",
+      "category": "餐饮与食品",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "food-09",
+      "name": "乐事",
+      "aliases": [
+        "Lay's"
+      ],
+      "category_id": "food",
+      "category": "餐饮与食品",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "fashion-01",
+      "name": "优衣库",
+      "aliases": [
+        "UNIQLO"
+      ],
+      "category_id": "fashion",
+      "category": "服饰与潮流",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "fashion-05",
+      "name": "MUJI 无印良品",
+      "aliases": [
+        "MUJI"
+      ],
+      "category_id": "fashion",
+      "category": "服饰与潮流",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "fashion-06",
+      "name": "COS",
+      "aliases": [],
+      "category_id": "fashion",
+      "category": "服饰与潮流",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "fashion-11",
+      "name": "BEAMS",
+      "aliases": [],
+      "category_id": "fashion",
+      "category": "服饰与潮流",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-01",
+      "name": "Nike",
+      "aliases": [
+        "耐克"
+      ],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-02",
+      "name": "adidas",
+      "aliases": [
+        "阿迪达斯"
+      ],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-04",
+      "name": "ASICS",
+      "aliases": [
+        "亚瑟士"
+      ],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-05",
+      "name": "Salomon",
+      "aliases": [
+        "萨洛蒙"
+      ],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-06",
+      "name": "On",
+      "aliases": [
+        "昂跑"
+      ],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-07",
+      "name": "HOKA",
+      "aliases": [
+        "霍卡"
+      ],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-08",
+      "name": "lululemon",
+      "aliases": [],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-10",
+      "name": "ARC’TERYX",
+      "aliases": [
+        "始祖鸟"
+      ],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "sports-11",
+      "name": "Patagonia",
+      "aliases": [
+        "巴塔哥尼亚"
+      ],
+      "category_id": "sports",
+      "category": "运动与户外",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "toys-01",
+      "name": "泡泡玛特",
+      "aliases": [
+        "POP MART"
+      ],
+      "category_id": "toys",
+      "category": "潮玩与收藏",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "toys-03",
+      "name": "TOP TOY",
+      "aliases": [],
+      "category_id": "toys",
+      "category": "潮玩与收藏",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "toys-04",
+      "name": "LEGO 乐高",
+      "aliases": [
+        "LEGO"
+      ],
+      "category_id": "toys",
+      "category": "潮玩与收藏",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "toys-12",
+      "name": "Jellycat",
+      "aliases": [],
+      "category_id": "toys",
+      "category": "潮玩与收藏",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ip-01",
+      "name": "三丽鸥",
+      "aliases": [
+        "Sanrio"
+      ],
+      "category_id": "ip",
+      "category": "IP与内容官方渠道",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ip-02",
+      "name": "迪士尼",
+      "aliases": [
+        "Disney"
+      ],
+      "category_id": "ip",
+      "category": "IP与内容官方渠道",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ip-04",
+      "name": "吉卜力工作室",
+      "aliases": [
+        "Studio Ghibli"
+      ],
+      "category_id": "ip",
+      "category": "IP与内容官方渠道",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ip-08",
+      "name": "哆啦A梦",
+      "aliases": [
+        "Doraemon"
+      ],
+      "category_id": "ip",
+      "category": "IP与内容官方渠道",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ip-09",
+      "name": "漫威",
+      "aliases": [
+        "Marvel"
+      ],
+      "category_id": "ip",
+      "category": "IP与内容官方渠道",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ip-10",
+      "name": "哈利·波特",
+      "aliases": [
+        "Harry Potter"
+      ],
+      "category_id": "ip",
+      "category": "IP与内容官方渠道",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "lifestyle-01",
+      "name": "名创优品",
+      "aliases": [
+        "MINISO"
+      ],
+      "category_id": "lifestyle",
+      "category": "生活方式与家居",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "lifestyle-04",
+      "name": "niko and ...",
+      "aliases": [
+        "niko and"
+      ],
+      "category_id": "lifestyle",
+      "category": "生活方式与家居",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "lifestyle-09",
+      "name": "野兽派",
+      "aliases": [
+        "THE BEAST"
+      ],
+      "category_id": "lifestyle",
+      "category": "生活方式与家居",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "pets-01",
+      "name": "BOUBOUR",
+      "aliases": [
+        "boubour"
+      ],
+      "category_id": "pets",
+      "category": "宠物与宠物生活",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "pets-02",
+      "name": "pidan",
+      "aliases": [
+        "彼诞"
+      ],
+      "category_id": "pets",
+      "category": "宠物与宠物生活",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "beauty-01",
+      "name": "Aesop",
+      "aliases": [
+        "伊索"
+      ],
+      "category_id": "beauty",
+      "category": "香氛与美妆",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "beauty-02",
+      "name": "Diptyque",
+      "aliases": [
+        "蒂普提克"
+      ],
+      "category_id": "beauty",
+      "category": "香氛与美妆",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "beauty-03",
+      "name": "Jo Malone London",
+      "aliases": [
+        "祖玛珑"
+      ],
+      "category_id": "beauty",
+      "category": "香氛与美妆",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "beauty-04",
+      "name": "Le Labo",
+      "aliases": [],
+      "category_id": "beauty",
+      "category": "香氛与美妆",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "beauty-05",
+      "name": "BYREDO",
+      "aliases": [
+        "柏芮朵"
+      ],
+      "category_id": "beauty",
+      "category": "香氛与美妆",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tech-01",
+      "name": "Apple",
+      "aliases": [
+        "苹果"
+      ],
+      "category_id": "tech",
+      "category": "数码与设计硬件",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tech-06",
+      "name": "Sony",
+      "aliases": [
+        "索尼"
+      ],
+      "category_id": "tech",
+      "category": "数码与设计硬件",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tech-08",
+      "name": "DJI",
+      "aliases": [
+        "大疆"
+      ],
+      "category_id": "tech",
+      "category": "数码与设计硬件",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "tech-09",
+      "name": "ROG",
+      "aliases": [
+        "玩家国度"
+      ],
+      "category_id": "tech",
+      "category": "数码与设计硬件",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "官方网站/新闻公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微博",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方产品发布页",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "venues-01",
+      "name": "上海静安嘉里中心",
+      "aliases": [
+        "Jing An Kerry Centre"
+      ],
+      "category_id": "venues",
+      "category": "上海商业体与活动场地",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "商场官网/活动公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "venues-02",
+      "name": "上海兴业太古汇",
+      "aliases": [
+        "HKRI Taikoo Hui"
+      ],
+      "category_id": "venues",
+      "category": "上海商业体与活动场地",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "商场官网/活动公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "venues-03",
+      "name": "上海前滩太古里",
+      "aliases": [
+        "Taikoo Li Qiantan"
+      ],
+      "category_id": "venues",
+      "category": "上海商业体与活动场地",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "商场官网/活动公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "venues-04",
+      "name": "上海新天地",
+      "aliases": [
+        "Xintiandi"
+      ],
+      "category_id": "venues",
+      "category": "上海商业体与活动场地",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "商场官网/活动公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "venues-05",
+      "name": "上海TX淮海",
+      "aliases": [
+        "TX Huaihai"
+      ],
+      "category_id": "venues",
+      "category": "上海商业体与活动场地",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "商场官网/活动公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "venues-06",
+      "name": "上海环贸iapm",
+      "aliases": [
+        "iapm"
+      ],
+      "category_id": "venues",
+      "category": "上海商业体与活动场地",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "商场官网/活动公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    },
+    {
+      "id": "venues-08",
+      "name": "上海静安大悦城",
+      "aliases": [
+        "Joy City"
+      ],
+      "category_id": "venues",
+      "category": "上海商业体与活动场地",
+      "enabled": true,
+      "market_priority": [
+        "中国大陆",
+        "上海"
+      ],
+      "source_status": "unverified",
+      "source_candidates": [
+        {
+          "type_hint": "商场官网/活动公告",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方微信公众号",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        },
+        {
+          "type_hint": "官方小红书",
+          "url": null,
+          "verification_status": "pending",
+          "collection_mode": "pending"
+        }
+      ]
+    }
+  ]
+}
