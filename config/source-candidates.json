@@ -174,7 +174,8 @@
     "url": "https://socialbeta.com/",
     "format": "html",
     "linkPattern": "/campaign/\\d+",
-    "details": true
+    "details": true,
+    "termsUrl": "https://socialbeta.com/about/user"
   },
   {
     "id": "socialbeta-case",
@@ -198,7 +199,8 @@
     "url": "https://www.brandstar.com.cn/",
     "format": "html",
     "linkPattern": "/select/\\d+",
-    "details": true
+    "details": true,
+    "termsUrl": "https://www.brandstar.com.cn/about/"
   },
   {
     "id": "brandstar-case",
@@ -252,7 +254,8 @@
     "url": "https://popbee.com/",
     "format": "html",
     "linkPattern": "/fashion/",
-    "details": true
+    "details": true,
+    "termsUrl": "https://popbee.com/terms"
   },
   {
     "id": "popbee-feed",
@@ -265,5 +268,24 @@
     "format": "html",
     "linkPattern": "/blog/",
     "details": true
+  },
+  {
+    "id": "brandstar-radar-feed",
+    "url": "https://radar.brandstar.com.cn/feed/",
+    "format": "rss",
+    "details": true,
+    "termsUrl": "https://www.brandstar.com.cn/about/"
+  },
+  {
+    "id": "brandstar-about",
+    "url": "https://www.brandstar.com.cn/about/",
+    "format": "html",
+    "linkPattern": "/about/",
+    "details": true
+  },
+  {
+    "id": "socialbeta-campaign-feed",
+    "url": "https://socialbeta.com/campaign/feed",
+    "format": "rss"
   }
 ]

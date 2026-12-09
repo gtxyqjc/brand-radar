@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3, 4]
+        part: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,4 +35,5 @@ jobs:
           curl --fail --location --proto '=https' --max-time 90 --max-filesize 150000000 https://argos-net.com/v1/translate-en_zh-1_9.argosmodel -o /tmp/en-zh.argosmodel
           digest=$(sha256sum /tmp/en-zh.argosmodel | cut -d ' ' -f 1)
           echo "::notice title=Argos model SHA-256::$digest"
-          unzip -l /tmp/en-zh.argosmodel | head -n 22
+          files=$(unzip -Z1 /tmp/en-zh.argosmodel | grep -E '(sentencepiece|source\.spm|target\.spm|model\.bin|metadata\.json)' | paste -sd ',' -)
+          echo "::notice title=Argos model layout::$files"
