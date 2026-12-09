@@ -3,6 +3,7 @@ import argparse
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 import hashlib
+from html import unescape
 from http.client import HTTPException
 import json
 import logging
@@ -17,9 +18,11 @@ import xml.etree.ElementTree as ET
 
 if __package__:
     from .article_metadata import html_entries
+    from .editorial import reviewed_item
     from .intelligence import campaign_marker, category_for, combine_reports, explicit_event_date, markets_in, relevance, same_campaign
 else:
     from article_metadata import html_entries
+    from editorial import reviewed_item
     from intelligence import campaign_marker, category_for, combine_reports, explicit_event_date, markets_in, relevance, same_campaign
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -181,8 +184,15 @@ def items_from_feed(data, source, now):
         tier = relevance(title, category, matched)
         if source.get("consumerOnly") and tier != "consumer":
             continue
-        event_date = explicit_event_date(title)
-        markets = markets_in(title)
+        date_value = publication_date(published)
+        context = title + "。" + unescape(re.sub(r"<[^>]*>", " ", hint))
+        event_date = explicit_event_date(context, date_value)
+        markets = markets_in(context)
+        facts = []
+        if event_date:
+            facts.append("活动或发售日期：" + event_date)
+        if markets:
+            facts.append("适用地区：" + "、".join(markets))
         cities = [city for city in ("上海", "北京") if city in markets] if category == "event" else []
         found[url] = {
             "id": hashlib.sha256(url.encode()).hexdigest()[:24],
@@ -194,12 +204,14 @@ def items_from_feed(data, source, now):
             "title": title,
             "category": category,
             "url": url,
-            "publishedAt": publication_date(published),
+            "publishedAt": date_value,
             "firstSeenAt": now,
             "eventDate": event_date,
             "priority": tier,
+            "ingest": "automatic",
             "regions": markets,
             "campaignMarker": campaign_marker(title),
+            **({"summaryZh": "。".join(facts) + "。"} if facts else {}),
             **({"city": cities[0]} if len(cities) == 1 else {}),
         }
     if not parsed_count:
@@ -214,7 +226,7 @@ def identity(url):
     return (url,)
 
 
-def collect(previous, sources, now, download=fetch, backfill_days=None):
+def collect(previous, sources, now, download=fetch, backfill_days=None, editorial=()):
     articles = {item["id"]: dict(item, priority=relevance(item["title"], item["category"], item.get("brandIds", [item["brandId"]])))
                 for item in previous["articles"]}
     by_url = {identity(url): item for item in reversed(articles.values())
@@ -276,6 +288,24 @@ def collect(previous, sources, now, download=fetch, backfill_days=None):
             check.update(status="error", error=detail)
             logging.warning("%s: %s; retaining previous data", key, detail)
         checks[key] = check
+    for record in editorial:
+        item = reviewed_item(record, {source["id"]: source for source in sources},
+                             {brand["id"] for brand in BRANDS}, now, canonical, campaign_marker,
+                             lambda url: hashlib.sha256(url.encode()).hexdigest()[:24])
+        existing = next((by_url[identity(ref["url"])] for ref in item["references"] if identity(ref["url"]) in by_url), None)
+        existing = existing or next((stored for stored in articles.values() if same_campaign(stored, item)), None)
+        if existing:
+            merged = combine_reports(existing, item)
+            for key in ("titleZh", "summaryZh", "publishedOn", "regions", "reviewedAt", "imageUrl", "imageAlt", "imageLicense", "imageCredit"):
+                if item.get(key):
+                    merged[key] = item[key]
+            articles[existing["id"]] = merged
+            target_item = merged
+        else:
+            articles[item["id"]] = item
+            target_item = item
+        for ref in item["references"]:
+            by_url[identity(ref["url"])] = target_item
     return {
         "schemaVersion": 1,
         "lastSuccessfulCheckAt": last_success,
@@ -295,7 +325,8 @@ def main():
     sources = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))
     enabled = sum(source["status"] == "verified_auto" for source in sources)
     logging.info("%d verified feeds enabled", enabled)
-    result = collect(previous, sources, utc(datetime.now(timezone.utc)), backfill_days=args.backfill_days)
+    editorial = json.loads((ROOT / "config/editorial-intelligence.json").read_text(encoding="utf-8"))
+    result = collect(previous, sources, utc(datetime.now(timezone.utc)), backfill_days=args.backfill_days, editorial=editorial)
     if not args.dry_run and result != previous:
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=target.parent, delete=False) as file:
             json.dump(result, file, ensure_ascii=False, indent=2)

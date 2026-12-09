@@ -1,7 +1,10 @@
 import { expect, test } from '@playwright/test'
 import { readFileSync } from 'node:fs'
 
-const { brands } = JSON.parse(readFileSync(new URL('../config/brand-radar-selected.json', import.meta.url), 'utf8'))
+const { brands: configuredBrands } = JSON.parse(readFileSync(new URL('../config/brand-radar-selected.json', import.meta.url), 'utf8'))
+
+const partners = JSON.parse(readFileSync(new URL('../config/partner-brands.json', import.meta.url), 'utf8'))
+const brands = [...configuredBrands, ...partners]
 
 test('production build renders at project path and brand preferences survive refresh', async ({ page }) => {
   const errors: string[] = []
@@ -21,7 +24,7 @@ test('production build renders at project path and brand preferences survive ref
   }
   await page.getByRole('button', { name: '打开全局搜索' }).click()
   await page.getByRole('textbox', { name: '搜索品牌与资讯' }).fill('MStand')
-  await page.getByRole('link', { name: /M Stand/ }).click()
+  await page.getByRole('dialog').locator('a[href^="#brands"]').getByText('M Stand', { exact: false }).first().click()
   await expect(page.getByRole('heading', { name: 'M Stand' })).toBeVisible()
   await page.getByRole('button', { name: '取消关注 M Stand', exact: true }).click()
   await page.reload()

@@ -7,7 +7,7 @@ import {
 } from 'lucide-react'
 import { EditorialHome } from './EditorialHome'
 import { Button } from './components/button'
-import { brands, categories, sources, types, brandsById, dateLabel, httpsLink, isSnapshot, typeLabel, articleBrands, sourceLabel, type Article, type Brand, type Snapshot } from './data'
+import { brands, categories, sources, types, brandsById, dateLabel, httpsLink, isSnapshot, typeLabel, articleBrands, sourceLabel, displayTitle, publication, monitoring, type Article, type Brand, type Snapshot } from './data'
 
 const nav = [
   { id: 'home', label: '首页', icon: House },
@@ -18,7 +18,6 @@ const nav = [
 type Page = (typeof nav)[number]['id'] | 'saved' | 'sources'
 const pageTitles: Record<Page, string> = { home: '首页', news: '资讯归档', calendar: '发售与活动日历', brands: '品牌库', sources: '信息源', saved: '我的收藏' }
 const selectedBrandIds = brands.filter(brand => brand.enabled).map(brand => brand.id)
-const monitoredBrandIds = new Set(sources.filter(source => source.status === 'verified_auto').map(source => source.brandId))
 function useStored<T extends string | string[]>(key: string, initial: T) {
   const [state, setState] = useState<T>(() => {
     try {
@@ -93,8 +92,13 @@ function ArticleList({ items, saved, onSave, empty }: { items: Article[]; saved:
     <article key={article.id} className="article-row">
       <div className="article-content">
         <div className="article-meta"><span>{typeLabel(article.category)}</span>{articleBrands(article).map(id => brandsById.get(id)?.name ?? id).join(' · ')} · {sourceLabel(article)}</div>
-        <h3><a href={httpsLink(article.url)} target="_blank" rel="noreferrer">{article.title} <ArrowUpRight size={15} /></a></h3>
-        <div className="article-dates"><span>来源 {article.sourceName}</span><span>发布 {dateLabel(article.publishedAt)}</span><span>发现 {dateLabel(article.firstSeenAt, '未知', true)}</span>{article.eventDate && <span>活动 {dateLabel(article.eventDate)}</span>}</div>
+        <h3><a href={httpsLink(article.url)} target="_blank" rel="noreferrer">{displayTitle(article)} <ArrowUpRight size={15} /></a></h3>
+        {article.summaryZh && <p className="article-summary">{article.summaryZh}</p>}
+        <div className="article-dates"><span>来源 {article.sourceName}</span><span>发布 {dateLabel(publication(article))}</span><span>发现 {dateLabel(article.firstSeenAt, '未知', true)}</span>{article.eventDate && <span>日期 {dateLabel(article.eventDate)}</span>}
+          {article.regions?.length ? <span>{article.regions.join(' · ')}</span> : null}
+          {article.ingest === 'editorial' && <span>人工核实</span>}
+        </div>
+        {article.references && article.references.length > 1 && <div className="article-references">{article.references.map(ref => <a key={ref.url} href={httpsLink(ref.url)} target="_blank" rel="noreferrer">{ref.name} <ArrowUpRight size={12} /></a>)}</div>}
       </div>
       <Button size="icon" variant="ghost" aria-label={saved.includes(article.id) ? '取消收藏' : '收藏资讯'} aria-pressed={saved.includes(article.id)} onClick={() => onSave(article.id)}><Bookmark size={17} fill={saved.includes(article.id) ? 'currentColor' : 'none'} /></Button>
     </article>
@@ -141,12 +145,12 @@ function Calendar({ articles, compact = false }: { articles: Article[]; compact?
   </div>
 }
 
-function BrandCard({ brand, following, onFollow }: { brand: Brand; following: boolean; onFollow: () => void }) {
+function BrandCard({ brand, following, onFollow, snapshot }: { brand: Brand; following: boolean; onFollow: () => void; snapshot: Snapshot | null }) {
   const linked = sources.filter(source => source.brandId === brand.id && (source.siteUrl || ['verified_auto', 'verified_link'].includes(source.status)))
   return <article className="brand-card">
     <div className="brand-mark" aria-hidden="true">{Array.from(brand.name).slice(0, 2).join('').toUpperCase()}</div>
-    <div><h3>{brand.name}</h3><p>{brand.category} · {brand.market_priority.join(' / ')}</p>
-      <p>{monitoredBrandIds.has(brand.id) ? '已开通自动采集' : '暂无自动采集源'}</p>
+    <div><h3><a className="brand-profile" href={path("news", { brand: brand.id })}>{brand.name}</a></h3><p>{brand.category} · {brand.market_priority.join(' / ')}</p>
+      <p>{monitoring(brand.id, snapshot)}</p>
       {linked.map(source => <a key={source.id} href={httpsLink(source.siteUrl ?? source.url)} target="_blank" rel="noreferrer">{source.name} <ArrowUpRight size={12} /></a>)}
     </div>
     <Button variant="outline" size="small" aria-label={(following ? '取消关注 ' : '关注 ') + brand.name} aria-pressed={following} onClick={onFollow}>{following ? <Check size={14} /> : <Plus size={14} />}{following ? '已关注' : '关注'}</Button>
@@ -193,7 +197,7 @@ function SourceList({ snapshot }: { snapshot: Snapshot | null }) {
 function SearchDialog({ articles, dialog }: { articles: Article[]; dialog: React.RefObject<HTMLDialogElement | null> }) {
   const [query, setQuery] = useState('')
   const brandSearch = useMemo(() => new Fuse(brands, { keys: ['name', 'aliases', 'category'], threshold: 0.32 }), [])
-  const itemSearch = useMemo(() => new Fuse(articles.map(article => ({ ...article, brand: articleBrands(article).map(id => brandsById.get(id)?.name).filter(Boolean).join(' '), label: typeLabel(article.category) })), { keys: ['title', 'sourceName', 'brand', 'label'], threshold: 0.34 }), [articles])
+  const itemSearch = useMemo(() => new Fuse(articles.map(article => ({ ...article, brand: articleBrands(article).map(id => brandsById.get(id)?.name).filter(Boolean).join(' '), label: typeLabel(article.category) })), { keys: ['titleZh', 'title', 'summaryZh', 'sourceName', 'brand', 'label'], threshold: 0.34 }), [articles])
   const term = query.trim()
   const foundBrands = term ? brandSearch.search(term, { limit: 6 }) : []
   const foundItems = term ? itemSearch.search(term, { limit: 6 }) : []
@@ -205,7 +209,7 @@ function SearchDialog({ articles, dialog }: { articles: Article[]; dialog: React
       {!term && <p>输入品牌名称、别名或资讯关键词。</p>}
       {term && !foundBrands.length && !foundItems.length && <p>没有匹配结果。</p>}
       {foundBrands.length > 0 && <><h3>品牌</h3>{foundBrands.map(({ item }) => <a key={item.id} href={path('brands', { q: item.name })} onClick={() => dialog.current?.close()}>{item.name}<small>{item.category}</small><ArrowRight size={16} /></a>)}</>}
-      {foundItems.length > 0 && <><h3>资讯</h3>{foundItems.map(({ item }) => <a key={item.id} href={path('news', { article: item.id })} onClick={() => dialog.current?.close()}>{item.title}<ArrowRight size={16} /></a>)}</>}
+      {foundItems.length > 0 && <><h3>资讯</h3>{foundItems.map(({ item }) => <a key={item.id} href={path('news', { article: item.id })} onClick={() => dialog.current?.close()}>{displayTitle(item)}<ArrowRight size={16} /></a>)}</>}
     </div>
   </dialog>
 }
@@ -221,7 +225,7 @@ export function App() {
   const dark = theme === 'system' ? systemDark : theme === 'dark'
   const dialog = useRef<HTMLDialogElement>(null)
   const articles = useMemo(() => [...(data?.articles ?? [])].sort((a, b) =>
-    (b.publishedAt ?? b.firstSeenAt).localeCompare(a.publishedAt ?? a.firstSeenAt)), [data])
+    (publication(b) ?? b.firstSeenAt).localeCompare(publication(a) ?? a.firstSeenAt)), [data])
   const onSave = (id: string) => setSaved(items => toggle(items, id))
   const onFollow = (id: string) => setFollowing(items => toggle(items, id))
   const onFollowAll = () => setFollowing(items => [...new Set([...items, ...selectedBrandIds])])
@@ -259,10 +263,10 @@ export function App() {
       {error && <div className="notice error" role="alert">资讯暂时无法载入。{data ? '正在显示上次载入的数据。' : '品牌库仍可浏览。'}<Button size="small" variant="outline" onClick={retry}>重试</Button></div>}
       {page === 'home' && <EditorialHome articles={articles} saved={saved} following={following} onSave={onSave} view={view} setView={setView} followAction={!allFollowing && <FollowAll allFollowing={allFollowing} onFollowAll={onFollowAll} />} />}
       {page !== 'home' && <>
-        <div className="page-heading"><a href="#home"><ArrowLeft size={15} /> 返回首页</a><h1>{pageTitles[page]}</h1></div>
+        <div className="page-heading"><a href="#home"><ArrowLeft size={15} /> 返回首页</a><h1>{page === 'news' && params.get('brand') && brandsById.has(params.get('brand')!) ? brandsById.get(params.get('brand')!)!.name + ' · 品牌动态' : pageTitles[page]}</h1></div>
         {page === 'news' && <News key={params.toString()} articles={params.get('following') === '1' ? articles.filter(article => articleBrands(article).some(id => following.includes(id))) : articles} saved={saved} onSave={onSave} params={params} />}
         {page === 'calendar' && <Calendar articles={articles} />}
-        {page === 'brands' && <BrandLibrary key={params.toString()} params={params} following={following} allFollowing={allFollowing} onFollowAll={onFollowAll} onFollow={onFollow} />}
+        {page === 'brands' && <BrandLibrary key={params.toString()} params={params} snapshot={data} following={following} allFollowing={allFollowing} onFollowAll={onFollowAll} onFollow={onFollow} />}
         {page === 'sources' && <SourceList snapshot={data} />}
         {page === 'saved' && <ArticleList items={articles.filter(item => saved.includes(item.id))} saved={saved} onSave={onSave} empty={<Empty title="暂无收藏" detail="在资讯列表中点击书签，随时回到感兴趣的原文。" />} />}
       </>}
@@ -290,11 +294,12 @@ function News({ articles, saved, onSave, params }: { articles: Article[]; saved:
   const [days, setDays] = useState('')
   const [query, setQuery] = useState('')
   const [articleId, setArticleId] = useState(params.get('article'))
-  const index = useMemo(() => new Fuse(articles.map(article => ({ ...article, brand: articleBrands(article).map(id => brandsById.get(id)?.name).filter(Boolean).join(' ') })), { keys: ['title', 'brand', 'sourceName'], threshold: 0.34 }), [articles])
+  const index = useMemo(() => new Fuse(articles.map(article => ({ ...article, brand: articleBrands(article).map(id => brandsById.get(id)?.name).filter(Boolean).join(' ') })), { keys: ['titleZh', 'title', 'summaryZh', 'brand', 'sourceName'], threshold: 0.34 }), [articles])
   const matched = query.trim() ? index.search(query.trim()).map(result => result.item) : articles
   const cutoff = Date.now() - Number(days) * 86400_000
-  const filtered = matched.filter(article => (!params.has('local') || article.city === '上海' || article.city === '北京') && (!articleId || articleId === article.id) && (!category || article.category === category)
-    && (!days || (article.publishedAt !== null && Date.parse(article.publishedAt) >= cutoff)))
+  const brandId = params.get('brand')
+  const filtered = matched.filter(article => (!brandId || articleBrands(article).includes(brandId)) && (!params.has('local') || article.city === '上海' || article.city === '北京') && (!articleId || articleId === article.id) && (!category || article.category === category)
+    && (!days || (publication(article) !== null && Date.parse(publication(article)!) >= cutoff)))
   return <>
     <div className="controls"><label><Search size={16} /><input aria-label="筛选资讯" placeholder="搜索标题、来源或品牌" value={query} onChange={event => { setArticleId(null); setQuery(event.target.value) }} /></label>
       <select aria-label="发布时间筛选" value={days} onChange={event => setDays(event.target.value)}><option value="">所有发布时间</option><option value="7">近 7 天发布</option><option value="30">近 30 天发布</option><option value="90">近 90 天发布</option></select>
@@ -305,7 +310,7 @@ function News({ articles, saved, onSave, params }: { articles: Article[]; saved:
   </>
 }
 
-function BrandLibrary({ params, following, allFollowing, onFollowAll, onFollow }: FollowProps & { params: URLSearchParams; onFollow: (id: string) => void }) {
+function BrandLibrary({ params, following, allFollowing, onFollowAll, onFollow, snapshot }: FollowProps & { params: URLSearchParams; onFollow: (id: string) => void; snapshot: Snapshot | null }) {
   const [query, setQuery] = useState(params.get('q') ?? '')
   const [category, setCategory] = useState(params.get('category') ?? '')
   const [onlyFollowing, setOnlyFollowing] = useState(params.get('following') === '1')
@@ -320,6 +325,6 @@ function BrandLibrary({ params, following, allFollowing, onFollowAll, onFollow }
       <FollowAll allFollowing={allFollowing} onFollowAll={onFollowAll} />
     </div>
     <p className="results-count"><ArrowDown size={14} /> {results.length} 个品牌</p>
-    {results.length ? <div className="brand-grid">{results.map(brand => <BrandCard key={brand.id} brand={brand} following={following.includes(brand.id)} onFollow={() => onFollow(brand.id)} />)}</div> : <Empty title={onlyFollowing ? '没有匹配的关注品牌' : '未找到品牌'} detail="调整搜索词或分类筛选。" />}
+    {results.length ? <div className="brand-grid">{results.map(brand => <BrandCard key={brand.id} brand={brand} snapshot={snapshot} following={following.includes(brand.id)} onFollow={() => onFollow(brand.id)} />)}</div> : <Empty title={onlyFollowing ? '没有匹配的关注品牌' : '未找到品牌'} detail="调整搜索词或分类筛选。" />}
   </>
 }

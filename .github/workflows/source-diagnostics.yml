@@ -1,9 +1,6 @@
 name: Audit candidate sources
 on:
   workflow_dispatch:
-  push:
-    branches: [brand-intelligence]
-    paths: [config/source-candidates.json, scripts/diagnose.py, .github/workflows/source-diagnostics.yml]
 
 permissions:
   contents: read
@@ -24,14 +21,3 @@ jobs:
       - run: python3 scripts/diagnose.py
         env:
           AUDIT_PART: ${{ matrix.part }}
-
-
-  live-case:
-    if: github.event.repository.visibility == 'public'
-    runs-on: ubuntu-latest
-    timeout-minutes: 4
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - run: python3 scripts/review_case.py

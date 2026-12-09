@@ -1,0 +1,28 @@
+[
+  {
+    "title": "M Stand 联名 Barbour 推出宠物斗篷与格纹咖啡杯",
+    "titleZh": "M Stand × Barbour 圣诞限定宠物斗篷与格纹咖啡杯",
+    "summaryZh": "圣诞联名以 Barbour 格纹装饰咖啡杯，并推出 S、M 两种尺码的 Tartan 宠物斗篷。系列自 12 月 9 日起在中国大陆全国门店上新。",
+    "category": "collab",
+    "brandIds": ["coffee-01", "partner-barbour"],
+    "publishedOn": "2026-12-09",
+    "eventDate": "2026-12-09",
+    "regions": ["中国大陆"],
+    "references": [
+      {
+        "sourceId": "brandstar-radar",
+        "title": "M Stand 联名 Barbour 推出宠物斗篷与格纹咖啡杯",
+        "url": "https://www.brandstar.com.cn/select/11078/"
+      },
+      {
+        "sourceId": "socialbeta",
+        "title": "M Stand × Barbour 和「汪」一起赶时髦",
+        "url": "https://socialbeta.com/campaign/29194"
+      }
+    ],
+    "review": {
+      "date": "2026-12-09",
+      "basis": "两家公开原文均载明 12 月 9 日起在全国门店上新；GitHub runner 核对了首页发现、两方匹配、发售日和跨站同活动判断。https://github.com/gtxyqjc/brand-radar/actions/runs/48294436452"
+    }
+  }
+]

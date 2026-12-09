@@ -56,9 +56,16 @@ jobs:
           successful = [key for key, check in snapshot['checks'].items() if check['status'] == 'success']
           print(f"::notice title=Collection snapshot::{len(snapshot['articles'])} archived items; successful feeds: {', '.join(successful) or 'none'}")
           PY
+      - name: Translate new English headlines offline
+        run: |
+          if ! bash scripts/translate-on-runner.sh; then
+            echo "::warning::Offline translation unavailable; publishing originals and cached translations"
+          fi
       - run: npm run build
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+        env:
+          VERIFY_EDITORIAL_CASE: 1
       - name: Persist updated archive and source checks
         run: |
           if ! git diff --quiet -- public/data/snapshot.json; then

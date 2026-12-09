@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 COLLAB = re.compile(r"联名|聯名|合作系列|合作推出|共同推出|携手推出|联合打造|\bcollab(?:oration|orations|orates)?\b|\bteams? up\b", re.I)
 CROSS = re.compile(r"×|✕|\s[xX]\s|\s[Xx]［")
 PRODUCT = re.compile(r"宠物|寵物|斗篷|围巾|球鞋|鞋履|鞋款|奶茶|咖啡|套餐|盲盒|毛绒|玩偶|挂件|杯套|杯具|礼盒|套装|香氛|香水|服饰|外套|帽衫|限定系列|联名系列|潮玩|周边|首店|快闪|手机壳|相机|无人机|\bsneakers?\b|\bplush\b|\bcollection\b|\bmerchandise\b|\baccessories\b", re.I)
-EVENT = re.compile(r"快闪|快閃|展览|展覽|线下活动|線下活動|见面会|首店开业|\bpop[ -]up\b|\bexhibition\b|\bin.store event\b", re.I)
+EVENT = re.compile(r"快闪|快閃|展览|展覽|线下活动|線下活動|见面会|首店开业|焕新开业|限时空间|限時空間|\bpop[ -]up\b|\bexhibition\b|\bin.store event\b", re.I)
 LIMITED = re.compile(r"限定|限量|周边|周邊|专属礼赠|\blimited[ -]edition\b|\bmerchandise\b", re.I)
 LAUNCH = re.compile(r"新品|实物发售|推出|发售|發售|发布|發布|开售|開售|登场|上市|上架|亮相|开业|\b(?:introduces?|unveils?|launch(?:es|ed)?|new (?:collection|product))\b", re.I)
 TECH_GENERAL = re.compile(r"\b(?:PS[45]|iOS|iPadOS|macOS|watchOS|beta|firmware|rumou?rs?|financing|game|App Store|podcasts?)\b|软件更新|测试版|传闻|固件|播客|融资|财报|系统更新|玩游戏", re.I)
@@ -110,13 +110,20 @@ def same_campaign(left, right):
 
 
 def citation(item):
-    return {"sourceId": item["sourceId"], "name": item["sourceName"], "url": item["url"], "title": item["title"]}
+    return {"sourceId": item["sourceId"], "name": item["sourceName"], "url": item["url"], "title": item["title"], "ingest": item.get("ingest", "automatic")}
 
 
 def combine_reports(previous, incoming):
     result = dict(previous)
     references = [*previous.get("references", [citation(previous)]), *incoming.get("references", [citation(incoming)])]
-    result["references"] = list({urlsplit(ref["url"])._replace(fragment="").geturl(): ref for ref in references}.values())
+    by_url = {}
+    for ref in references:
+        url = urlsplit(ref["url"])._replace(fragment="").geturl()
+        if url not in by_url or ref.get("ingest") == "automatic":
+            by_url[url] = ref
+    result["references"] = list(by_url.values())
+    if incoming.get("ingest") == "automatic":
+        result["ingest"] = "automatic"
     result["brandIds"] = list(dict.fromkeys([*previous.get("brandIds", [previous["brandId"]]), *incoming.get("brandIds", [incoming["brandId"]])]))
     for key in ("publishedAt", "publishedOn", "eventDate", "city", "regions", "campaignMarker", "summaryZh", "titleZh", "imageUrl", "imageAlt"):
         if incoming.get(key) and not result.get(key):

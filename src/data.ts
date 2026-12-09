@@ -1,8 +1,14 @@
 import selection from '../config/brand-radar-selected.json'
-import sources from '../config/sources.json'
+import sourceConfig from '../config/sources.json'
+import partners from '../config/partner-brands.json'
 
-export const { brands, categories } = selection
-export { sources }
+export const brands = [...selection.brands, ...partners]
+export const categories = selection.categories
+interface FeedSource {
+  id: string; name: string; kind?: 'official' | 'media'; brandId?: string
+  url: string; siteUrl?: string; status: string; note: string
+}
+export const sources = sourceConfig as FeedSource[]
 export type Brand = (typeof brands)[number]
 export const brandsById = new Map(brands.map(brand => [brand.id, brand]))
 export const types = [
@@ -22,6 +28,13 @@ export interface Article {
   sourceName: string
   sourceKind?: 'official' | 'media'
   title: string
+  titleZh?: string
+  summaryZh?: string
+  priority?: 'consumer' | 'archive'
+  ingest?: 'automatic' | 'editorial'
+  regions?: string[]
+  publishedOn?: string
+  references?: { sourceId: string; name: string; url: string; title: string; ingest?: string }[]
   category: Category
   url: string
   publishedAt: string | null
@@ -30,7 +43,11 @@ export interface Article {
   city?: '上海' | '北京'
   imageUrl?: string
   imageAlt?: string
+  imageLicense?: string
+  imageCredit?: string
 }
+export const displayTitle = (article: Article) => article.titleZh || article.title
+export const publication = (article: Article) => article.publishedAt ?? article.publishedOn ?? null
 export const articleBrands = (article: Article) => article.brandIds ?? [article.brandId]
 export const sourceLabel = (article: Article) => article.sourceKind === 'media' ? '媒体报道' : '官方公告'
 
@@ -38,7 +55,18 @@ export interface Snapshot {
   schemaVersion: 1
   lastSuccessfulCheckAt: string | null
   articles: Article[]
-  checks: Record<string, { status: 'success' | 'error'; checkedAt: string; lastSuccessAt?: string; error?: string }>
+  checks: Record<string, { status: 'success' | 'error'; checkedAt: string; lastSuccessAt?: string; error?: string; brandIds?: string[] }>
+}
+
+export function monitoring(brandId: string, snapshot: Snapshot | null) {
+  const related = sources.filter(source => source.status === 'verified_auto' &&
+    (source.brandId === brandId || snapshot?.checks[source.id]?.brandIds?.includes(brandId)))
+  if (!related.length) return '暂无可用数据源'
+  const healthy = related.filter(source => snapshot?.checks[source.id]?.status === 'success')
+  const failed = related.some(source => snapshot?.checks[source.id]?.status === 'error')
+  if (!healthy.length && failed) return '采集异常'
+  if (healthy.length === related.length && healthy.some(source => source.brandId === brandId)) return '正常监控'
+  return '部分覆盖'
 }
 
 export function dateLabel(date?: string | null, empty = '未知', time = false) {
@@ -65,6 +93,11 @@ export function isSnapshot(value: unknown): value is Snapshot {
       && (item.brandIds === undefined || (Array.isArray(item.brandIds) && item.brandIds.length > 0 && item.brandIds.every(id => typeof id === 'string')))
       && (item.sourceKind === undefined || item.sourceKind === 'official' || item.sourceKind === 'media')
       && (item.imageUrl === undefined || (typeof item.imageUrl === 'string' && httpsLink(item.imageUrl)))
+      && (item.references === undefined || Array.isArray(item.references) && item.references.every(ref => ref && typeof ref.name === 'string' && typeof ref.url === 'string' && httpsLink(ref.url)))
+      && (item.regions === undefined || Array.isArray(item.regions) && item.regions.every(region => typeof region === 'string'))
+      && (item.titleZh === undefined || typeof item.titleZh === 'string')
+      && (item.summaryZh === undefined || typeof item.summaryZh === 'string')
+      && (item.publishedOn === undefined || item.publishedOn === null || typeof item.publishedOn === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(item.publishedOn))
       && typeof item.sourceId === 'string' && typeof item.sourceName === 'string'
       && typeof item.title === 'string' && typeof item.url === 'string' && httpsLink(item.url)
       && types.some(type => type.id === item.category)
