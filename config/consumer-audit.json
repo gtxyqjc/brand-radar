@@ -123,5 +123,43 @@
     "format": "html",
     "linkPattern": "news|activity",
     "details": true
+  },
+  {
+    "id": "wiki-heytea",
+    "url": "https://www.chinesefoodwiki.org/Heytea",
+    "format": "html",
+    "linkPattern": "[Cc]ollab|[Tt]imeline|[Ll]uckin|[Aa]untea",
+    "details": true,
+    "termsUrl": "https://www.chinesefoodwiki.org/Chinese_Food_Wiki:About",
+    "textPattern": "collab|联名|Copyright|Creative Commons|license"
+  },
+  {
+    "id": "wiki-auntea",
+    "url": "https://www.chinesefoodwiki.org/Auntea_Jenny",
+    "format": "html",
+    "linkPattern": "[Cc]ollab|[Tt]imeline|[Ll]uckin|[Hh]eytea",
+    "details": true,
+    "textPattern": "collab|联名|Copyright|Creative Commons|license"
+  },
+  {
+    "id": "wiki-luckin",
+    "url": "https://www.chinesefoodwiki.org/Luckin_Coffee",
+    "format": "html",
+    "linkPattern": "[Cc]ollab|[Tt]imeline",
+    "details": true,
+    "textPattern": "collab|联名|SpongeBob|Genshin|Copyright|Creative Commons|license"
+  },
+  {
+    "id": "wiki-release-list",
+    "url": "https://www.chinesefoodwiki.org/index.php?title=Special:RecentChanges&feed=atom",
+    "format": "atom"
+  },
+  {
+    "id": "popmart-us-news",
+    "url": "https://www.popmart.com/us/news",
+    "format": "html",
+    "linkPattern": "/news/",
+    "details": true,
+    "termsUrl": "https://www.popmart.com/us/help/terms-and-conditions"
   }
 ]

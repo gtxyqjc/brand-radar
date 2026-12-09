@@ -92,6 +92,9 @@ def inspect(candidate):
                 if candidate["id"] in ("socialbeta", "brandstar-radar"):
                     expected_path = "/campaign/29194" if candidate["id"] == "socialbeta" else "/select/11078"
                     results.append(f"acceptance case found in page links: {any(urlsplit(link).path.rstrip('/') == expected_path for link in links)}")
+                if candidate.get("textPattern"):
+                    evidence = [part[:260] for part in page.text if re.search(candidate["textPattern"], part, re.I)]
+                    results.append(f"matched text: {' | '.join(evidence[:10])}")
                 if candidate.get("details"):
                     results.append(f"metadata: {page.metadata}")
                     feeds = sorted({link for link in page.links if re.search(r"rss|feed|sitemap|terms|agreement|copyright|about|privacy|service", link, re.I)})
