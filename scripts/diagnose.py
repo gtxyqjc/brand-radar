@@ -22,12 +22,17 @@ class InspectPage(HTMLParser):
         super().__init__()
         self.links = []
         self.text = []
+        self.metadata = {}
         self.hidden = 0
 
     def handle_starttag(self, tag, attrs):
         if tag in ("script", "style"):
             self.hidden += 1
         attrs = dict(attrs)
+        if tag == "meta" and attrs.get("content"):
+            name = attrs.get("property") or attrs.get("name") or ""
+            if name in ("og:title", "og:description", "article:published_time", "description"):
+                self.metadata[name] = attrs["content"][:300]
         if tag in ("a", "link") and attrs.get("href"):
             self.links.append(attrs["href"])
 
@@ -83,12 +88,19 @@ def inspect(candidate):
                 page = InspectPage()
                 page.feed(body)
                 links = sorted({link for link in page.links if re.search(candidate["linkPattern"], link)})
-                results.append(f"HTML candidates: {len(links)}; sample: {' '.join(links[:2])}")
+                results.append(f"HTML candidates: {len(links)}; sample: {' '.join(links[:4])}")
+                if candidate.get("details"):
+                    results.append(f"metadata: {page.metadata}")
+                    feeds = sorted({link for link in page.links if re.search(r"rss|feed|sitemap|terms|agreement|copyright|about|privacy|service", link, re.I)})
+                    results.append(f"discovery/policy links: {' '.join(feeds[:18])}")
+                    if candidate["id"].endswith("-case"):
+                        clues = [part[:260] for part in page.text if re.search(r"Barbour|斗篷|2026[.年/-]|12月\s*9", part, re.I)]
+                        results.append(f"case evidence: {' | '.join(clues[:10])}")
             else:
                 if re.search(r"<!\s*(?:DOCTYPE|ENTITY)", body, re.I):
                     raise ValueError("unsupported XML declaration")
                 root = ET.fromstring(body)
-                count = sum(local(node.tag) in ("item", "entry") for node in root.iter())
+                count = sum(local(node.tag) in (("url", "sitemap") if candidate["format"] == "sitemap" else ("item", "entry")) for node in root.iter())
                 results.append(f"XML {local(root.tag)}: {count} entries")
         except (OSError, ValueError, ET.ParseError) as error:
             results.append(describe_error(error))

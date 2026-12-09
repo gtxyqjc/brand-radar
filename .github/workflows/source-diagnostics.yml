@@ -1,6 +1,9 @@
 name: Audit candidate sources
 on:
   workflow_dispatch:
+  push:
+    branches: [brand-intelligence]
+    paths: [config/source-candidates.json, scripts/diagnose.py, .github/workflows/source-diagnostics.yml]
 
 permissions:
   contents: read
@@ -13,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2]
+        part: [0, 1, 2, 3, 4]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -21,3 +24,15 @@ jobs:
       - run: python3 scripts/diagnose.py
         env:
           AUDIT_PART: ${{ matrix.part }}
+
+  translation-model:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Check the public Argos English to Chinese package
+        run: |
+          curl --fail --location --proto '=https' --max-time 90 --max-filesize 150000000 https://argos-net.com/v1/translate-en_zh-1_9.argosmodel -o /tmp/en-zh.argosmodel
+          digest=$(sha256sum /tmp/en-zh.argosmodel | cut -d ' ' -f 1)
+          echo "::notice title=Argos model SHA-256::$digest"
+          unzip -l /tmp/en-zh.argosmodel | head -n 22

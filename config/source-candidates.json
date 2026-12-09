@@ -168,5 +168,102 @@
     "siteUrl": "https://github.com/dji-sdk/Mobile-SDK-Android-V5",
     "termsUrl": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
     "format": "atom"
+  },
+  {
+    "id": "socialbeta",
+    "url": "https://socialbeta.com/",
+    "format": "html",
+    "linkPattern": "/campaign/\\d+",
+    "details": true
+  },
+  {
+    "id": "socialbeta-case",
+    "url": "https://socialbeta.com/campaign/29194",
+    "format": "html",
+    "linkPattern": "/campaign/\\d+",
+    "details": true
+  },
+  {
+    "id": "socialbeta-sitemap",
+    "url": "https://socialbeta.com/sitemap.xml",
+    "format": "sitemap"
+  },
+  {
+    "id": "socialbeta-feed",
+    "url": "https://socialbeta.com/feed",
+    "format": "rss"
+  },
+  {
+    "id": "brandstar",
+    "url": "https://www.brandstar.com.cn/",
+    "format": "html",
+    "linkPattern": "/select/\\d+",
+    "details": true
+  },
+  {
+    "id": "brandstar-case",
+    "url": "https://www.brandstar.com.cn/select/11078/",
+    "format": "html",
+    "linkPattern": "/select/\\d+",
+    "details": true
+  },
+  {
+    "id": "brandstar-sitemap",
+    "url": "https://www.brandstar.com.cn/sitemap.xml",
+    "format": "sitemap"
+  },
+  {
+    "id": "brandstar-feed",
+    "url": "https://www.brandstar.com.cn/feed",
+    "format": "rss"
+  },
+  {
+    "id": "brandstar-radar",
+    "url": "https://radar.brandstar.com.cn/",
+    "format": "html",
+    "linkPattern": "/select/\\d+",
+    "details": true
+  },
+  {
+    "id": "brandstar-radar-sitemap",
+    "url": "https://radar.brandstar.com.cn/sitemap.xml",
+    "format": "sitemap"
+  },
+  {
+    "id": "weibo",
+    "url": "https://weibo.com/",
+    "format": "html",
+    "linkPattern": "/u/\\d+"
+  },
+  {
+    "id": "wechat-articles",
+    "url": "https://mp.weixin.qq.com/",
+    "format": "html",
+    "linkPattern": "/s/"
+  },
+  {
+    "id": "xiaohongshu",
+    "url": "https://www.xiaohongshu.com/explore",
+    "format": "html",
+    "linkPattern": "/explore/[a-f0-9]+"
+  },
+  {
+    "id": "popbee",
+    "url": "https://popbee.com/",
+    "format": "html",
+    "linkPattern": "/fashion/",
+    "details": true
+  },
+  {
+    "id": "popbee-feed",
+    "url": "https://popbee.com/feed",
+    "format": "rss"
+  },
+  {
+    "id": "barbour",
+    "url": "https://www.barbour.com/",
+    "format": "html",
+    "linkPattern": "/blog/",
+    "details": true
   }
 ]
