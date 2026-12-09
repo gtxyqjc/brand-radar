@@ -8,6 +8,7 @@ from article_metadata import story_metadata
 from diagnose import read
 
 CITATIONS = [
+    ("海绵宝宝行业媒体", "https://www.ganhuoku.cn/archives/370831", r"瑞幸|海绵宝宝|海盐坚果|第二弹"),
     ("原神官方视频", "https://www.bilibili.com/ja/video/BV1bLkWzBExi/", r"瑞幸|Luckin|BV1bLkWzBExi"),
     ("原神媒体报道", "https://gamesandchill.com/en/news/genshin-impact-luckin-coffee-collaboration-starts-december-14/", r"December 14|Dec\. 14|December 21|Luckin Coffee"),
     ("以闪亮之名官方帖", "https://www.taptap.cn/moment/875080021373354085", r"爷爷不泡茶|以闪亮之名|闪亮由我"),
