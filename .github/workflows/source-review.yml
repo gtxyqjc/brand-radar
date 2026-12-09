@@ -78,6 +78,9 @@ jobs:
                   return f'{url}: {error}'
 
           with ThreadPoolExecutor(max_workers=3) as pool:
-              for result in pool.map(inspect, probes):
-                  print(result)
+              results = list(pool.map(inspect, probes))
+              for start in range(0, len(results), 2):
+                  evidence = '\n\n'.join(results[start:start + 2])
+                  escaped = evidence.replace('%', '%25').replace('\r', '%0D').replace('\n', '%0A')
+                  print(f'::notice title=Official feed review::{escaped}')
           PY
