@@ -100,3 +100,12 @@ def audit():
 
 if __name__ == "__main__":
     audit()
+    from wiki_timeline import WikiTimeline
+    wiki = "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+    _, _, address, body = read(wiki, {"www.chinesefoodwiki.org"})
+    timeline = WikiTimeline(address)
+    timeline.feed(body)
+    print(f"::notice title=Wiki timeline structure::{address}; rows={len(timeline.rows)}; license/navigation={sorted(timeline.navigation)}; first rows={timeline.rows[:3]}")
+    for case, terms in CASES.items():
+        matches = [row for row in timeline.rows if all(re.search(pattern, " ".join(row[0]), re.I) for pattern in terms)]
+        print(f"::notice title=Wiki {case}::{matches[:3]}")
