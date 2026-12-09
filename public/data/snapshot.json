@@ -1,7 +1,247 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-09T11:01:51Z",
+  "lastSuccessfulCheckAt": "2026-12-09T11:32:45Z",
   "articles": [
+    {
+      "id": "afd1f45069cbfff5ff706ae7",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "apple-global-rss",
+      "sourceName": "Apple 全球新闻室",
+      "sourceKind": "official",
+      "title": "Apple unveils all-new (RED) collection of products",
+      "category": "launch",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "3678190ae95f47b259e5d05d",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "apple-global-rss",
+      "sourceName": "Apple 全球新闻室",
+      "sourceKind": "official",
+      "title": "Apple launches research study to explore the use of AI for health",
+      "category": "launch",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-launches-research-study-to-explore-the-use-of-ai-for-health/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "77c719d8ae71944c78a570eb",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "apple-global-rss",
+      "sourceName": "Apple 全球新闻室",
+      "sourceKind": "official",
+      "title": "Apple TV introduces new Sign Language interpretation feature",
+      "category": "launch",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-tv-introduces-new-sign-language-interpretation-feature/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "eeeed2908f26fe4f4dffdcde",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "1498 元起雷克沙缪斯超薄移动固态硬盘上市：3.8mm 厚、26.5g 重，苹果授权店独家发售",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/039/485.htm",
+      "publishedAt": "2026-12-09T11:21:07Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "6a27976ad916cebc5d72a8e9",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "Mophie 推出 iPhone 18 Pro 系列手机壳 Juice Pack Extreme，自带 3,800 mAh 电池",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/039/189.htm",
+      "publishedAt": "2026-12-09T07:43:15Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "b58801490867d824d1b00090",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceKind": "media",
+      "title": "Report: Apple makes progress on robotic HomeView, eyes 2027 launch",
+      "category": "launch",
+      "url": "https://9to5mac.com/2026/12/08/report-apple-makes-progress-on-robotic-homeview-eyes-2027-launch/",
+      "publishedAt": "2026-12-08T21:01:48Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "c84e60ded1206b947b9bb1db",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceKind": "media",
+      "title": "Three new iPads will launch early next year, here’s what’s coming",
+      "category": "launch",
+      "url": "https://9to5mac.com/2026/12/08/three-new-ipads-will-launch-early-next-year-heres-whats-coming/",
+      "publishedAt": "2026-12-08T18:41:49Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "ff99d82c1e6c86e07ea457f6",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceKind": "media",
+      "title": "9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors",
+      "category": "launch",
+      "url": "https://9to5mac.com/2026/12/07/daily-december-7-2026/",
+      "publishedAt": "2026-12-07T23:03:59Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "3b4a893f945c8a9fda2c2651",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceKind": "media",
+      "title": "Apple Watch keeps getting smarter with six popular app launches",
+      "category": "launch",
+      "url": "https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches/",
+      "publishedAt": "2026-12-07T17:50:30Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "8237ee90c9e8569642ca2642",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceKind": "media",
+      "title": "Apple launches new way to buy iPhone with ‘Managed Financing’",
+      "category": "launch",
+      "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
+      "publishedAt": "2026-12-07T14:28:41Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "d1b7191afa6fefe2414e893f",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "9to5mac",
+      "sourceName": "9to5Mac",
+      "sourceKind": "media",
+      "title": "Apple to launch eight new products in the first half of 2027, report says",
+      "category": "launch",
+      "url": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/",
+      "publishedAt": "2026-12-07T14:09:25Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "6f7c27d5c1c7f38bd50575ac",
+      "brandId": "tech-06",
+      "brandIds": [
+        "tech-06"
+      ],
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "sourceKind": "media",
+      "title": "Talaka launches January 21, 2027",
+      "category": "launch",
+      "url": "https://www.gematsu.com/2026/12/talaka-launches-january-21-2027",
+      "publishedAt": "2026-12-09T01:29:21Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "fa2c1530eaaaf2eeb01c44d7",
+      "brandId": "tech-06",
+      "brandIds": [
+        "tech-06"
+      ],
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "sourceKind": "media",
+      "title": "Action adventure Metroidvania game Xplorite launches March 18, 2027 for PS5, Xbox Series, Switch, and PC",
+      "category": "launch",
+      "url": "https://www.gematsu.com/2026/12/action-adventure-metroidvania-game-xplorite-launches-march-18-2027-for-ps5-xbox-series-switch-and-pc",
+      "publishedAt": "2026-12-09T01:22:45Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "34f7b7631256262e4d1f9bb4",
+      "brandId": "tech-06",
+      "brandIds": [
+        "tech-06"
+      ],
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "sourceKind": "media",
+      "title": "FlatOut 4: Total Insanity VR for PS VR2 launches December 15",
+      "category": "launch",
+      "url": "https://www.gematsu.com/2026/12/flatout-4-total-insanity-vr-for-ps-vr2-launches-december-15",
+      "publishedAt": "2026-12-08T19:34:10Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
+    {
+      "id": "abcfa27733d6c5a3a9cd292b",
+      "brandId": "tech-06",
+      "brandIds": [
+        "tech-06"
+      ],
+      "sourceId": "gematsu",
+      "sourceName": "Gematsu",
+      "sourceKind": "media",
+      "title": "METEORA: The Race Against Spacetime launches in spring 2027",
+      "category": "launch",
+      "url": "https://www.gematsu.com/2026/12/meteora-the-race-against-spacetime-launches-in-spring-2027",
+      "publishedAt": "2026-12-08T19:14:07Z",
+      "firstSeenAt": "2026-12-09T11:32:45Z",
+      "eventDate": null
+    },
     {
       "id": "b029f643b001d9cc2fc85280",
       "brandId": "tech-01",
@@ -101,10 +341,34 @@
   ],
   "checks": {
     "apple-cn-rss": {
-      "checkedAt": "2026-12-09T11:01:51Z",
+      "checkedAt": "2026-12-09T11:32:45Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-09T11:01:51Z",
+      "lastSuccessAt": "2026-12-09T11:32:45Z",
       "matched": 8
+    },
+    "apple-global-rss": {
+      "checkedAt": "2026-12-09T11:32:45Z",
+      "status": "success",
+      "lastSuccessAt": "2026-12-09T11:32:45Z",
+      "matched": 8
+    },
+    "ithome": {
+      "checkedAt": "2026-12-09T11:32:45Z",
+      "status": "success",
+      "lastSuccessAt": "2026-12-09T11:32:45Z",
+      "matched": 2
+    },
+    "9to5mac": {
+      "checkedAt": "2026-12-09T11:32:45Z",
+      "status": "success",
+      "lastSuccessAt": "2026-12-09T11:32:45Z",
+      "matched": 6
+    },
+    "gematsu": {
+      "checkedAt": "2026-12-09T11:32:45Z",
+      "status": "success",
+      "lastSuccessAt": "2026-12-09T11:32:45Z",
+      "matched": 4
     }
   }
 }
