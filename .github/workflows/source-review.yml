@@ -1,0 +1,83 @@
+name: Review candidate official feeds
+on:
+  push:
+    branches: [source-review]
+permissions:
+  contents: read
+jobs:
+  inspect:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check site links, syndication notes and robots policy
+        run: |
+          python3 - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from html.parser import HTMLParser
+          from urllib.request import Request, urlopen
+          from urllib.robotparser import RobotFileParser
+          import re
+          import xml.etree.ElementTree as ET
+
+          probes = [
+              ('home', 'https://www.apple.com/newsroom/'),
+              ('home', 'https://www.apple.com.cn/newsroom/'),
+              ('terms', 'https://www.apple.com/rss/'),
+              ('terms', 'https://www.apple.com/legal/internet-services/terms/site.html'),
+              ('robots', 'https://www.apple.com/robots.txt'),
+              ('robots', 'https://www.apple.com.cn/robots.txt'),
+              ('feed', 'https://www.apple.com/newsroom/rss-feed.rss'),
+              ('feed', 'https://www.apple.com.cn/newsroom/rss-feed.rss'),
+              ('home', 'https://blog.playstation.com/'),
+              ('robots', 'https://blog.playstation.com/robots.txt'),
+              ('feed', 'https://blog.playstation.com/feed/'),
+              ('home', 'https://www.lego.com/en-us/aboutus/news'),
+          ]
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.parts = []
+                  self.links = []
+                  self.ignored = ''
+              def handle_starttag(self, tag, attrs):
+                  if tag in ('script', 'style'):
+                      self.ignored = tag
+                  for key, val in attrs:
+                      if key == 'href' and val and re.search(r'rss|/feed/?$|terms', val, re.I):
+                          self.links.append(val)
+              def handle_endtag(self, tag):
+                  if self.ignored == tag:
+                      self.ignored = ''
+              def handle_data(self, data):
+                  if not self.ignored:
+                      self.parts.append(data.strip())
+
+          def inspect(probe):
+              kind, url = probe
+              try:
+                  with urlopen(Request(url, headers={'User-Agent': 'BrandRadar/1.0 (+https://github.com/gtxyqjc/brand-radar)'}), timeout=12) as response:
+                      body = response.read(2_000_000).decode('utf-8-sig', errors='replace')
+                      result = [f'{response.status} {response.geturl()} {response.headers.get_content_type()}']
+                  if kind == 'feed':
+                      root = ET.fromstring(body)
+                      result.append(str([(item.findtext('title'), item.findtext('link'), item.findtext('pubDate')) for item in root.findall('./channel/item')[:5]]))
+                  elif kind == 'robots':
+                      parser = RobotFileParser()
+                      parser.parse(body.splitlines())
+                      for path in ('/newsroom/rss-feed.rss', '/newsroom/', '/feed/'):
+                          result.append(f'{path}: {parser.can_fetch("BrandRadar", path)}')
+                  else:
+                      page = Page()
+                      page.feed(body)
+                      result.extend(sorted(set(page.links))[:20])
+                      if kind == 'terms':
+                          result.extend(piece[:1300] for piece in page.parts if re.search(r'RSS|page.scrape|syndicat|redistribut|personal.+non.commercial', piece, re.I))
+                  return '\n'.join(result)
+              except Exception as error:
+                  return f'{url}: {error}'
+
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              for result in pool.map(inspect, probes):
+                  print(result)
+          PY
