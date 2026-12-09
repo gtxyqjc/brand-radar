@@ -104,9 +104,13 @@ def inspect(candidate):
             page.feed(body)
             if key == "siteUrl":
                 links = sorted({link for link in page.links if re.search(r"rss|/feed/?$", link, re.I)})
-                results.append(f"official page {status} {mime} {address}; RSS links: {' '.join(links[:5])}")
+                policy_links = sorted({link for link in page.links if re.search(r"terms|legal|disclaimer|privacy|copyright|/rules|/agreement|\babout\b|\bcontact\b", link, re.I)})[:15]
+                results.append(f"official page {status} {mime} {address}; RSS links: {' '.join(links[:5])}; policy links: {' '.join(policy_links)}")
+                if "/rss" in address:
+                    notes = [text[:320] for text in page.text if re.search(r"RSS.{0,60}(free|subscrib|syndicat|website)|订阅", text, re.I)]
+                    results.extend(notes[:5])
             else:
-                pattern = r"robot|automat|scrap|text.and.data|syndicat|redistribut|RSS|转载|抓取|订阅|自动|复制"
+                pattern = r"robots?\b|spider|crawl|scrap|text.and.data|syndicat|redistribut|RSS.{0,50}(feed|use)|转载|抓取|订阅|复制|自动.{0,20}(获取|访问)"
                 notes = [part[:500] for part in page.text if re.search(pattern, part, re.I)]
                 results.append(f"terms {status} {address}: {' | '.join(notes[:5]) or 'manual review needed'}")
         except (OSError, ValueError) as error:
