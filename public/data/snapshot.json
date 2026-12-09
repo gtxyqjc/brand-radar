@@ -1,6 +1,110 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": null,
-  "articles": [],
-  "checks": {}
+  "lastSuccessfulCheckAt": "2026-12-09T11:01:51Z",
+  "articles": [
+    {
+      "id": "b029f643b001d9cc2fc85280",
+      "brandId": "tech-01",
+      "sourceId": "apple-cn-rss",
+      "sourceName": "Apple 中国大陆新闻室",
+      "title": "Apple 播客揭晓 2026 年热门节目并推出“播客回忆”功能",
+      "category": "launch",
+      "url": "https://www.apple.com.cn/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:01:51Z",
+      "eventDate": null
+    },
+    {
+      "id": "34c4b6549162ad027a75c306",
+      "brandId": "tech-01",
+      "sourceId": "apple-cn-rss",
+      "sourceName": "Apple 中国大陆新闻室",
+      "title": "Apple Music 音乐回忆推出重新设计的音乐集锦和历年总览视图",
+      "category": "launch",
+      "url": "https://www.apple.com.cn/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:01:51Z",
+      "eventDate": null
+    },
+    {
+      "id": "9ebb652f4bce70a9df8c6641",
+      "brandId": "tech-01",
+      "sourceId": "apple-cn-rss",
+      "sourceName": "Apple 中国大陆新闻室",
+      "title": "Apple 发布配备 PROLED XDR 显示屏的突破性 MacBook Pro",
+      "category": "launch",
+      "url": "https://www.apple.com.cn/newsroom/2026/10/apple-unveils-groundbreaking-macbook-pro-with-proled-xdr-display/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:01:51Z",
+      "eventDate": null
+    },
+    {
+      "id": "0cdaf1d076ac63907a9beffb",
+      "brandId": "tech-01",
+      "sourceId": "apple-cn-rss",
+      "sourceName": "Apple 中国大陆新闻室",
+      "title": "Apple 发布搭载 M6 芯片的新款 14 英寸 MacBook Pro",
+      "category": "launch",
+      "url": "https://www.apple.com.cn/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:01:51Z",
+      "eventDate": null
+    },
+    {
+      "id": "f3eaea9541d52150864ae1f5",
+      "brandId": "tech-01",
+      "sourceId": "apple-cn-rss",
+      "sourceName": "Apple 中国大陆新闻室",
+      "title": "Apple 发布搭载 M6 芯片的新款 iMac",
+      "category": "launch",
+      "url": "https://www.apple.com.cn/newsroom/2026/10/apple-unveils-new-imac-with-m6/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:01:51Z",
+      "eventDate": null
+    },
+    {
+      "id": "f1033bd196954507d17d54c4",
+      "brandId": "tech-01",
+      "sourceId": "apple-cn-rss",
+      "sourceName": "Apple 中国大陆新闻室",
+      "title": "iPhone Duo 在全球 Apple Store 零售店正式发售",
+      "category": "launch",
+      "url": "https://www.apple.com.cn/newsroom/2026/10/iphone-duo-arrives-at-apple-store-locations-worldwide/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:01:51Z",
+      "eventDate": null
+    },
+    {
+      "id": "98d1598760ce9bd958f20ba4",
+      "brandId": "tech-01",
+      "sourceId": "apple-cn-rss",
+      "sourceName": "Apple 中国大陆新闻室",
+      "title": "Bünyamin Aydın 携 iPad Pro 推出全新时装系列“From Earth to Sky”",
+      "category": "launch",
+      "url": "https://www.apple.com.cn/newsroom/2026/10/bunyamin-aydins-new-collection-from-earth-to-sky-soars-with-ipad-pro/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:01:51Z",
+      "eventDate": null
+    },
+    {
+      "id": "7eaf34cf4e045c7d8197e242",
+      "brandId": "tech-01",
+      "sourceId": "apple-cn-rss",
+      "sourceName": "Apple 中国大陆新闻室",
+      "title": "Apple 发布新一代 HomePod mini",
+      "category": "launch",
+      "url": "https://www.apple.com.cn/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/",
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-09T11:01:51Z",
+      "eventDate": null
+    }
+  ],
+  "checks": {
+    "apple-cn-rss": {
+      "checkedAt": "2026-12-09T11:01:51Z",
+      "status": "success",
+      "lastSuccessAt": "2026-12-09T11:01:51Z",
+      "matched": 8
+    }
+  }
 }
