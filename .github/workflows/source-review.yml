@@ -23,7 +23,7 @@ jobs:
           probes = [
               ('home', 'https://www.apple.com/newsroom/'),
               ('home', 'https://www.apple.com.cn/newsroom/'),
-              ('terms', 'https://www.apple.com/rss/'),
+              ('terms', 'https://www.playstation.com/legal/terms-of-use/'),
               ('terms', 'https://www.apple.com/legal/internet-services/terms/site.html'),
               ('robots', 'https://www.apple.com/robots.txt'),
               ('robots', 'https://www.apple.com.cn/robots.txt'),
@@ -61,7 +61,10 @@ jobs:
                       result = [f'{response.status} {response.geturl()} {response.headers.get_content_type()}']
                   if kind == 'feed':
                       root = ET.fromstring(body)
-                      result.append(str([(item.findtext('title'), item.findtext('link'), item.findtext('pubDate')) for item in root.findall('./channel/item')[:5]]))
+                      nodes = [item for item in root.iter() if item.tag.rsplit('}', 1)[-1] in ('item', 'entry')]
+                      result.append(f'{root.tag}: {len(nodes)} items')
+                      for item in nodes[:5]:
+                          result.append(str([(child.tag.rsplit('}', 1)[-1], child.get('href') or child.text) for child in item if child.tag.rsplit('}', 1)[-1] in ('title', 'link', 'pubDate', 'published', 'updated')]))
                   elif kind == 'robots':
                       parser = RobotFileParser()
                       parser.parse(body.splitlines())
@@ -72,7 +75,7 @@ jobs:
                       page.feed(body)
                       result.extend(sorted(set(page.links))[:20])
                       if kind == 'terms':
-                          result.extend(piece[:1300] for piece in page.parts if re.search(r'RSS|page.scrape|syndicat|redistribut|personal.+non.commercial', piece, re.I))
+                          result.extend(piece[:1300] for piece in page.parts if re.search(r'RSS|page.scrape|syndicat|redistribut|personal.+non.commercial|automated|robot', piece, re.I))
                   return '\n'.join(result)
               except Exception as error:
                   return f'{url}: {error}'
