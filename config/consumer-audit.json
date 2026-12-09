@@ -1,15 +1,127 @@
 [
-  {"id":"socialbeta-campaigns","url":"https://socialbeta.com/campaign","format":"html","linkPattern":"/campaign/","details":true,"termsUrl":"https://socialbeta.com/about/user"},
-  {"id":"socialbeta-home","url":"https://socialbeta.com/","format":"html","linkPattern":"/campaign/","details":true},
-  {"id":"brandstar-radar","url":"https://radar.brandstar.com.cn/","format":"html","linkPattern":"/select/","details":true},
-  {"id":"brandstar-lifestyle-feed","url":"https://www.brandstar.com.cn/feed/?post_type=brandstar_select","format":"rss","details":true},
-  {"id":"smzdm","url":"https://www.smzdm.com/","format":"html","linkPattern":"/p/|/fenlei/","details":true},
-  {"id":"smzdm-feed","url":"https://www.smzdm.com/feed","format":"rss"},
-  {"id":"sina-brand-pages","url":"https://k.sina.com.cn/","format":"html","linkPattern":"/article_","details":true},
-  {"id":"weibo","url":"https://weibo.com/","format":"html","linkPattern":"/u/"},
-  {"id":"hypebeast-cn","url":"https://hypebeast.com/cn","format":"html","linkPattern":"/cn/20","details":true,"termsUrl":"https://hypebeast.com/cn/terms"},
-  {"id":"popbee","url":"https://popbee.com/feed","format":"rss","termsUrl":"https://popbee.com/terms"},
-  {"id":"luckin-website","url":"https://www.lkcoffee.com/","format":"html","linkPattern":"活动|/news","details":true},
-  {"id":"heytea","url":"https://www.heytea.com/","format":"html","linkPattern":"活动|/news","details":true},
-  {"id":"popmart","url":"https://www.popmart.com/cn","format":"html","linkPattern":"/products/|/news","details":true}
+  {
+    "id": "socialbeta-campaigns",
+    "url": "https://socialbeta.com/campaign",
+    "format": "html",
+    "linkPattern": "/campaign/",
+    "details": true,
+    "termsUrl": "https://socialbeta.com/about/user"
+  },
+  {
+    "id": "socialbeta-home",
+    "url": "https://socialbeta.com/",
+    "format": "html",
+    "linkPattern": "/campaign/",
+    "details": true
+  },
+  {
+    "id": "brandstar-radar",
+    "url": "https://radar.brandstar.com.cn/",
+    "format": "html",
+    "linkPattern": "/select/",
+    "details": true
+  },
+  {
+    "id": "brandstar-lifestyle-feed",
+    "url": "https://www.brandstar.com.cn/feed/?post_type=brandstar_select",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "smzdm",
+    "url": "https://www.smzdm.com/",
+    "format": "html",
+    "linkPattern": "/p/|/fenlei/",
+    "details": true
+  },
+  {
+    "id": "smzdm-feed",
+    "url": "https://www.smzdm.com/feed",
+    "format": "rss"
+  },
+  {
+    "id": "sina-brand-pages",
+    "url": "https://k.sina.com.cn/",
+    "format": "html",
+    "linkPattern": "/article_",
+    "details": true
+  },
+  {
+    "id": "weibo",
+    "url": "https://weibo.com/",
+    "format": "html",
+    "linkPattern": "/u/"
+  },
+  {
+    "id": "hypebeast-cn",
+    "url": "https://hypebeast.com/cn",
+    "format": "html",
+    "linkPattern": "/cn/20",
+    "details": true,
+    "termsUrl": "https://hypebeast.com/cn/terms"
+  },
+  {
+    "id": "popbee",
+    "url": "https://popbee.com/feed",
+    "format": "rss",
+    "termsUrl": "https://popbee.com/terms"
+  },
+  {
+    "id": "luckin-website",
+    "url": "https://www.lkcoffee.com/",
+    "format": "html",
+    "linkPattern": "活动|/news",
+    "details": true
+  },
+  {
+    "id": "heytea",
+    "url": "https://www.heytea.com/",
+    "format": "html",
+    "linkPattern": "活动|/news",
+    "details": true
+  },
+  {
+    "id": "popmart",
+    "url": "https://www.popmart.com/cn",
+    "format": "html",
+    "linkPattern": "/products/|/news",
+    "details": true
+  },
+  {
+    "id": "smzdm-sitemap",
+    "url": "https://www.smzdm.com/sitemap.html",
+    "format": "html",
+    "linkPattern": "/fenlei/",
+    "details": true,
+    "termsUrl": "https://zhiyou.m.smzdm.com/protocol/?pageKey=user_agreement"
+  },
+  {
+    "id": "hypebeast-cn-edition",
+    "url": "https://hypebeast.cn/",
+    "format": "html",
+    "linkPattern": "/20",
+    "details": true,
+    "termsUrl": "https://hypebeast.com/terms"
+  },
+  {
+    "id": "chinese-food-wiki-candidate",
+    "url": "https://www.chinesefoodwiki.org/",
+    "format": "html",
+    "linkPattern": "茶饮|联名|tea",
+    "details": true
+  },
+  {
+    "id": "popmart-news",
+    "url": "https://www.popmart.com/",
+    "format": "html",
+    "linkPattern": "/products/|/news",
+    "details": true
+  },
+  {
+    "id": "mixue",
+    "url": "https://www.mixue.com/",
+    "format": "html",
+    "linkPattern": "news|activity",
+    "details": true
+  }
 ]

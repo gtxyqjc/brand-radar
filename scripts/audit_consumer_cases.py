@@ -85,7 +85,7 @@ def audit():
                 parser.feed(content)
                 listings += parser.rows
             else:
-                feeds += [(title, urljoin(address, link), day) for title, link, day, _ in feed_entries(content)]
+                feeds += [(title, urljoin(address, link), day) for title, link, day, *_ in feed_entries(content)]
             print(f"{status} {mime} {address}")
         except (OSError, ValueError, SyntaxError) as error:
             print(f"{type(error).__name__} {url}: {error}")
