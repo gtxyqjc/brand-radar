@@ -1,7 +1,28 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-09T11:49:16Z",
+  "lastSuccessfulCheckAt": "2026-12-10T01:31:45Z",
   "articles": [
+    {
+      "id": "1c7c7128c6414d4184424e40",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "苹果印度海得拉巴首家 Apple Store 明日开业，iPhone、iPad、Mac 专属壁纸已上线",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/039/542.htm",
+      "publishedAt": "2026-12-09T15:04:39Z",
+      "firstSeenAt": "2026-12-10T01:31:45Z",
+      "eventDate": "2026-12-10",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "summaryZh": "活动或发售日期：2026-12-10。"
+    },
     {
       "id": "974f75f98fff9ba2009bb0e3",
       "brandId": "sports-08",
@@ -21,7 +42,16 @@
       "ingest": "automatic",
       "regions": [],
       "campaignMarker": null,
-      "summaryZh": "活动或发售日期：2026-12-08。"
+      "summaryZh": "活动或发售日期：2026-12-08。",
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/lululemon-ventscape-running-vest-20261201/",
+          "title": "lululemon 推出 Ventscape™ 跑步马甲，将于 12 月 8 日在中国率先上市",
+          "ingest": "automatic"
+        }
+      ]
     },
     {
       "id": "e9bd88697b5495e38a7ea693",
@@ -45,7 +75,16 @@
       ],
       "campaignMarker": null,
       "summaryZh": "适用地区：上海。",
-      "city": "上海"
+      "city": "上海",
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/nike-shanghai-xinle-road-running-store-20261201/",
+          "title": "耐克上海新乐路跑步店焕新开业，集结装备体验、专业测试与跑者社群",
+          "ingest": "automatic"
+        }
+      ]
     },
     {
       "id": "7a98fb869a283fbe909379fb",
@@ -539,28 +578,10 @@
     }
   ],
   "checks": {
-    "apple-cn-rss": {
-      "checkedAt": "2026-12-09T11:49:16Z",
-      "status": "success",
-      "lastSuccessAt": "2026-12-09T11:49:16Z",
-      "matched": 4,
-      "brandIds": [
-        "tech-01"
-      ]
-    },
-    "ithome": {
-      "checkedAt": "2026-12-09T11:49:16Z",
-      "status": "success",
-      "lastSuccessAt": "2026-12-09T11:49:16Z",
-      "matched": 1,
-      "brandIds": [
-        "tech-01"
-      ]
-    },
     "brandstar-editorial": {
-      "checkedAt": "2026-12-09T11:49:16Z",
+      "checkedAt": "2026-12-10T01:31:45Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-09T11:49:16Z",
+      "lastSuccessAt": "2026-12-10T01:31:45Z",
       "matched": 2,
       "brandIds": [
         "sports-01",
@@ -568,11 +589,29 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-09T11:49:16Z",
+      "checkedAt": "2026-12-10T01:31:45Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-09T11:49:16Z",
+      "lastSuccessAt": "2026-12-10T01:31:45Z",
       "matched": 0,
       "brandIds": []
+    },
+    "apple-cn-rss": {
+      "checkedAt": "2026-12-10T01:31:45Z",
+      "status": "success",
+      "lastSuccessAt": "2026-12-10T01:31:45Z",
+      "matched": 4,
+      "brandIds": [
+        "tech-01"
+      ]
+    },
+    "ithome": {
+      "checkedAt": "2026-12-10T01:31:45Z",
+      "status": "success",
+      "lastSuccessAt": "2026-12-10T01:31:45Z",
+      "matched": 1,
+      "brandIds": [
+        "tech-01"
+      ]
     }
   }
 }
