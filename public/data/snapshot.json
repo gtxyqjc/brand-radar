@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-10T01:31:45Z",
+  "lastSuccessfulCheckAt": "2026-12-13T07:37:35Z",
   "articles": [
+    {
+      "id": "b0e2a6c4e4839c8490a36df2",
+      "brandId": "ip-09",
+      "brandIds": [
+        "ip-09"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "漫威《复仇者联盟 5》全新打戏片段发布：复联对上 X 战警，内地 12 月 16 日全球领先上映",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/041/127.htm",
+      "publishedAt": "2026-12-13T04:45:09Z",
+      "firstSeenAt": "2026-12-13T07:37:35Z",
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null
+    },
     {
       "id": "1c7c7128c6414d4184424e40",
       "brandId": "tech-01",
@@ -579,9 +599,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-10T01:31:45Z",
+      "checkedAt": "2026-12-13T07:37:35Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-10T01:31:45Z",
+      "lastSuccessAt": "2026-12-13T07:37:35Z",
       "matched": 2,
       "brandIds": [
         "sports-01",
@@ -589,27 +609,28 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-10T01:31:45Z",
+      "checkedAt": "2026-12-13T07:37:35Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-10T01:31:45Z",
+      "lastSuccessAt": "2026-12-13T07:37:35Z",
       "matched": 0,
       "brandIds": []
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-10T01:31:45Z",
+      "checkedAt": "2026-12-13T07:37:35Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-10T01:31:45Z",
+      "lastSuccessAt": "2026-12-13T07:37:35Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-10T01:31:45Z",
+      "checkedAt": "2026-12-13T07:37:35Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-10T01:31:45Z",
+      "lastSuccessAt": "2026-12-13T07:37:35Z",
       "matched": 1,
       "brandIds": [
+        "ip-09",
         "tech-01"
       ]
     }
