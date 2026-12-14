@@ -25,7 +25,10 @@ test('production build renders at project path and brand preferences survive ref
   await page.getByRole('button', { name: '打开全局搜索' }).click()
   await page.getByRole('textbox', { name: '搜索品牌与资讯' }).fill('MStand')
   await page.getByRole('dialog').locator('a[href^="#brands"]').getByText('M Stand', { exact: false }).first().click()
-  await expect(page.getByRole('heading', { name: 'M Stand' })).toBeVisible()
+  // Wait for the hash route to finish rendering before matching the brand. The
+  // previous page can contain several headlines referring to the same brand.
+  await expect(page).toHaveURL(/#brands\?q=/)
+  await expect(page.locator('.brand-card').getByRole('heading', { name: 'M Stand', exact: true })).toBeVisible()
   await page.getByRole('button', { name: '取消关注 M Stand', exact: true }).click()
   await page.reload()
   await expect(page.getByRole('button', { name: '关注 M Stand', exact: true })).toHaveAttribute('aria-pressed', 'false')
