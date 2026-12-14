@@ -1,7 +1,2034 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-13T07:37:35Z",
+  "lastSuccessfulCheckAt": "2026-12-14T09:11:55Z",
   "articles": [
+    {
+      "id": "882bc5f50a9cbea391d023c9",
+      "brandId": "partner-pane",
+      "brandIds": [
+        "partner-pane"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "PANE 泰国首店落地曼谷，同步开启六个月快闪空间",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
+      "publishedAt": "2026-12-10T15:25:11Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [
+        "资讯",
+        "PANE",
+        "品牌出海",
+        "曼谷",
+        "首店"
+      ],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "泰国"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：泰国。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "popup",
+        "store"
+      ]
+    },
+    {
+      "id": "36ef334bef808dbaa8616e75",
+      "brandId": "partner-bonpoint",
+      "brandIds": [
+        "partner-bonpoint"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "Bonpoint 发布 2027「昂羊出发」新春限定系列，推出成人同款",
+      "category": "limited",
+      "url": "https://www.brandstar.com.cn/articles/bonpoint-2027-chinese-new-year-collection/",
+      "publishedAt": "2026-12-07T15:59:22Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [
+        "资讯",
+        "Bonpoint",
+        "春节限定"
+      ],
+      "eventDate": "2026-12-04",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "summaryZh": "活动或发售日期：2026-12-04。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "limited",
+        "launch"
+      ]
+    },
+    {
+      "id": "285e07671899d2debc0ae5db",
+      "brandId": "partner-humanmade",
+      "brandIds": [
+        "partner-humanmade"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "HUMAN MADE 名古屋首店以公鸡吉祥物与在地联名开张",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11317/",
+      "publishedAt": "2026-12-14T07:41:26Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "store"
+      ]
+    },
+    {
+      "id": "3043f5d33881d6456a515890",
+      "brandId": "partner-malbon",
+      "brandIds": [
+        "partner-malbon",
+        "partner-potr"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Malbon 与 POTR 推出漩涡绗缝高尔夫包袋系列",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11315/",
+      "publishedAt": "2026-12-14T07:30:21Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "8be8561b83fe67f554933c77",
+      "brandId": "partner-bape",
+      "brandIds": [
+        "partner-bape"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "BAPE 与 LISA 联名，把经典迷彩染成粉色",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11314/",
+      "publishedAt": "2026-12-14T06:29:50Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "22f439d676ce18305f0dbc56",
+      "brandId": "sports-02",
+      "brandIds": [
+        "sports-02"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "adidas 为河村勇辉推出首款球员版 Crazy Energy Japan PE",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11311/",
+      "publishedAt": "2026-12-14T05:59:16Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "4e084e97c4665aa2de7028f6",
+      "brandId": "partner-su",
+      "brandIds": [
+        "partner-su",
+        "partner-hysteric"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "女子摔角品牌SUKEBAN在东京办快闪，联名HYSTERIC GLAMOUR",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11309/",
+      "publishedAt": "2026-12-14T05:43:53Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "日本"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：日本。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "popup"
+      ]
+    },
+    {
+      "id": "57206715e7bcbf738c315a7e",
+      "brandId": "partner-palace",
+      "brandIds": [
+        "partner-palace",
+        "partner-winmau"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Palace Skateboards 与 Winmau 推出假日联名系列",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11312/",
+      "publishedAt": "2026-12-14T05:33:46Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion",
+        "shopping"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "68dfc20eff1d8c48012c2a12",
+      "brandId": "beauty-04",
+      "brandIds": [
+        "beauty-04"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Le Labo 移动快闪卡车登陆东京龟有",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11306/",
+      "publishedAt": "2026-12-14T05:18:31Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "日本"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：日本。",
+      "industryIds": [
+        "beauty"
+      ],
+      "newsTypes": [
+        "popup"
+      ]
+    },
+    {
+      "id": "e9c5477d1cbcf8773281873e",
+      "brandId": "partner-lola",
+      "brandIds": [
+        "partner-lola",
+        "partner-rare"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Lola Blankets 与 Rare Beauty 推出联名毛毯",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11305/",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "shopping",
+        "beauty"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "bc74d984fd3196d0d8524084",
+      "brandId": "partner-apc",
+      "brandIds": [
+        "partner-apc",
+        "partner-native"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "A.P.C. 与 Native Union 联名推出电话听筒",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11296/",
+      "publishedAt": "2026-12-14T04:36:22Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "法国"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：法国。",
+      "industryIds": [
+        "fashion",
+        "shopping"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "0117f7d6555dfcf9fcc27b2b",
+      "brandId": "partner-burberry",
+      "brandIds": [
+        "partner-burberry"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Burberry 170 周年推出八款香水「Prosum」系列",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11291/",
+      "publishedAt": "2026-12-14T02:00:14Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion",
+        "beauty"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "49ece7d2c5f511784686b72f",
+      "brandId": "toys-04",
+      "brandIds": [
+        "toys-04",
+        "partner-van-gogh"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "乐高与梵高博物馆推出《盛开的杏花》积木套装",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11316/",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "toys",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "9c78d8f90a9dcb4d72cf1dce",
+      "brandId": "partner-bape",
+      "brandIds": [
+        "partner-bape"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "BAPE 与 LISA 推出联名系列，以专辑角色 KIKI 为灵感",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11295/",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "74d1fd5e5c2595346b776bf7",
+      "brandId": "partner-yeye",
+      "brandIds": [
+        "partner-yeye",
+        "partner-life-makeover"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "爷爷不泡茶联名《以闪亮之名》推出草莓限定",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11293/",
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": "2026-12-04",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "中国大陆",
+        "上海"
+      ],
+      "campaignMarker": "草莓季",
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11293/",
+          "title": "爷爷不泡茶联名《以闪亮之名》推出草莓限定",
+          "ingest": "automatic"
+        },
+        {
+          "sourceId": "taptap-official-announcement",
+          "name": "以闪亮之名 · TapTap 公告",
+          "url": "https://www.taptap.cn/moment/875080021373354085",
+          "title": "「以闪亮之名 × 爷爷不泡茶」联动即将开启",
+          "ingest": "editorial"
+        },
+        {
+          "sourceId": "sina-consumer-report",
+          "name": "新浪财经 · 消费报道",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcerym7630592.shtml",
+          "title": "五角场又挤爆了！“爆款茶饮”品牌独家联名快闪空降杨浦……",
+          "ingest": "editorial"
+        },
+        {
+          "sourceId": "consumer-food-wiki",
+          "name": "Chinese Food Wiki 茶饮联名时间线",
+          "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
+          "title": "Drink IP Collab Timeline",
+          "ingest": "editorial",
+          "shared": true
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "title": "官方公告所列联动开启日",
+          "url": "https://www.taptap.cn/moment/875080021373354085"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "上海杨浦快闪开始（维基时间线及媒体交叉核对）",
+          "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+        },
+        {
+          "date": "2026-12-06",
+          "title": "上海快闪最后一天（维基时间线）",
+          "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+        }
+      ],
+      "campaignId": "yeye-life-makeover-2026",
+      "summaryZh": "游戏方在 TapTap 公告称联动于 12 月 4 日开启。新浪报道核实了上海杨浦百联 ZX 造趣场快闪；时间线记录快闪为 12 月 5 日至 6 日，不能据此判断全国联动是否结束。",
+      "titleZh": "爷爷不泡茶 × 以闪亮之名：草莓季联动与上海快闪",
+      "reviewedAt": "2026-12-09",
+      "industryIds": [
+        "coffee",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "popup"
+      ]
+    },
+    {
+      "id": "befd44475f05c84414532a05",
+      "brandId": "partner-vans",
+      "brandIds": [
+        "partner-vans"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Vans 与 Andrew Skate 联名 Era 59 扩大发售",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11252/",
+      "publishedAt": "2026-12-11T18:02:04Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "6b9676124bff659757f67cd4",
+      "brandId": "partner-marly",
+      "brandIds": [
+        "partner-marly"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Parfums de Marly 在巴黎皇家宫殿办热气球快闪",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11240/",
+      "publishedAt": "2026-12-11T11:40:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "法国"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：法国。",
+      "industryIds": [
+        "beauty"
+      ],
+      "newsTypes": [
+        "popup"
+      ]
+    },
+    {
+      "id": "f59196a6d84525f5b378edb0",
+      "brandId": "ip-09",
+      "brandIds": [
+        "ip-09"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Trapstar 与 Marvel 推出三款末日主题球鞋",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11232/",
+      "publishedAt": "2026-12-11T09:18:46Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion",
+        "ip"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "26fd641d72d6dba086b77997",
+      "brandId": "partner-ape",
+      "brandIds": [
+        "partner-ape",
+        "partner-emis"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "AAPE 与 emis 首次联名，东京迷彩遇上首尔 Y2K",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11233/",
+      "publishedAt": "2026-12-11T09:08:18Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "日本",
+        "韩国"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：日本、韩国。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "1adffbef9408f41730f08c59",
+      "brandId": "partner-vans",
+      "brandIds": [
+        "partner-vans"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "INVINCIBLE 与 Vans 三度联名推出「Crash Work」",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11226/",
+      "publishedAt": "2026-12-11T08:20:53Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "89a24c83932ef537d3fc141d",
+      "brandId": "partner-timberland",
+      "brandIds": [
+        "partner-timberland"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Timberland 首度联名 Fragment design 推出三款鞋履",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11235/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "d3f9481670b01b87365f7fc4",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Nike 携手《铁拳》推出 King 联名系列",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11213/",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "268c9597096031bc0f696c57",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Ferg 谈在 Fat Joe 门店发布手绘 Nike Air Force 1",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11198/",
+      "publishedAt": "2026-12-10T22:12:31Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "ef4cc94837385b339802a6f9",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Nike SB 与 PAISABOYS 联名重塑 P-Rod 1",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11184/",
+      "publishedAt": "2026-12-10T17:44:47Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "985ec2d683bf2a9a56f74b95",
+      "brandId": "partner-ugg",
+      "brandIds": [
+        "partner-ugg"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Blank Street 与 Ugg 联名推出节日杯套",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11170/",
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "35ce839933cf4d68000b8739",
+      "brandId": "sports-02",
+      "brandIds": [
+        "sports-02"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "adidas Originals 推出 2026 假日宠物服饰系列",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11158/",
+      "publishedAt": "2026-12-10T08:12:11Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion",
+        "pets"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "97b96fb293c0a875fd814cb2",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "StreetSouk 与 Nike 首度联名 Air Force 1 Low",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11155/",
+      "publishedAt": "2026-12-10T07:33:55Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "009b12ed87bab852d0186fc1",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Kith 与 Nike 联名系列发售，含亲子鞋款",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11156/",
+      "publishedAt": "2026-12-10T07:30:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "154023a87d536a12fd7371bc",
+      "brandId": "sports-07",
+      "brandIds": [
+        "sports-07"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "66°North 与 HOKA 首度联名重塑 Tor Ultra Lo",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11151/",
+      "publishedAt": "2026-12-10T07:00:07Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "57345783271cb05768990d5f",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Nike 与《铁拳》把游戏内 King 联名做成实物",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11132/",
+      "publishedAt": "2026-12-10T02:45:09Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "2c8b61592c0b6890e87fdaf3",
+      "brandId": "partner-malbon",
+      "brandIds": [
+        "partner-malbon"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Malbon Golf 联手上马推出限定系列与趣味挑战",
+      "category": "limited",
+      "url": "https://www.brandstar.com.cn/select/11130/",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "limited",
+        "launch"
+      ]
+    },
+    {
+      "id": "3b40a0766a61bb79fb528a51",
+      "brandId": "partner-newbalance",
+      "brandIds": [
+        "partner-newbalance"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "New Balance 推出 Made in UK 991v1 奢华皮革版",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11115/",
+      "publishedAt": "2026-12-09T18:29:44Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": "2026-12-17",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "summaryZh": "活动或发售日期：2026-12-17。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "b2e52e787101d2501f5100a6",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "耐克推出 World of Race 加码跑步业务",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11102/",
+      "publishedAt": "2026-12-09T14:01:15Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "5b5f6b3186835577047d6455",
+      "brandId": "partner-pandora",
+      "brandIds": [
+        "partner-pandora"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Pandora 在涩谷开设假日快闪店，设置限定吊饰自动贩卖机",
+      "category": "limited",
+      "url": "https://www.brandstar.com.cn/select/11090/",
+      "publishedAt": "2026-12-09T09:59:17Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "日本"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：日本。",
+      "industryIds": [
+        "shopping"
+      ],
+      "newsTypes": [
+        "limited",
+        "popup"
+      ]
+    },
+    {
+      "id": "46edc077c01a24d10836c2eb",
+      "brandId": "partner-hanwag",
+      "brandIds": [
+        "partner-hanwag",
+        "partner-jjjjound"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Hanwag 与 JJJJound 首次联名推出 Lhasa II 登山靴",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11093/",
+      "publishedAt": "2026-12-09T09:59:07Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "72afb93add225a3eb69745e9",
+      "brandId": "partner-peuterey",
+      "brandIds": [
+        "partner-peuterey"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "PEUTEREY 哈尔滨开中国首店，规划 40 家门店",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11088/",
+      "publishedAt": "2026-12-09T09:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "哈尔滨"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：哈尔滨。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "store"
+      ]
+    },
+    {
+      "id": "3b0311cadf054c793a885116",
+      "brandId": "fashion-11",
+      "brandIds": [
+        "fashion-11"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "BEAMS PLUS 在洛杉矶开出美国首家常设门店",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11086/",
+      "publishedAt": "2026-12-09T08:20:35Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "日本",
+        "美国"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：日本、美国。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "store"
+      ]
+    },
+    {
+      "id": "dcc75814f4938dc1294f7d13",
+      "brandId": "partner-timberland",
+      "brandIds": [
+        "partner-timberland",
+        "partner-denim-tears"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Timberland 与 Denim Tears 首次联名重塑经典靴",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11087/",
+      "publishedAt": "2026-12-09T08:20:19Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11087/",
+          "title": "Timberland 与 Denim Tears 首次联名重塑经典靴",
+          "ingest": "automatic"
+        },
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11058/",
+          "title": "Timberland 与 Denim Tears 首次联名推出限量靴款",
+          "ingest": "automatic"
+        }
+      ],
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "48ba7c8dbe99d361b76fe521",
+      "brandId": "partner-timberland",
+      "brandIds": [
+        "partner-timberland",
+        "partner-denim-tears"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Timberland 首次联名 Denim Tears 推出六款单品",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11066/",
+      "publishedAt": "2026-12-09T01:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "cf9422d0d1086dbc98a296e4",
+      "brandId": "partner-malbon",
+      "brandIds": [
+        "partner-malbon"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Malbon 与 UNDEFEATED 第三度联名，转向高尔夫本位",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11039/",
+      "publishedAt": "2026-12-08T15:30:37Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "0ccdbe67c5c94e97f0a73019",
+      "brandId": "partner-pokemon",
+      "brandIds": [
+        "partner-pokemon",
+        "partner-potr"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Pokémon 与 POTR 推出 30 周年联名系列",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11019/",
+      "publishedAt": "2026-12-08T09:00:02Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11019/",
+          "title": "Pokémon 与 POTR 推出 30 周年联名系列",
+          "ingest": "automatic"
+        },
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11015/",
+          "title": "Pokémon 与 POTR 推出 30 周年联名包袋系列",
+          "ingest": "automatic"
+        }
+      ],
+      "industryIds": [
+        "fashion",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "19db171c05d1720d29c97543",
+      "brandId": "partner-newbalance",
+      "brandIds": [
+        "partner-newbalance"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Basketcase 与 New Balance 推出全黑 204L「BLINDSPOT」",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11014/",
+      "publishedAt": "2026-12-08T07:29:37Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "af3ae6ee551bd8018f30ec68",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Cactus Plant Flea Market 与 Nike 推出 Air Flea 1 三色",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11010/",
+      "publishedAt": "2026-12-08T07:05:43Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "27b8f4a89c88ef9f0c96cbc1",
+      "brandId": "sports-04",
+      "brandIds": [
+        "sports-04"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "atmos 与 ASICS 推出首款联名 GEL-TOKYO",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11005/",
+      "publishedAt": "2026-12-08T06:26:21Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "8f68b242dddf1f53bb36069b",
+      "brandId": "partner-pokemon",
+      "brandIds": [
+        "partner-pokemon",
+        "partner-potr"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "POTR 与宝可梦联名推出五款包袋",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/10993/",
+      "publishedAt": "2026-12-08T01:55:11Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "c34ba540aaf70e3f0cc98ffc",
+      "brandId": "coffee-11",
+      "brandIds": [
+        "coffee-11"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "喜茶官宣许飞为灵感好友，释出访谈视频与周边",
+      "category": "limited",
+      "url": "https://www.brandstar.com.cn/select/11068/",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee"
+      ],
+      "newsTypes": [
+        "limited"
+      ]
+    },
+    {
+      "id": "ebdb9310cc3ede4edaecf51b",
+      "brandId": "sports-07",
+      "brandIds": [
+        "sports-07"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Hoka 在布鲁克林威廉斯堡开出首店",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/10985/",
+      "publishedAt": "2026-12-07T18:20:47Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "store"
+      ]
+    },
+    {
+      "id": "ac7ed8ab03156590ea220be6",
+      "brandId": "sports-07",
+      "brandIds": [
+        "sports-07"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Hoka 在布鲁克林开出纽约第三家门店",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/10981/",
+      "publishedAt": "2026-12-07T17:17:37Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "美国"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：美国。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "store"
+      ]
+    },
+    {
+      "id": "81f670078e76fd9c8809ec1f",
+      "brandId": "partner-palace",
+      "brandIds": [
+        "partner-palace"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Palace 与 Carhartt WIP 再联手推出假日系列",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/10966/",
+      "publishedAt": "2026-12-07T12:15:22Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "72b906e160be83d544ad26d2",
+      "brandId": "coffee-11",
+      "brandIds": [
+        "coffee-11",
+        "toys-01"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "刚官宣！喜茶x泡泡玛特sp联动来了！",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/371151",
+      "publishedAt": "2026-12-10T07:30:00Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee",
+        "toys"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "931c279482fe40093abf2cad",
+      "brandId": "coffee-01",
+      "brandIds": [
+        "coffee-01",
+        "partner-barbour"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "M Stand携手Barbour推出圣诞联名系列",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/371135",
+      "publishedAt": "2026-12-10T03:30:52Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "英国"
+      ],
+      "campaignMarker": "圣诞联名",
+      "summaryZh": "适用地区：英国。",
+      "industryIds": [
+        "coffee",
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "d03e04e86a162c5301744ab0",
+      "brandId": "partner-mixue",
+      "brandIds": [
+        "partner-mixue",
+        "partner-goodme"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "古茗、蜜雪冰城等多个茶饮品牌开启年末促销",
+      "category": "launch",
+      "url": "https://www.ganhuoku.cn/archives/371110",
+      "publishedAt": "2026-12-09T07:30:23Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee"
+      ],
+      "newsTypes": [
+        "launch",
+        "offer"
+      ]
+    },
+    {
+      "id": "c15e63bd3221b96e25506b0a",
+      "brandId": "partner-mixue",
+      "brandIds": [
+        "partner-mixue",
+        "partner-daomu"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "蜜雪冰城携手《盗墓笔记》推出联名企划",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/371046",
+      "publishedAt": "2026-12-08T07:30:58Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": "2026-12-14",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "summaryZh": "活动或发售日期：2026-12-14。",
+      "industryIds": [
+        "coffee",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "61006d78cea582ef484b83c1",
+      "brandId": "toys-01",
+      "brandIds": [
+        "toys-01",
+        "partner-honor-of-kings"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "泡泡玛特携手《王者荣耀》推出联名手办",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/371048",
+      "publishedAt": "2026-12-08T04:30:47Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": "2026-12-10",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "summaryZh": "活动或发售日期：2026-12-10。",
+      "industryIds": [
+        "toys",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "68a5dde5a716eb2706459eb1",
+      "brandId": "partner-descente",
+      "brandIds": [
+        "partner-descente"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "迪桑特携手吴彦祖推出联名系列",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/371057",
+      "publishedAt": "2026-12-08T01:30:49Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "405faec2fee4b8eeb17cf12a",
+      "brandId": "coffee-13",
+      "brandIds": [
+        "coffee-13"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "国风双向奔赴！霸王茶姬联动逆水寒手游",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/370925",
+      "publishedAt": "2026-12-06T08:30:56Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "d8ecf63a2e1a54bba2d2b8cd",
+      "brandId": "coffee-02",
+      "brandIds": [
+        "coffee-02",
+        "partner-pokemon"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "星巴克宝可梦联名芝士拿铁上线",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/370906",
+      "publishedAt": "2026-12-04T08:30:56Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab"
+      ]
+    },
+    {
+      "id": "848d022b426e10edbd148b14",
+      "brandId": "coffee-03",
+      "brandIds": [
+        "coffee-03",
+        "partner-spongebob"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "瑞幸海绵宝宝暖冬联名上新",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/370831",
+      "publishedAt": "2026-12-02T07:30:44Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "中国大陆"
+      ],
+      "campaignMarker": null,
+      "references": [
+        {
+          "sourceId": "ganhuoku-industry",
+          "name": "广告人干货库",
+          "url": "https://www.ganhuoku.cn/archives/370831",
+          "title": "瑞幸海绵宝宝暖冬联名上新",
+          "ingest": "automatic"
+        },
+        {
+          "sourceId": "consumer-food-wiki",
+          "name": "Chinese Food Wiki 茶饮联名时间线",
+          "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
+          "title": "Drink IP Collab Timeline",
+          "ingest": "editorial",
+          "shared": true
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "title": "百科时间线所列到手记录，非官宣发售日",
+          "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "行业媒体报道再次联名与主题杯具",
+          "url": "https://www.ganhuoku.cn/archives/370831"
+        }
+      ],
+      "publishedOn": "2026-12-02",
+      "campaignId": "luckin-spongebob-winter-2026",
+      "variants": [
+        "9 款主题杯具（据行业报道）",
+        "海盐坚果美式",
+        "海盐坚果拿铁"
+      ],
+      "summaryZh": "行业报道确认这是再次合作，推出海盐坚果美式、海盐坚果拿铁及角色杯具。百科时间线依据到手记录列出 12 月 1 日，未查到有日期的官宣或结束公告。",
+      "titleZh": "瑞幸 × 海绵宝宝暖冬联名再上线",
+      "reviewedAt": "2026-12-09",
+      "industryIds": [
+        "coffee",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "2ff6490d684fa092122a6f98",
+      "brandId": "partner-mixue",
+      "brandIds": [
+        "partner-mixue",
+        "partner-daomu"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "平价茶饮撞上顶流 IP，蜜雪这波联名戳中稻米",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/370547",
+      "publishedAt": "2026-12-01T02:30:07Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": "2026-12-14",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "summaryZh": "活动或发售日期：2026-12-14。",
+      "industryIds": [
+        "coffee",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "1202521d2a91facaf7d2b7f7",
+      "brandId": "coffee-01",
+      "brandIds": [
+        "coffee-01",
+        "partner-smart"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "M Stand × smart 联名，用咖啡拓宽生活半径",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/370455",
+      "publishedAt": "2026-11-27T08:30:34Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee",
+        "shopping"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "13e62969db42e86b41b9e5ee",
+      "brandId": "partner-yeye",
+      "brandIds": [
+        "partner-yeye"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "爷爷不泡茶联动葫芦兄弟，喊你来救爷爷",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/370347",
+      "publishedAt": "2026-11-25T06:30:34Z",
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "25300c6bec64190faf493b64",
+      "sourceId": "consumer-food-wiki",
+      "sourceName": "Chinese Food Wiki 茶饮联名时间线",
+      "sourceKind": "media",
+      "brandId": "coffee-03",
+      "brandIds": [
+        "coffee-03",
+        "partner-genshin"
+      ],
+      "title": "Luckin Coffee × Genshin Impact — Drink IP Collab Timeline",
+      "titleZh": "瑞幸 × 原神：冬日茶会联名预告待核实",
+      "summaryZh": "Chinese Food Wiki 时间线列出 12 月 14 日和 21 日的两批周边预告。所引视频路径被 robots 排除，所引媒体链接返回 403，因此正式发售日期仍待独立核对。",
+      "priority": "consumer",
+      "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
+      "references": [
+        {
+          "sourceId": "consumer-food-wiki",
+          "name": "Chinese Food Wiki 茶饮联名时间线",
+          "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
+          "title": "Drink IP Collab Timeline",
+          "ingest": "editorial",
+          "shared": true
+        }
+      ],
+      "primaryReferenceShared": true,
+      "ingest": "editorial",
+      "reviewedAt": "2026-12-09",
+      "eventDate": null,
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-14T09:11:55Z",
+      "publishedOn": null,
+      "regions": [],
+      "category": "collab",
+      "campaignMarker": null,
+      "campaignId": "luckin-genshin-winter-2026",
+      "expectedOn": "2026-12-14",
+      "timeline": [
+        {
+          "date": "2026-12-14",
+          "title": "第三方时间线预告首批杯款与周边，待核实",
+          "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "第三方时间线预告后续杯套及挂件，待核实",
+          "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+        }
+      ],
+      "industryIds": [
+        "coffee",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab",
+        "limited",
+        "launch",
+        "preview"
+      ]
+    },
     {
       "id": "b0e2a6c4e4839c8490a36df2",
       "brandId": "ip-09",
@@ -17,10 +2044,17 @@
       "publishedAt": "2026-12-13T04:45:09Z",
       "firstSeenAt": "2026-12-13T07:37:35Z",
       "eventDate": null,
-      "priority": "consumer",
+      "priority": "archive",
       "ingest": "automatic",
       "regions": [],
-      "campaignMarker": null
+      "campaignMarker": null,
+      "industryIds": [
+        "ip"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "1c7c7128c6414d4184424e40",
@@ -41,7 +2075,13 @@
       "ingest": "automatic",
       "regions": [],
       "campaignMarker": null,
-      "summaryZh": "活动或发售日期：2026-12-10。"
+      "summaryZh": "活动或发售日期：2026-12-10。",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
     },
     {
       "id": "974f75f98fff9ba2009bb0e3",
@@ -71,6 +2111,21 @@
           "title": "lululemon 推出 Ventscape™ 跑步马甲，将于 12 月 8 日在中国率先上市",
           "ingest": "automatic"
         }
+      ],
+      "sourceTags": [
+        "资讯",
+        "lululemon",
+        "新品发布",
+        "跑步",
+        "进博会"
+      ],
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch",
+        "preview"
       ]
     },
     {
@@ -104,6 +2159,12 @@
           "title": "耐克上海新乐路跑步店焕新开业，集结装备体验、专业测试与跑者社群",
           "ingest": "automatic"
         }
+      ],
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "store"
       ]
     },
     {
@@ -123,11 +2184,11 @@
       "url": "https://www.brandstar.com.cn/select/11078/",
       "references": [
         {
-          "sourceId": "brandstar-radar",
-          "name": "品牌星球精选",
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
           "url": "https://www.brandstar.com.cn/select/11078/",
           "title": "M Stand 联名 Barbour 推出宠物斗篷与格纹咖啡杯",
-          "ingest": "editorial"
+          "ingest": "automatic"
         },
         {
           "sourceId": "socialbeta",
@@ -137,17 +2198,42 @@
           "ingest": "editorial"
         }
       ],
-      "ingest": "editorial",
+      "ingest": "automatic",
       "reviewedAt": "2026-12-09",
       "eventDate": "2026-12-09",
-      "publishedAt": null,
+      "publishedAt": "2026-12-09T00:00:00Z",
       "firstSeenAt": "2026-12-09T11:49:16Z",
       "publishedOn": "2026-12-09",
       "regions": [
         "中国大陆"
       ],
       "category": "collab",
-      "campaignMarker": "宠物斗篷"
+      "campaignMarker": "宠物斗篷",
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "timeline": [
+        {
+          "date": "2026-12-09",
+          "title": "圣诞限定系列在全国门店上新",
+          "url": "https://www.brandstar.com.cn/select/11078/"
+        }
+      ],
+      "campaignId": "m-stand-barbour-christmas-2026",
+      "acquisition": "全国门店可通过宠物斗篷双杯套餐，或斗篷搭配三次券包参与。",
+      "variants": [
+        "Tartan 格纹宠物斗篷（S、M）",
+        "Barbour 格纹咖啡杯"
+      ],
+      "industryIds": [
+        "coffee",
+        "fashion",
+        "pets"
+      ],
+      "newsTypes": [
+        "collab",
+        "limited",
+        "launch",
+        "store"
+      ]
     },
     {
       "id": "afd1f45069cbfff5ff706ae7",
@@ -166,7 +2252,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "Apple 揭幕全新(RED)产品收集",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "3678190ae95f47b259e5d05d",
@@ -185,7 +2278,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "Apple 启动研究,探索利用AI促进健康",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "77c719d8ae71944c78a570eb",
@@ -204,7 +2304,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "Apple TV 引入新的手语解释功能",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "eeeed2908f26fe4f4dffdcde",
@@ -221,7 +2328,14 @@
       "publishedAt": "2026-12-09T11:21:07Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
       "eventDate": null,
-      "priority": "archive"
+      "priority": "archive",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "6a27976ad916cebc5d72a8e9",
@@ -248,7 +2362,13 @@
           "ingest": "automatic"
         }
       ],
-      "ingest": "automatic"
+      "ingest": "automatic",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
     },
     {
       "id": "b58801490867d824d1b00090",
@@ -267,7 +2387,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "报告: Apple ▁在机器人HomeView, 眼睛2027发射上取得进展",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "c84e60ded1206b947b9bb1db",
@@ -286,7 +2413,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "明年年初将推出3个新iPad,",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "ff99d82c1e6c86e07ea457f6",
@@ -305,7 +2439,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "9to5Mac日报:2026年12月7日 – iPhone 附属产品和新产品谣言",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "3b4a893f945c8a9fda2c2651",
@@ -322,9 +2463,16 @@
       "publishedAt": "2026-12-07T17:50:30Z",
       "firstSeenAt": "2026-12-09T11:32:45Z",
       "eventDate": null,
-      "priority": "consumer",
+      "priority": "archive",
       "titleZh": "Apple Watch 6个受欢迎的应用程序发布会越来越聪明",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "8237ee90c9e8569642ca2642",
@@ -343,7 +2491,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "Apple 推出新的购买方式 iPhone \" 管理下的融资 \"",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "corporate"
+      ]
     },
     {
       "id": "d1b7191afa6fefe2414e893f",
@@ -362,7 +2517,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "Apple ▁在2027年上半年推出八种新产品,",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "6f7c27d5c1c7f38bd50575ac",
@@ -381,7 +2543,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "2027年1月21日塔拉卡发射.",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "fa2c1530eaaaf2eeb01c44d7",
@@ -400,7 +2569,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "动作冒险 Metroidvania 游戏▁Xplorite 2027年3月18日发行,为 PS5,▁Xbox 系列, Switch, 和 PC",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "34f7b7631256262e4d1f9bb4",
@@ -419,7 +2595,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "FlatOut 4: PS VR2发射的全无神经VR 12月15日",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "abcfa27733d6c5a3a9cd292b",
@@ -438,7 +2621,14 @@
       "eventDate": null,
       "priority": "archive",
       "titleZh": "METEORA: 2027年春季空间时空发射的竞赛",
-      "translationModel": "argos-en-zh-1.9"
+      "translationModel": "argos-en-zh-1.9",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "b029f643b001d9cc2fc85280",
@@ -451,7 +2641,14 @@
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
       "eventDate": null,
-      "priority": "archive"
+      "priority": "archive",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "34c4b6549162ad027a75c306",
@@ -464,7 +2661,14 @@
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
       "eventDate": null,
-      "priority": "archive"
+      "priority": "archive",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "9ebb652f4bce70a9df8c6641",
@@ -490,6 +2694,13 @@
       "ingest": "automatic",
       "brandIds": [
         "tech-01"
+      ],
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
       ]
     },
     {
@@ -516,6 +2727,13 @@
       "ingest": "automatic",
       "brandIds": [
         "tech-01"
+      ],
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
       ]
     },
     {
@@ -529,7 +2747,14 @@
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
       "eventDate": null,
-      "priority": "archive"
+      "priority": "archive",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     },
     {
       "id": "f1033bd196954507d17d54c4",
@@ -555,6 +2780,13 @@
       "ingest": "automatic",
       "brandIds": [
         "tech-01"
+      ],
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
       ]
     },
     {
@@ -581,6 +2813,13 @@
       "ingest": "automatic",
       "brandIds": [
         "tech-01"
+      ],
+      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
       ]
     },
     {
@@ -594,44 +2833,124 @@
       "publishedAt": null,
       "firstSeenAt": "2026-12-09T11:01:51Z",
       "eventDate": null,
-      "priority": "archive"
+      "priority": "archive",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "general"
+      ]
     }
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-13T07:37:35Z",
+      "checkedAt": "2026-12-14T09:11:55Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-13T07:37:35Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-14T09:11:55Z",
+      "matched": 3,
       "brandIds": [
+        "partner-bonpoint",
+        "partner-pane",
         "sports-01",
         "sports-08"
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-13T07:37:35Z",
+      "checkedAt": "2026-12-14T09:11:55Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-13T07:37:35Z",
-      "matched": 0,
-      "brandIds": []
+      "lastSuccessAt": "2026-12-14T09:11:55Z",
+      "matched": 50,
+      "brandIds": [
+        "beauty-04",
+        "coffee-01",
+        "coffee-11",
+        "fashion-11",
+        "ip-09",
+        "partner-apc",
+        "partner-ape",
+        "partner-bape",
+        "partner-barbour",
+        "partner-burberry",
+        "partner-denim-tears",
+        "partner-emis",
+        "partner-hanwag",
+        "partner-humanmade",
+        "partner-hysteric",
+        "partner-jjjjound",
+        "partner-life-makeover",
+        "partner-lola",
+        "partner-malbon",
+        "partner-marly",
+        "partner-native",
+        "partner-newbalance",
+        "partner-palace",
+        "partner-pandora",
+        "partner-peuterey",
+        "partner-pokemon",
+        "partner-potr",
+        "partner-rare",
+        "partner-su",
+        "partner-timberland",
+        "partner-ugg",
+        "partner-van-gogh",
+        "partner-vans",
+        "partner-winmau",
+        "partner-yeye",
+        "sports-01",
+        "sports-02",
+        "sports-04",
+        "sports-07",
+        "toys-04"
+      ],
+      "pages": 35,
+      "pageWarning": "35: limit",
+      "newestPublishedAt": "2026-12-14T07:41:26Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-13T07:37:35Z",
+      "checkedAt": "2026-12-14T09:11:55Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-13T07:37:35Z",
+      "lastSuccessAt": "2026-12-14T09:11:55Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-13T07:37:35Z",
+      "checkedAt": "2026-12-14T09:11:55Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-13T07:37:35Z",
-      "matched": 1,
+      "lastSuccessAt": "2026-12-14T09:11:55Z",
+      "matched": 0,
       "brandIds": [
         "ip-09",
         "tech-01"
+      ]
+    },
+    "ganhuoku-industry": {
+      "checkedAt": "2026-12-14T09:11:55Z",
+      "pages": 15,
+      "pageWarning": "15: limit",
+      "newestPublishedAt": "2026-12-14T06:42:43Z",
+      "status": "success",
+      "lastSuccessAt": "2026-12-14T09:11:55Z",
+      "matched": 12,
+      "brandIds": [
+        "coffee-01",
+        "coffee-02",
+        "coffee-03",
+        "coffee-11",
+        "coffee-13",
+        "partner-barbour",
+        "partner-daomu",
+        "partner-descente",
+        "partner-goodme",
+        "partner-honor-of-kings",
+        "partner-mixue",
+        "partner-pokemon",
+        "partner-smart",
+        "partner-spongebob",
+        "partner-yeye",
+        "toys-01"
       ]
     }
   }
