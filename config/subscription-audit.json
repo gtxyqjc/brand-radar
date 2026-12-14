@@ -1,17 +1,180 @@
 [
-  {"id":"ganhuoku","url":"https://www.ganhuoku.cn/feed","siteUrl":"https://www.ganhuoku.cn/","format":"rss","details":true},
-  {"id":"foodaily","url":"https://www.foodaily.com/rss","siteUrl":"https://www.foodaily.com/","format":"rss","details":true},
-  {"id":"brandstar-second","url":"https://www.brandstar.com.cn/feed/?post_type=brandstar_select&paged=2","format":"rss","details":true},
-  {"id":"prnasia","url":"https://www.prnasia.com/rss/","format":"html","linkPattern":"rss|xml","details":true,"textPattern":"RSS|订阅|消费"},
-  {"id":"brandstar-latest","url":"https://www.brandstar.com.cn/feed/?post_type=brandstar_select","format":"rss","details":true},
-  {"id":"toys","url":"https://www.thetoychronicle.com/feed/","siteUrl":"https://www.thetoychronicle.com/","format":"rss","details":true},
-  {"id":"hk-walker","url":"https://www.weekendhk.com/feed/","siteUrl":"https://www.weekendhk.com/","format":"rss","details":true},
-  {"id":"brandstar-main","url":"https://www.brandstar.com.cn/feed/","format":"rss","details":true},
-  {"id":"toys-asia","url":"https://www.toy-people.com/rss","siteUrl":"https://www.toy-people.com/","format":"rss","details":true},
-  {"id":"brandstar-campaign","url":"https://www.brandstar.com.cn/feed/?post_type=brandstar_select&s=%E8%81%94%E5%90%8D","format":"rss","details":true},
-  {"id":"chinese-fashion","url":"https://www.nowre.com/feed/","siteUrl":"https://www.nowre.com/","format":"rss","details":true},
-  {"id":"lifestyle","url":"https://www.idealista.cn/feed/","siteUrl":"https://www.idealista.cn/","format":"rss","details":true},
-  {"id":"sneakernews","url":"https://sneakernews.com/feed/","siteUrl":"https://sneakernews.com/","format":"rss","details":true},
-  {"id":"coffee-china","url":"https://www.coffinance.com/feed","siteUrl":"https://www.coffinance.com/","format":"rss","details":true},
-  {"id":"toys-collectibles","url":"https://www.brickfanatics.com/feed/","siteUrl":"https://www.brickfanatics.com/","format":"rss","details":true}
+  {
+    "id": "ganhuoku",
+    "url": "https://www.ganhuoku.cn/feed",
+    "siteUrl": "https://www.ganhuoku.cn/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "foodaily",
+    "url": "https://www.foodaily.com/rss",
+    "siteUrl": "https://www.foodaily.com/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "brandstar-second",
+    "url": "https://www.brandstar.com.cn/feed/?post_type=brandstar_select&paged=2",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "prnasia",
+    "url": "https://www.prnasia.com/rss/",
+    "format": "html",
+    "linkPattern": "rss|xml",
+    "details": true,
+    "textPattern": "RSS|订阅|消费",
+    "termsUrl": "https://www.prnasia.com/terms/"
+  },
+  {
+    "id": "brandstar-latest",
+    "url": "https://www.brandstar.com.cn/feed/?post_type=brandstar_select",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "toys",
+    "url": "https://www.thetoychronicle.com/feed/",
+    "siteUrl": "https://www.thetoychronicle.com/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "hk-walker",
+    "url": "https://www.weekendhk.com/feed/",
+    "siteUrl": "https://www.weekendhk.com/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "brandstar-main",
+    "url": "https://www.brandstar.com.cn/feed/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "toys-asia",
+    "url": "https://www.toy-people.com/rss",
+    "siteUrl": "https://www.toy-people.com/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "brandstar-campaign",
+    "url": "https://www.brandstar.com.cn/feed/?post_type=brandstar_select&s=%E8%81%94%E5%90%8D",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "chinese-fashion",
+    "url": "https://www.nowre.com/feed/",
+    "siteUrl": "https://www.nowre.com/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "lifestyle",
+    "url": "https://www.idealista.cn/feed/",
+    "siteUrl": "https://www.idealista.cn/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "sneakernews",
+    "url": "https://sneakernews.com/feed/",
+    "siteUrl": "https://sneakernews.com/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "coffee-china",
+    "url": "https://www.coffinance.com/feed",
+    "siteUrl": "https://www.coffinance.com/",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "toys-collectibles",
+    "url": "https://www.brickfanatics.com/feed/",
+    "siteUrl": "https://www.brickfanatics.com/",
+    "format": "rss",
+    "details": true,
+    "termsUrl": "https://www.brickfanatics.com/terms-of-use"
+  },
+  {
+    "id": "ganhuoku-联名",
+    "url": "https://www.ganhuoku.cn/feed?s=%E8%81%94%E5%90%8D",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-周边",
+    "url": "https://www.ganhuoku.cn/feed?s=%E5%91%A8%E8%BE%B9",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-快闪",
+    "url": "https://www.ganhuoku.cn/feed?s=%E5%BF%AB%E9%97%AA",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-新品",
+    "url": "https://www.ganhuoku.cn/feed?s=%E6%96%B0%E5%93%81",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-瑞幸",
+    "url": "https://www.ganhuoku.cn/feed?s=%E7%91%9E%E5%B9%B8",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-泡泡玛特",
+    "url": "https://www.ganhuoku.cn/feed?s=%E6%B3%A1%E6%B3%A1%E7%8E%9B%E7%89%B9",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-喜茶",
+    "url": "https://www.ganhuoku.cn/feed?s=%E5%96%9C%E8%8C%B6",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-蜜雪冰城",
+    "url": "https://www.ganhuoku.cn/feed?s=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-海绵宝宝",
+    "url": "https://www.ganhuoku.cn/feed?s=%E6%B5%B7%E7%BB%B5%E5%AE%9D%E5%AE%9D",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-原神",
+    "url": "https://www.ganhuoku.cn/feed?s=%E5%8E%9F%E7%A5%9E",
+    "format": "rss",
+    "details": true
+  },
+  {
+    "id": "ganhuoku-info",
+    "url": "https://www.ganhuoku.cn/",
+    "format": "html",
+    "details": true,
+    "linkPattern": "copyright|agreement|about|policy|terms|contact|rights|imprint|privacy|feed",
+    "textPattern": "声明|版权|转载|授权|投稿|订阅|合作|关于我们"
+  },
+  {
+    "id": "brandstar-联名精选",
+    "url": "https://www.brandstar.com.cn/feed/?post_type=brandstar_select&paged=3",
+    "format": "rss",
+    "details": true
+  }
 ]
