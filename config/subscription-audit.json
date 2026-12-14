@@ -1,0 +1,17 @@
+[
+  {"id":"ganhuoku","url":"https://www.ganhuoku.cn/feed","siteUrl":"https://www.ganhuoku.cn/","format":"rss","details":true},
+  {"id":"foodaily","url":"https://www.foodaily.com/rss","siteUrl":"https://www.foodaily.com/","format":"rss","details":true},
+  {"id":"brandstar-second","url":"https://www.brandstar.com.cn/feed/?post_type=brandstar_select&paged=2","format":"rss","details":true},
+  {"id":"prnasia","url":"https://www.prnasia.com/rss/","format":"html","linkPattern":"rss|xml","details":true,"textPattern":"RSS|订阅|消费"},
+  {"id":"brandstar-latest","url":"https://www.brandstar.com.cn/feed/?post_type=brandstar_select","format":"rss","details":true},
+  {"id":"toys","url":"https://www.thetoychronicle.com/feed/","siteUrl":"https://www.thetoychronicle.com/","format":"rss","details":true},
+  {"id":"hk-walker","url":"https://www.weekendhk.com/feed/","siteUrl":"https://www.weekendhk.com/","format":"rss","details":true},
+  {"id":"brandstar-main","url":"https://www.brandstar.com.cn/feed/","format":"rss","details":true},
+  {"id":"toys-asia","url":"https://www.toy-people.com/rss","siteUrl":"https://www.toy-people.com/","format":"rss","details":true},
+  {"id":"brandstar-campaign","url":"https://www.brandstar.com.cn/feed/?post_type=brandstar_select&s=%E8%81%94%E5%90%8D","format":"rss","details":true},
+  {"id":"chinese-fashion","url":"https://www.nowre.com/feed/","siteUrl":"https://www.nowre.com/","format":"rss","details":true},
+  {"id":"lifestyle","url":"https://www.idealista.cn/feed/","siteUrl":"https://www.idealista.cn/","format":"rss","details":true},
+  {"id":"sneakernews","url":"https://sneakernews.com/feed/","siteUrl":"https://sneakernews.com/","format":"rss","details":true},
+  {"id":"coffee-china","url":"https://www.coffinance.com/feed","siteUrl":"https://www.coffinance.com/","format":"rss","details":true},
+  {"id":"toys-collectibles","url":"https://www.brickfanatics.com/feed/","siteUrl":"https://www.brickfanatics.com/","format":"rss","details":true}
+]

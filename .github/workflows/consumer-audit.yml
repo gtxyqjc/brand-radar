@@ -1,9 +1,6 @@
 name: Validate lifestyle source candidates
 on:
   workflow_dispatch:
-  push:
-    branches: [consumer-edition]
-    paths: [config/consumer-audit.json, scripts/diagnose.py, scripts/audit_consumer_cases.py, scripts/audit_case_citations.py, .github/workflows/consumer-audit.yml]
 permissions:
   contents: read
 jobs:
