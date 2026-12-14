@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-14T09:20:28Z",
+  "lastSuccessfulCheckAt": "2026-12-14T09:22:24Z",
   "articles": [
     {
       "id": "74d1fd5e5c2595346b776bf7",
@@ -404,7 +404,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -451,7 +451,7 @@
       "url": "https://www.brandstar.com.cn/articles/bonpoint-2027-chinese-new-year-collection/",
       "publishedAt": "2026-12-07T15:59:22Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [
         "资讯",
         "Bonpoint",
@@ -494,7 +494,7 @@
       "url": "https://www.brandstar.com.cn/select/11317/",
       "publishedAt": "2026-12-14T07:41:26Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -536,7 +536,7 @@
       "url": "https://www.brandstar.com.cn/select/11315/",
       "publishedAt": "2026-12-14T07:30:21Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -575,7 +575,7 @@
       "url": "https://www.brandstar.com.cn/select/11314/",
       "publishedAt": "2026-12-14T06:29:50Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -625,7 +625,7 @@
       "url": "https://www.brandstar.com.cn/select/11311/",
       "publishedAt": "2026-12-14T05:59:16Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -663,7 +663,7 @@
       "url": "https://www.brandstar.com.cn/select/11309/",
       "publishedAt": "2026-12-14T05:43:53Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -705,7 +705,7 @@
       "url": "https://www.brandstar.com.cn/select/11312/",
       "publishedAt": "2026-12-14T05:33:46Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -744,7 +744,7 @@
       "url": "https://www.brandstar.com.cn/select/11306/",
       "publishedAt": "2026-12-14T05:18:31Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -2215,7 +2215,7 @@
         "跑步",
         "进博会"
       ],
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "industryIds": [
         "fashion"
       ],
@@ -2723,7 +2723,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "industryIds": [
         "tech"
       ],
@@ -2757,7 +2757,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "industryIds": [
         "tech"
       ],
@@ -2811,7 +2811,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "industryIds": [
         "tech"
       ],
@@ -2845,7 +2845,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:20:28Z",
+      "lastCheckedAt": "2026-12-14T09:22:24Z",
       "industryIds": [
         "tech"
       ],
@@ -2877,9 +2877,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-14T09:20:28Z",
+      "checkedAt": "2026-12-14T09:22:24Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:20:28Z",
+      "lastSuccessAt": "2026-12-14T09:22:24Z",
       "matched": 3,
       "brandIds": [
         "partner-bonpoint",
@@ -2889,9 +2889,9 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-14T09:20:28Z",
+      "checkedAt": "2026-12-14T09:22:24Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:20:28Z",
+      "lastSuccessAt": "2026-12-14T09:22:24Z",
       "matched": 7,
       "brandIds": [
         "beauty-04",
@@ -2940,18 +2940,18 @@
       "newestPublishedAt": "2026-12-14T07:41:26Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-14T09:20:28Z",
+      "checkedAt": "2026-12-14T09:22:24Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:20:28Z",
+      "lastSuccessAt": "2026-12-14T09:22:24Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-14T09:20:28Z",
+      "checkedAt": "2026-12-14T09:22:24Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:20:28Z",
+      "lastSuccessAt": "2026-12-14T09:22:24Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -2959,11 +2959,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-14T09:20:28Z",
+      "checkedAt": "2026-12-14T09:22:24Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-14T06:42:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:20:28Z",
+      "lastSuccessAt": "2026-12-14T09:22:24Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
