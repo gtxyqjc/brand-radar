@@ -4,18 +4,18 @@
     "url": "https://www.ganhuoku.cn/feed",
     "siteUrl": "https://www.ganhuoku.cn/",
     "format": "rss",
-    "details": true
+    "details": true,
+    "termsUrl": "https://www.ganhuoku.cn/aboutus"
   },
   {
-    "id": "foodaily",
-    "url": "https://www.foodaily.com/rss",
-    "siteUrl": "https://www.foodaily.com/",
+    "id": "ganhuoku-second",
+    "url": "https://www.ganhuoku.cn/feed?paged=2",
     "format": "rss",
     "details": true
   },
   {
-    "id": "brandstar-second",
-    "url": "https://www.brandstar.com.cn/feed/?post_type=brandstar_select&paged=2",
+    "id": "ganhuoku-campaigns",
+    "url": "https://www.ganhuoku.cn/feed?s=%E8%81%94%E5%90%8D",
     "format": "rss",
     "details": true
   },
