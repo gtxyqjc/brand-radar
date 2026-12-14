@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-14T09:11:55Z",
+  "lastSuccessfulCheckAt": "2026-12-14T09:20:28Z",
   "articles": [
     {
       "id": "74d1fd5e5c2595346b776bf7",
@@ -90,6 +90,9 @@
         "launch",
         "preview",
         "popup"
+      ],
+      "mergedIds": [
+        "770e8132b697403741dd9df2"
       ]
     },
     {
@@ -152,7 +155,7 @@
         "海盐坚果美式",
         "海盐坚果拿铁"
       ],
-      "summaryZh": "行业报道确认这是再次合作，推出海盐坚果美式、海盐坚果拿铁及角色杯具。百科时间线依据到手记录列出 12 月 1 日，未查到有日期的官宣或结束公告。",
+      "summaryZh": "再度联名推出海盐坚果美式与拿铁，搭配 9 款主题杯和纸袋、杯套等周边。12 月 1 日为第三方记录的到手日期，官宣发售日和结束时间未知。",
       "titleZh": "瑞幸 × 海绵宝宝暖冬联名再上线",
       "reviewedAt": "2026-12-09",
       "industryIds": [
@@ -162,6 +165,7 @@
       "newsTypes": [
         "collab",
         "ip-collab",
+        "limited",
         "launch"
       ]
     },
@@ -177,7 +181,7 @@
       ],
       "title": "Luckin Coffee × Genshin Impact — Drink IP Collab Timeline",
       "titleZh": "瑞幸 × 原神：冬日茶会联名预告待核实",
-      "summaryZh": "Chinese Food Wiki 时间线列出 12 月 14 日和 21 日的两批周边预告。所引视频路径被 robots 排除，所引媒体链接返回 403，因此正式发售日期仍待独立核对。",
+      "summaryZh": "第三方时间线提到两批杯款与周边，分别预告于 12 月 14 日和 21 日推出。尚未独立核实品牌公告，两批日期均待确认。",
       "priority": "consumer",
       "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
       "references": [
@@ -400,7 +404,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -421,7 +425,17 @@
       "newsTypes": [
         "popup",
         "store"
-      ]
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
+          "title": "PANE 泰国首店落地曼谷，同步开启六个月快闪空间",
+          "ingest": "automatic"
+        }
+      ],
+      "summaryZh": "适用地区：泰国。"
     },
     {
       "id": "36ef334bef808dbaa8616e75",
@@ -437,7 +451,7 @@
       "url": "https://www.brandstar.com.cn/articles/bonpoint-2027-chinese-new-year-collection/",
       "publishedAt": "2026-12-07T15:59:22Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [
         "资讯",
         "Bonpoint",
@@ -455,6 +469,15 @@
       "newsTypes": [
         "limited",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/bonpoint-2027-chinese-new-year-collection/",
+          "title": "Bonpoint 发布 2027「昂羊出发」新春限定系列，推出成人同款",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -471,7 +494,7 @@
       "url": "https://www.brandstar.com.cn/select/11317/",
       "publishedAt": "2026-12-14T07:41:26Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -486,7 +509,17 @@
       "newsTypes": [
         "collab",
         "store"
-      ]
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11317/",
+          "title": "HUMAN MADE 名古屋首店以公鸡吉祥物与在地联名开张",
+          "ingest": "automatic"
+        }
+      ],
+      "summaryZh": "适用地区：日本。"
     },
     {
       "id": "3043f5d33881d6456a515890",
@@ -503,7 +536,7 @@
       "url": "https://www.brandstar.com.cn/select/11315/",
       "publishedAt": "2026-12-14T07:30:21Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -516,6 +549,15 @@
       "newsTypes": [
         "collab",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11315/",
+          "title": "Malbon 与 POTR 推出漩涡绗缝高尔夫包袋系列",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -533,7 +575,7 @@
       "url": "https://www.brandstar.com.cn/select/11314/",
       "publishedAt": "2026-12-14T06:29:50Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -583,7 +625,7 @@
       "url": "https://www.brandstar.com.cn/select/11311/",
       "publishedAt": "2026-12-14T05:59:16Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -595,6 +637,15 @@
       ],
       "newsTypes": [
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11311/",
+          "title": "adidas 为河村勇辉推出首款球员版 Crazy Energy Japan PE",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -612,7 +663,7 @@
       "url": "https://www.brandstar.com.cn/select/11309/",
       "publishedAt": "2026-12-14T05:43:53Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -627,7 +678,17 @@
       "newsTypes": [
         "collab",
         "popup"
-      ]
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11309/",
+          "title": "女子摔角品牌SUKEBAN在东京办快闪，联名HYSTERIC GLAMOUR",
+          "ingest": "automatic"
+        }
+      ],
+      "summaryZh": "适用地区：日本。"
     },
     {
       "id": "57206715e7bcbf738c315a7e",
@@ -644,7 +705,7 @@
       "url": "https://www.brandstar.com.cn/select/11312/",
       "publishedAt": "2026-12-14T05:33:46Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -658,6 +719,15 @@
       "newsTypes": [
         "collab",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11312/",
+          "title": "Palace Skateboards 与 Winmau 推出假日联名系列",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -674,7 +744,7 @@
       "url": "https://www.brandstar.com.cn/select/11306/",
       "publishedAt": "2026-12-14T05:18:31Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -688,7 +758,17 @@
       ],
       "newsTypes": [
         "popup"
-      ]
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11306/",
+          "title": "Le Labo 移动快闪卡车登陆东京龟有",
+          "ingest": "automatic"
+        }
+      ],
+      "summaryZh": "适用地区：日本。"
     },
     {
       "id": "e9c5477d1cbcf8773281873e",
@@ -2135,7 +2215,7 @@
         "跑步",
         "进博会"
       ],
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "industryIds": [
         "fashion"
       ],
@@ -2643,7 +2723,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "industryIds": [
         "tech"
       ],
@@ -2677,7 +2757,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "industryIds": [
         "tech"
       ],
@@ -2731,7 +2811,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "industryIds": [
         "tech"
       ],
@@ -2765,7 +2845,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:11:55Z",
+      "lastCheckedAt": "2026-12-14T09:20:28Z",
       "industryIds": [
         "tech"
       ],
@@ -2797,9 +2877,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-14T09:11:55Z",
+      "checkedAt": "2026-12-14T09:20:28Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:11:55Z",
+      "lastSuccessAt": "2026-12-14T09:20:28Z",
       "matched": 3,
       "brandIds": [
         "partner-bonpoint",
@@ -2809,10 +2889,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-14T09:11:55Z",
+      "checkedAt": "2026-12-14T09:20:28Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:11:55Z",
-      "matched": 50,
+      "lastSuccessAt": "2026-12-14T09:20:28Z",
+      "matched": 7,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -2831,6 +2911,7 @@
         "partner-hysteric",
         "partner-jjjjound",
         "partner-life-makeover",
+        "partner-lisa",
         "partner-lola",
         "partner-malbon",
         "partner-marly",
@@ -2855,23 +2936,22 @@
         "sports-07",
         "toys-04"
       ],
-      "pages": 35,
-      "pageWarning": "35: limit",
+      "pages": 1,
       "newestPublishedAt": "2026-12-14T07:41:26Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-14T09:11:55Z",
+      "checkedAt": "2026-12-14T09:20:28Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:11:55Z",
+      "lastSuccessAt": "2026-12-14T09:20:28Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-14T09:11:55Z",
+      "checkedAt": "2026-12-14T09:20:28Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:11:55Z",
+      "lastSuccessAt": "2026-12-14T09:20:28Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -2879,13 +2959,12 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-14T09:11:55Z",
-      "pages": 15,
-      "pageWarning": "15: limit",
+      "checkedAt": "2026-12-14T09:20:28Z",
+      "pages": 1,
       "newestPublishedAt": "2026-12-14T06:42:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:11:55Z",
-      "matched": 12,
+      "lastSuccessAt": "2026-12-14T09:20:28Z",
+      "matched": 0,
       "brandIds": [
         "coffee-01",
         "coffee-02",
