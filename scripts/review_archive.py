@@ -3,7 +3,7 @@ import re
 import time
 from urllib.robotparser import RobotFileParser
 from urllib.parse import urlsplit
-from collect import feed_entries, publication_date
+from collect import feed_entries
 from diagnose import read, describe_error
 
 def audit(url, pages):
@@ -28,4 +28,4 @@ def audit(url, pages):
             break
 
 if __name__ == '__main__':
-    audit('https://www.brandstar.com.cn/feed/?post_type=brandstar_select', 9)
+    audit('https://www.ganhuoku.cn/feed', 10)

@@ -5,7 +5,7 @@
     "siteUrl": "https://www.ganhuoku.cn/",
     "format": "rss",
     "details": true,
-    "termsUrl": "https://www.ganhuoku.cn/aboutus"
+    "termsUrl": "https://www.ganhuoku.cn/copyright"
   },
   {
     "id": "ganhuoku-second",
@@ -29,10 +29,11 @@
     "termsUrl": "https://www.prnasia.com/terms/"
   },
   {
-    "id": "brandstar-latest",
-    "url": "https://www.brandstar.com.cn/feed/?post_type=brandstar_select",
-    "format": "rss",
-    "details": true
+    "id": "ganhuoku-reuse",
+    "url": "https://www.ganhuoku.cn/copyright",
+    "format": "html",
+    "linkPattern": "copyright|terms|policy",
+    "textPattern": "版权|摘录|订阅|链接|转载|抓取|非商业|禁止|机器|标题"
   },
   {
     "id": "toys",
