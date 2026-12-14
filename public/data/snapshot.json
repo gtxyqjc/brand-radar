@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-14T09:22:24Z",
+  "lastSuccessfulCheckAt": "2026-12-14T14:08:40Z",
   "articles": [
+    {
+      "id": "d5500bed064a63b6babd97aa",
+      "brandId": "partner-palace",
+      "brandIds": [
+        "partner-palace"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Palace 与 THE NORTH FACE Purple Label 再推日本限定 FW26 系列",
+      "category": "limited",
+      "url": "https://www.brandstar.com.cn/select/11323/",
+      "publishedAt": "2026-12-14T10:05:26Z",
+      "firstSeenAt": "2026-12-14T14:08:40Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "日本"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：日本。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "limited"
+      ]
+    },
     {
       "id": "74d1fd5e5c2595346b776bf7",
       "brandId": "partner-yeye",
@@ -404,7 +435,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -451,7 +482,7 @@
       "url": "https://www.brandstar.com.cn/articles/bonpoint-2027-chinese-new-year-collection/",
       "publishedAt": "2026-12-07T15:59:22Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "sourceTags": [
         "资讯",
         "Bonpoint",
@@ -494,7 +525,7 @@
       "url": "https://www.brandstar.com.cn/select/11317/",
       "publishedAt": "2026-12-14T07:41:26Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -536,7 +567,7 @@
       "url": "https://www.brandstar.com.cn/select/11315/",
       "publishedAt": "2026-12-14T07:30:21Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -687,8 +718,7 @@
           "title": "女子摔角品牌SUKEBAN在东京办快闪，联名HYSTERIC GLAMOUR",
           "ingest": "automatic"
         }
-      ],
-      "summaryZh": "适用地区：日本。"
+      ]
     },
     {
       "id": "57206715e7bcbf738c315a7e",
@@ -767,8 +797,7 @@
           "title": "Le Labo 移动快闪卡车登陆东京龟有",
           "ingest": "automatic"
         }
-      ],
-      "summaryZh": "适用地区：日本。"
+      ]
     },
     {
       "id": "e9c5477d1cbcf8773281873e",
@@ -2215,7 +2244,7 @@
         "跑步",
         "进博会"
       ],
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "industryIds": [
         "fashion"
       ],
@@ -2723,7 +2752,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "industryIds": [
         "tech"
       ],
@@ -2757,7 +2786,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "industryIds": [
         "tech"
       ],
@@ -2811,7 +2840,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "industryIds": [
         "tech"
       ],
@@ -2845,7 +2874,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T09:22:24Z",
+      "lastCheckedAt": "2026-12-14T14:08:40Z",
       "industryIds": [
         "tech"
       ],
@@ -2877,9 +2906,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-14T09:22:24Z",
+      "checkedAt": "2026-12-14T14:08:40Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:22:24Z",
+      "lastSuccessAt": "2026-12-14T14:08:40Z",
       "matched": 3,
       "brandIds": [
         "partner-bonpoint",
@@ -2889,10 +2918,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-14T09:22:24Z",
+      "checkedAt": "2026-12-14T14:08:40Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:22:24Z",
-      "matched": 7,
+      "lastSuccessAt": "2026-12-14T14:08:40Z",
+      "matched": 3,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -2937,21 +2966,21 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-14T07:41:26Z"
+      "newestPublishedAt": "2026-12-14T13:13:07Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-14T09:22:24Z",
+      "checkedAt": "2026-12-14T14:08:40Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:22:24Z",
+      "lastSuccessAt": "2026-12-14T14:08:40Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-14T09:22:24Z",
+      "checkedAt": "2026-12-14T14:08:40Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:22:24Z",
+      "lastSuccessAt": "2026-12-14T14:08:40Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -2959,11 +2988,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-14T09:22:24Z",
+      "checkedAt": "2026-12-14T14:08:40Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-14T06:42:43Z",
+      "newestPublishedAt": "2026-12-14T10:38:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T09:22:24Z",
+      "lastSuccessAt": "2026-12-14T14:08:40Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
