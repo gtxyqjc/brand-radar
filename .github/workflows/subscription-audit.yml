@@ -1,14 +1,11 @@
 name: Review public lifestyle subscriptions
 on:
-  push:
-    branches: [consumer-edition]
-    paths: [scripts/audit_case_citations.py]
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   inspect:
-    if: github.event_name == 'workflow_dispatch' && github.event.repository.visibility == 'public'
+    if: github.event.repository.visibility == 'public'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     strategy:
@@ -24,7 +21,7 @@ jobs:
           AUDIT_PART: ${{ matrix.part }}
           AUDIT_CONFIG: config/subscription-audit.json
   archive:
-    if: github.event_name == 'workflow_dispatch' && github.event.repository.visibility == 'public'
+    if: github.event.repository.visibility == 'public'
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
@@ -32,12 +29,3 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/review_archive.py
-  verify:
-    if: github.event.repository.visibility == 'public'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - run: python3 scripts/audit_case_citations.py

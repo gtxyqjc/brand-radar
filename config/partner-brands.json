@@ -735,5 +735,122 @@
     ],
     "source_status": "unverified",
     "source_candidates": []
+  },
+  {
+    "id": "partner-tekken",
+    "name": "铁拳",
+    "aliases": [],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-lisa",
+    "name": "LISA",
+    "aliases": [],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-blank-street",
+    "name": "Blank Street",
+    "aliases": [],
+    "category_id": "coffee",
+    "category": "咖啡与茶饮",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-nsh",
+    "name": "逆水寒",
+    "aliases": [],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-calabash",
+    "name": "葫芦兄弟",
+    "aliases": [],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-fragment",
+    "name": "Fragment design",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-invincible",
+    "name": "INVINCIBLE",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-kith",
+    "name": "Kith",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-carhartt",
+    "name": "Carhartt WIP",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
   }
 ]

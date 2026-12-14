@@ -16,7 +16,7 @@ try {
         await page.route('**/data/snapshot.json', route => route.fulfill({ json: snapshot }))
       }
       await page.goto(url)
-      await page.getByRole('heading', { name: '最新资讯', exact: true }).waitFor()
+      await page.getByRole('heading', { name: /最近更新|最新资讯/, exact: true }).waitFor()
       await page.locator('.latest .article-row').first().waitFor()
       await page.evaluate(async testEdition => {
         await document.fonts.ready

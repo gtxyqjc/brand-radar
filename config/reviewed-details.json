@@ -1,0 +1,29 @@
+{
+  "https://www.ganhuoku.cn/archives/371046": {
+    "titleZh": "蜜雪冰城 × 盗墓笔记，抹茶新品与限定周边登场",
+    "summaryZh": "两款抹茶饮品搭配联名纸杯、保温袋和杯封。报道提到徽章、光栅卡及旗舰店限定礼盒，郑州和杭州另设主题门店。",
+    "variants": ["云顶芝士抹茶", "千目抹茶茉莉", "联名纸杯、保温袋、杯封", "徽章、光栅卡", "旗舰店限定手账本礼盒、亚克力摆件"],
+    "acquisition": "据媒体报道，消费满 12 元赠徽章，加 2 元可换购光栅卡。适用门店及实际规则请以品牌公告为准。",
+    "regions": ["中国大陆", "郑州", "杭州"],
+    "reviewedAt": "2026-12-14",
+    "requires": ["https://www.ganhuoku.cn/archives/370547"],
+    "timeline": [
+      {"date":"2026-12-01","title":"媒体披露抹茶饮品与周边获取方式","url":"https://www.ganhuoku.cn/archives/370547"},
+      {"date":"2026-12-08","title":"后续报道列出郑州、杭州主题门店","url":"https://www.ganhuoku.cn/archives/371046"},
+      {"date":"2026-12-14","title":"两篇报道所列计划上线日","url":"https://www.ganhuoku.cn/archives/371046"}
+    ]
+  },
+  "https://www.ganhuoku.cn/archives/371151": {
+    "titleZh": "喜茶 × 泡泡玛特，SKULLPANDA 联动预告",
+    "summaryZh": "媒体预计联动将于 12 月 15 日上线。毛绒冰箱贴、无釉陶瓷杯、小卡和贴纸均为报道中的周边线索，最终款式和获取方式待确认。",
+    "expectedOn": "2026-12-15",
+    "reviewedAt": "2026-12-14"
+  },
+  "https://www.ganhuoku.cn/archives/371048": {
+    "titleZh": "泡泡玛特 × 王者荣耀，「峡谷萌新·萌动时刻」联名手办",
+    "summaryZh": "媒体报道的线上发售计划为 12 月 10 日 22 时，后续安排与结束时间尚未确认。",
+    "variants": ["「峡谷萌新·萌动时刻」系列手办"],
+    "acquisition": "线上发售，具体渠道待核实",
+    "reviewedAt": "2026-12-14"
+  }
+}

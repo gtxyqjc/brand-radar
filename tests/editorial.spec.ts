@@ -39,3 +39,29 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 
     await expect(page.locator('.latest .desk-kicker b').first()).toHaveText('限定周边')
   })
 }
+
+test('preferences are retained, filters intersect and brand concentration is limited', async ({ page }) => {
+  const snapshot = denseSnapshot()
+  const first = snapshot.articles[0]
+  snapshot.articles = [
+    ...Array.from({ length: 7 }, (_, n) => ({ ...first, id: 'repeat-' + n, industryIds: ['fashion'], newsTypes: ['collab'], regions: ['中国大陆'] })),
+    ...snapshot.articles,
+  ]
+  await page.route('**/data/snapshot.json', route => route.fulfill({ json: snapshot }))
+  await page.goto('./')
+  const stream = page.locator('.latest .article-row')
+  await expect(stream.first()).toBeVisible()
+  const firstIds = await stream.evaluateAll(rows => rows.map(row => row.getAttribute('data-article-id')))
+  expect(firstIds.filter(id => id?.startsWith('repeat-')).length).toBeLessThanOrEqual(3)
+  expect(firstIds.join(',')).not.toMatch(/repeat-\d,repeat-\d,repeat-\d/)
+  await page.getByRole('button', { name: '潮流服饰', exact: true }).click()
+  await page.getByLabel('地区筛选').selectOption('domestic')
+  await expect(stream.first()).toBeVisible()
+  await expect(stream).toHaveCount(2)
+  await page.getByText('推荐设置', { exact: true }).click()
+  await page.getByRole('checkbox', { name: '品牌联名', exact: true }).uncheck()
+  await expect(stream).toHaveCount(0)
+  await page.reload()
+  await page.getByText('推荐设置', { exact: true }).click()
+  await expect(page.getByRole('checkbox', { name: '品牌联名', exact: true })).not.toBeChecked()
+})

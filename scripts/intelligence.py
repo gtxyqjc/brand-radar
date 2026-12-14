@@ -18,11 +18,13 @@ MARKETS = {
     "北京": r"北京",
     "广州": r"广州",
     "深圳": r"深圳",
+    "杭州": r"杭州",
+    "郑州": r"郑州",
     "成都": r"成都",
     "哈尔滨": r"哈尔滨",
     "南京": r"南京",
-    "日本": r"日本|涩谷|东京",
-    "美国": r"美国|洛杉矶|纽约",
+    "日本": r"日本|涩谷|名古屋|东京",
+    "美国": r"美国|洛杉矶|纽约|布鲁克林",
     "中国香港": r"中国香港|香港",
     "泰国": r"曼谷|泰国",
     "法国": r"巴黎|法国",
@@ -31,7 +33,7 @@ MARKETS = {
     "全球": r"全球发售|全球同步|全球上市|worldwide release|available worldwide",
 }
 DATE = r"(?P<year>20\d{2})\s*(?:年|[-./])\s*(?P<month>\d{1,2})\s*(?:月|[-./])\s*(?P<day>\d{1,2})\s*(?:日|号)?"
-EVENT_SIGNAL = r"发售|開售|开售|上市|开幕|開幕|开业|正式上线|活动开始|活动时间|发售时间|举办|舉辦|开放预订|开启预售|上新"
+EVENT_SIGNAL = r"发售|開售|开售|上市|开幕|開幕|开业|上线|活动开始|活动时间|发售时间|举办|舉辦|开放预订|开启预售|上新"
 PRODUCT_MARKERS = {
     "宠物斗篷": r"(?:宠物|寵物|小狗|狗狗|dog).{0,18}(?:斗篷|cape)|(?:斗篷|cape).{0,18}(?:宠物|寵物|dog|狗)",
     "限定杯具": r"限定.{0,8}(?:马克杯|咖啡杯|随行杯)|(?:马克杯|咖啡杯|随行杯).{0,8}限定",
@@ -92,7 +94,8 @@ def explicit_event_date(text, published=None):
 
 
 def markets_in(text):
-    return [market for market, pattern in MARKETS.items() if re.search(pattern, text, re.I)]
+    context = re.sub(r"(英国|美国|日本|法国|韩国).{0,8}品牌|东京迷彩|首尔 Y2K", "", text)
+    return [market for market, pattern in MARKETS.items() if re.search(pattern, context, re.I)]
 
 
 def campaign_marker(text):
@@ -106,10 +109,17 @@ def title_bigrams(title):
 
 
 def same_campaign(left, right):
-    if left["category"] != "collab" or right["category"] != "collab":
-        return False
     left_brands = set(left.get("brandIds", [left["brandId"]]))
     right_brands = set(right.get("brandIds", [right["brandId"]]))
+    if left["category"] == right["category"] == "event" and left_brands == right_brands:
+        # A genuinely shared venue is necessary to merge store openings.
+        def venue(item):
+            return set(re.findall(r"布鲁克林|涩谷|原宿|三里屯|南京西路|新天地|愚园路", item["title"]))
+        return bool(venue(left) & venue(right) and left.get("publishedAt") and right.get("publishedAt")
+                    and left["publishedAt"][:10] == right["publishedAt"][:10]
+                    and "门店" in left["title"] + right["title"])
+    if left["category"] != "collab" or right["category"] != "collab":
+        return False
     if len(left_brands) < 2 or left_brands != right_brands:
         return False
     if left.get("campaignId") and right.get("campaignId"):
@@ -127,10 +137,14 @@ def same_campaign(left, right):
         return False
     if left.get("campaignMarker") and left["campaignMarker"] == right.get("campaignMarker"):
         return True
-    # Explicit pair, near-simultaneous independent reports and no contradictory product or release.
+    if left.get("eventDate") and left.get("eventDate") == right.get("eventDate"):
+        return True
+    # Require an exact pair and a tight date window. Never merge conflicting product markers.
+    if left.get("campaignMarker") and right.get("campaignMarker"):
+        return bool(re.search("圣诞", left.get("titleZh", left["title"])) and
+                    re.search("圣诞", right.get("titleZh", right["title"])))
     gap = abs((date.fromisoformat(left_date) - date.fromisoformat(right_date)).days)
-    if (gap <= 3 and len(left_brands) == 2 and left["sourceId"] != right["sourceId"]
-            and not (left.get("campaignMarker") and right.get("campaignMarker"))):
+    if gap <= 1 and len(left_brands) == 2 and COLLAB.search(left["title"]) and COLLAB.search(right["title"]):
         return True
     a = title_bigrams(left["title"])
     b = title_bigrams(right["title"])
@@ -143,6 +157,8 @@ def citation(item):
 
 def combine_reports(previous, incoming):
     result = dict(previous)
+    if incoming["id"] != previous["id"]:
+        result["mergedIds"] = list(dict.fromkeys([*previous.get("mergedIds", []), incoming["id"], *incoming.get("mergedIds", [])]))
     references = [*previous.get("references", [citation(previous)]), *incoming.get("references", [citation(incoming)])]
     by_url = {}
     for ref in references:

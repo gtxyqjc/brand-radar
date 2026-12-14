@@ -24,11 +24,24 @@ export interface Article {
   id: string
   brandId: string
   brandIds?: string[]
+  mergedIds?: string[]
   sourceId: string
   sourceName: string
   sourceKind?: 'official' | 'media'
   title: string
   titleZh?: string
+  industryIds?: string[]
+  newsTypes?: string[]
+  campaignId?: string
+  lastCheckedAt?: string
+  reviewedAt?: string
+  endDate?: string
+  expectedOn?: string
+  announcedOn?: string
+  acquisition?: string
+  variants?: string[]
+  quantity?: string
+  timeline?: { title: string; date: string; url: string }[]
   summaryZh?: string
   priority?: 'consumer' | 'archive'
   ingest?: 'automatic' | 'editorial'
@@ -55,16 +68,19 @@ export interface Snapshot {
   schemaVersion: 1
   lastSuccessfulCheckAt: string | null
   articles: Article[]
-  checks: Record<string, { status: 'success' | 'error'; checkedAt: string; lastSuccessAt?: string; error?: string; brandIds?: string[] }>
+  checks: Record<string, { status: 'success' | 'error'; checkedAt: string; lastSuccessAt?: string; error?: string; brandIds?: string[]; pages?: number; matched?: number; pageWarning?: string }>
 }
 
 export function monitoring(brandId: string, snapshot: Snapshot | null) {
   const related = sources.filter(source => source.status === 'verified_auto' &&
     (source.brandId === brandId || snapshot?.checks[source.id]?.brandIds?.includes(brandId)))
   if (!related.length) return '暂无可用数据源'
-  const healthy = related.filter(source => snapshot?.checks[source.id]?.status === 'success')
+  const healthy = related.filter(source => {
+    const check = snapshot?.checks[source.id]
+    return check?.status === 'success' && Date.now() - Date.parse(check.checkedAt) < 24 * 3600_000
+  })
   const failed = related.some(source => snapshot?.checks[source.id]?.status === 'error')
-  if (!healthy.length && failed) return '采集异常'
+  if (!healthy.length && (failed || related.some(source => snapshot?.checks[source.id]?.lastSuccessAt))) return '采集异常'
   if (healthy.length === related.length && healthy.some(source => source.brandId === brandId)) return '正常监控'
   return '部分覆盖'
 }

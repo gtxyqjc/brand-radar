@@ -5,6 +5,8 @@ import {
   CalendarDays, ChevronLeft, ChevronRight, Grid2X2, House,
   Layers2, Moon, Plus, Radar, Search, Sun, X, Check, PackageOpen, LoaderCircle,
 } from 'lucide-react'
+import { itemTypes } from './recommendations'
+import { CampaignDetail } from './CampaignDetail'
 import { EditorialHome } from './EditorialHome'
 import { Button } from './components/button'
 import { brands, categories, sources, types, brandsById, dateLabel, httpsLink, isSnapshot, typeLabel, articleBrands, sourceLabel, displayTitle, publication, monitoring, type Article, type Brand, type Snapshot } from './data'
@@ -15,8 +17,8 @@ const nav = [
   { id: 'calendar', label: '日历', icon: CalendarDays },
   { id: 'brands', label: '品牌库', icon: Grid2X2 },
 ] as const
-type Page = (typeof nav)[number]['id'] | 'saved' | 'sources'
-const pageTitles: Record<Page, string> = { home: '首页', news: '资讯归档', calendar: '发售与活动日历', brands: '品牌库', sources: '信息源', saved: '我的收藏' }
+type Page = (typeof nav)[number]['id'] | 'saved' | 'sources' | 'campaign'
+const pageTitles: Record<Page, string> = { home: '首页', news: '资讯归档', calendar: '发售与活动日历', brands: '品牌库', sources: '信息源', saved: '我的收藏', campaign: '活动详情' }
 const selectedBrandIds = brands.filter(brand => brand.enabled).map(brand => brand.id)
 function useStored<T extends string | string[]>(key: string, initial: T) {
   const [state, setState] = useState<T>(() => {
@@ -35,7 +37,7 @@ function useStored<T extends string | string[]>(key: string, initial: T) {
 
 function route() {
   const [id, search] = location.hash.slice(1).split('?')
-  return { page: (nav.some(item => item.id === id) || id === 'saved' || id === 'sources' ? id : 'home') as Page, params: new URLSearchParams(search) }
+  return { page: (nav.some(item => item.id === id) || id === 'saved' || id === 'sources' || id === 'campaign' ? id : 'home') as Page, params: new URLSearchParams(search) }
 }
 
 function path(page: Page, params?: Record<string, string>) {
@@ -61,6 +63,12 @@ function useSnapshot() {
       })
     return () => controller.abort()
   }, [attempt])
+  useEffect(() => {
+    const refresh = () => { if (document.visibilityState === 'visible') setAttempt(n => n + 1) }
+    const timer = window.setInterval(refresh, 15 * 60 * 1000)
+    document.addEventListener('visibilitychange', refresh)
+    return () => { window.clearInterval(timer); document.removeEventListener('visibilitychange', refresh) }
+  }, [])
   return { ...state, retry: () => setAttempt(n => n + 1) }
 }
 
@@ -93,6 +101,7 @@ function ArticleList({ items, saved, onSave, empty }: { items: Article[]; saved:
       <div className="article-content">
         <div className="article-meta"><span>{typeLabel(article.category)}</span>{articleBrands(article).map(id => brandsById.get(id)?.name ?? id).join(' · ')} · {sourceLabel(article)}</div>
         <h3><a href={httpsLink(article.url)} target="_blank" rel="noreferrer">{displayTitle(article)} <ArrowUpRight size={15} /></a></h3>
+        <a className="detail-link" href={path('campaign', { id: article.id })}>活动详情 <ArrowRight size={12} /></a>
         {article.summaryZh && <p className="article-summary">{article.summaryZh}</p>}
         <div className="article-dates"><span>来源 {article.sourceName}</span><span>发布 {dateLabel(publication(article))}</span><span>发现 {dateLabel(article.firstSeenAt, '未知', true)}</span>{article.eventDate && <span>日期 {dateLabel(article.eventDate)}</span>}
           {article.regions?.length ? <span>{article.regions.join(' · ')}</span> : null}
@@ -140,7 +149,7 @@ function Calendar({ articles, compact = false }: { articles: Article[]; compact?
       })}
     </div>
     <div className="calendar-events">{selected && <strong>{selected}</strong>}
-      {visible.length ? visible.map(article => <a key={article.id} href={httpsLink(article.url)} target="_blank" rel="noreferrer"><span>{article.eventDate}</span>{article.title}<ArrowUpRight size={14} /></a>) : <p>{selected ? '当天暂无已核验的活动。' : '本月暂无已核验的活动。'}</p>}
+      {visible.length ? visible.map(article => <a key={article.id} href={httpsLink(article.url)} target="_blank" rel="noreferrer"><span>{article.eventDate}</span>{displayTitle(article)}<ArrowUpRight size={14} /></a>) : <p>{selected ? '当天暂无已核验的活动。' : '本月暂无已核验的活动。'}</p>}
     </div>
   </div>
 }
@@ -188,7 +197,9 @@ function SourceList({ snapshot }: { snapshot: Snapshot | null }) {
       const link = row.url && httpsLink(row.url)
       return <article key={row.id}><div><h3>{row.brandName}</h3><p>{row.kind === 'media' ? '媒体来源' : '品牌官方'} · {link ? <a href={link} target="_blank" rel="noreferrer">{row.name} <ArrowUpRight size={14} /></a> : row.name}</p></div>
         <b className={'source-badge ' + row.status}>{statusLabels[row.status]}</b>
-        <p>{row.note}{check && <><br />检查 {dateLabel(check.checkedAt, '未知', true)} · {check.status === 'success' ? '成功' : `失败（${check.error ?? '未知'}）`}<br />成功 {dateLabel(check.lastSuccessAt, '暂无', true)}</>}</p>
+        <p>{row.note}{check && <><br />检查 {dateLabel(check.checkedAt, '未知', true)} · {check.status === 'success' ? '成功' : `失败（${check.error ?? '未知'}）`}<br />成功 {dateLabel(check.lastSuccessAt, '暂无', true)}
+          {check.status === 'success' && <><br />本轮匹配 {check.matched ?? 0} 条{check.pages ? ` · 检查 ${check.pages} 页` : ''}</>}
+          {check.pageWarning && <><br />部分历史页未检查（{check.pageWarning}）</>}</>}</p>
       </article>
     })}</div> : <Empty title="未找到信息源" detail="试试其他关键词或核验状态。" />}
   </>
@@ -226,6 +237,11 @@ export function App() {
   const dialog = useRef<HTMLDialogElement>(null)
   const articles = useMemo(() => [...(data?.articles ?? [])].sort((a, b) =>
     (publication(b) ?? b.firstSeenAt).localeCompare(publication(a) ?? a.firstSeenAt)), [data])
+  useEffect(() => {
+    if (!data || !saved.length) return
+    const remapped = saved.map(id => data.articles.find(item => item.mergedIds?.includes(id))?.id ?? id)
+    if (remapped.some((id, i) => id !== saved[i])) setSaved([...new Set(remapped)])
+  }, [data, saved, setSaved])
   const onSave = (id: string) => setSaved(items => toggle(items, id))
   const onFollow = (id: string) => setFollowing(items => toggle(items, id))
   const onFollowAll = () => setFollowing(items => [...new Set([...items, ...selectedBrandIds])])
@@ -259,13 +275,15 @@ export function App() {
       </div>
     </div></header>
     <main className="shell" id="main">
-      {loading && <div className="notice" role="status"><LoaderCircle size={16} className="spin" />正在读取资讯…</div>}
+      {loading && !data && <div className="notice" role="status"><LoaderCircle size={16} className="spin" />正在读取资讯…</div>}
       {error && <div className="notice error" role="alert">资讯暂时无法载入。{data ? '正在显示上次载入的数据。' : '品牌库仍可浏览。'}<Button size="small" variant="outline" onClick={retry}>重试</Button></div>}
-      {page === 'home' && <EditorialHome articles={articles} saved={saved} following={following} onSave={onSave} view={view} setView={setView} followAction={!allFollowing && <FollowAll allFollowing={allFollowing} onFollowAll={onFollowAll} />} />}
+      {page === 'home' && <EditorialHome latestCheck={data?.lastSuccessfulCheckAt} articles={articles} saved={saved} following={following} onSave={onSave} view={view} setView={setView} followAction={!allFollowing && <FollowAll allFollowing={allFollowing} onFollowAll={onFollowAll} />} />}
       {page !== 'home' && <>
         <div className="page-heading"><a href="#home"><ArrowLeft size={15} /> 返回首页</a><h1>{page === 'news' && params.get('brand') && brandsById.has(params.get('brand')!) ? brandsById.get(params.get('brand')!)!.name + ' · 品牌动态' : pageTitles[page]}</h1></div>
         {page === 'news' && <News key={params.toString()} articles={params.get('following') === '1' ? articles.filter(article => articleBrands(article).some(id => following.includes(id))) : articles} saved={saved} onSave={onSave} params={params} />}
         {page === 'calendar' && <Calendar articles={articles} />}
+        {page === 'campaign' && <CampaignRoute articles={articles} id={params.get('id')} />}
+
         {page === 'brands' && <BrandLibrary key={params.toString()} params={params} snapshot={data} following={following} allFollowing={allFollowing} onFollowAll={onFollowAll} onFollow={onFollow} />}
         {page === 'sources' && <SourceList snapshot={data} />}
         {page === 'saved' && <ArticleList items={articles.filter(item => saved.includes(item.id))} saved={saved} onSave={onSave} empty={<Empty title="暂无收藏" detail="在资讯列表中点击书签，随时回到感兴趣的原文。" />} />}
@@ -289,6 +307,11 @@ function FollowAll({ allFollowing, onFollowAll }: Omit<FollowProps, 'following'>
   </Button>
 }
 
+function CampaignRoute({ articles, id }: { articles: Article[]; id: string | null }) {
+  const article = articles.find(item => item.id === id || item.mergedIds?.includes(id ?? ''))
+  return article ? <CampaignDetail article={article} /> : <Empty title="暂无该活动" detail="返回资讯归档查看其他动态。" />
+}
+
 function News({ articles, saved, onSave, params }: { articles: Article[]; saved: string[]; onSave: (id: string) => void; params: URLSearchParams }) {
   const [category, setCategory] = useState(params.get('category') ?? '')
   const [days, setDays] = useState('')
@@ -298,7 +321,8 @@ function News({ articles, saved, onSave, params }: { articles: Article[]; saved:
   const matched = query.trim() ? index.search(query.trim()).map(result => result.item) : articles
   const cutoff = Date.now() - Number(days) * 86400_000
   const brandId = params.get('brand')
-  const filtered = matched.filter(article => (!brandId || articleBrands(article).includes(brandId)) && (!params.has('local') || article.city === '上海' || article.city === '北京') && (!articleId || articleId === article.id) && (!category || article.category === category)
+  const filtered = matched.filter(article => (!brandId || articleBrands(article).includes(brandId)) && (!params.has('local') || article.city === '上海' || article.city === '北京' || article.regions?.some(region => ['上海', '北京'].includes(region))) && (!articleId || articleId === article.id) && (!category || article.category === category || itemTypes(article).includes(category) ||
+      (category === 'event' && itemTypes(article).some(tag => ['store', 'popup'].includes(tag))))
     && (!days || (publication(article) !== null && Date.parse(publication(article)!) >= cutoff)))
   return <>
     <div className="controls"><label><Search size={16} /><input aria-label="筛选资讯" placeholder="搜索标题、来源或品牌" value={query} onChange={event => { setArticleId(null); setQuery(event.target.value) }} /></label>

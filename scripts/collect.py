@@ -210,9 +210,11 @@ def items_from_feed(data, source, now):
         date_value = publication_date(published)
         context = title + "。" + plain_hint
         event_date = explicit_event_date(context, date_value)
-        markets = markets_in(context)
+        # An origin adjective (e.g. a UK brand) is not an activity market.
+        markets = markets_in(title) if not event_date else markets_in(context)
+        forecast = bool(event_date and re.search("预计|据传|网传|有望|有消息称|或将", context))
         facts = []
-        if event_date:
+        if event_date and not forecast:
             facts.append("活动或发售日期：" + event_date)
         if markets:
             facts.append("适用地区：" + "、".join(markets))
@@ -231,7 +233,8 @@ def items_from_feed(data, source, now):
             "firstSeenAt": now,
             "lastCheckedAt": now,
             "sourceTags": tags,
-            "eventDate": event_date,
+            "eventDate": None if forecast else event_date,
+            **({"expectedOn": event_date} if forecast else {}),
             "priority": tier,
             "ingest": "automatic",
             "regions": markets,
@@ -296,9 +299,54 @@ def identity(url):
     return (url,)
 
 
-def collect(previous, sources, now, download=fetch, backfill_days=None, editorial=()):
-    articles = {item["id"]: dict(item, priority=relevance(item["title"], item["category"], item.get("brandIds", [item["brandId"]])))
-                for item in previous["articles"]}
+def reconcile(history):
+    """Reindex old matches after alias changes and retain deep links and all citations."""
+    articles, candidates = {}, {}
+    # Keep stable public IDs and reviewed facts when a backfill surfaces another report.
+    for previous in sorted(history, key=lambda x: (not x.get("reviewedAt"), x["firstSeenAt"])):
+        item = dict(previous)
+        ids = item.get("brandIds", [item["brandId"]])
+        if item.get("ingest") == "automatic" and not item.get("reviewedAt"):
+            ids = list(dict.fromkeys([*ids, *brands_in(item["title"], "", {})]))
+            item["brandIds"] = ids
+            if not item.get("eventDate"):
+                item["regions"] = markets_in(item["title"])
+                if item.get("summaryZh", "").startswith("适用地区："):
+                    item.pop("summaryZh")
+            if len(ids) > 1 and category_for(item["title"], ids) == "collab":
+                item["category"] = "collab"
+        item["priority"] = relevance(item["title"], item["category"], ids)
+        bucket = candidates.setdefault(tuple(sorted(ids)), [])
+        match = next((key for key in bucket if same_campaign(articles[key], item)), None)
+        if match:
+            articles[match] = combine_reports(articles[match], item)
+        else:
+            articles[item["id"]] = item
+            bucket.append(item["id"])
+    return articles
+
+
+def enrich(item, details, now):
+    # Notes cannot create articles, add sources, change provenance or turn a forecast into a release.
+    if item.get("ingest") != "automatic":
+        return item
+    links = {item["url"], *(ref["url"] for ref in item.get("references", []))}
+    for url, facts in details.items():
+        if url not in links or not set(facts.get("requires", [])) <= links:
+            continue
+        if (any(phase["url"] not in links for phase in facts.get("timeline", []))
+                or datetime.fromisoformat(facts["reviewedAt"]).date() > datetime.fromisoformat(now).date()):
+            raise ValueError("review requires a checked publication")
+        if facts.get("expectedOn"):
+            datetime.fromisoformat(facts["expectedOn"])
+        for key in ("titleZh", "summaryZh", "variants", "acquisition", "regions", "reviewedAt", "expectedOn", "timeline"):
+            if key in facts:
+                item[key] = facts[key]
+    return item
+
+
+def collect(previous, sources, now, download=fetch, backfill_days=None, editorial=(), details=None):
+    articles = reconcile(previous["articles"])
     by_url = {identity(url): item for item in reversed(articles.values())
               for url in [*([item["url"]] if not item.get("primaryReferenceShared") else []),
                           *(ref["url"] for ref in item.get("references", []) if not ref.get("shared"))]}
@@ -384,7 +432,7 @@ def collect(previous, sources, now, download=fetch, backfill_days=None, editoria
     return {
         "schemaVersion": 1,
         "lastSuccessfulCheckAt": last_success,
-        "articles": sorted((classify(item, BRANDS) for item in articles.values()), key=lambda item: item["firstSeenAt"], reverse=True),
+        "articles": sorted((classify(enrich(item, details or {}, now), BRANDS) for item in articles.values()), key=lambda item: item["firstSeenAt"], reverse=True),
         "checks": checks,
     }
 
@@ -401,7 +449,9 @@ def main():
     enabled = sum(source["status"] == "verified_auto" for source in sources)
     logging.info("%d verified feeds enabled", enabled)
     editorial = json.loads((ROOT / "config/editorial-intelligence.json").read_text(encoding="utf-8"))
-    result = collect(previous, sources, utc(datetime.now(timezone.utc)), backfill_days=args.backfill_days, editorial=editorial)
+    details = json.loads((ROOT / "config/reviewed-details.json").read_text(encoding="utf-8"))
+    result = collect(previous, sources, utc(datetime.now(timezone.utc)), backfill_days=args.backfill_days,
+                     editorial=editorial, details=details)
     if not args.dry_run and result != previous:
         with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=target.parent, delete=False) as file:
             json.dump(result, file, ensure_ascii=False, indent=2)

@@ -20,7 +20,7 @@ TYPE_RULES = {
     "preview": r"预告|預告|即将|将于|先导|开启预约|开放预约|预售|預售|coming soon|teaser",
     "offer": r"优惠|優惠|满减|滿減|买赠|买一送一|券包|折扣|买.{0,6}送|会员福利|促销",
     "popup": r"快闪|快閃|展览|展覽|限时空间|期間限定店|pop[ -]up|exhibition",
-    "store": r"门店活动|门店上新|首店|焕新开业|开出.{0,20}门店|新店开业|到店活动|旗舰店|店内活动",
+    "store": r"门店活动|主题门店|门店上新|首店|焕新开业|开出.{0,20}门店|新店开业|到店活动|旗舰店|店内活动",
     "corporate": r"财报|融资|營收|营收|股价|收购完成|季度业绩|投资者关系|\bearnings\b|\bfunding\b",
     "general": r"操作系统更新|系统更新|测试版|固件更新|\bfirmware\b|\b(?:iOS|macOS|Android)\b.{0,24}(?:update|beta|RC)",
 }
@@ -39,7 +39,7 @@ LABELS = {
 
 def classify(item, catalog):
     title = item.get("titleZh") or item["title"]
-    context = title + " " + (item.get("summaryZh") or "")
+    context = " ".join([title, item["title"], item.get("summaryZh") or "", *(ref["title"] for ref in item.get("references", []))])
     known = {brand["id"]: brand for brand in catalog}
     brands = [known[id] for id in item.get("brandIds", [item["brandId"]]) if id in known]
     industries = {

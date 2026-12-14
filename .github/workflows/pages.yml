@@ -53,19 +53,21 @@ jobs:
           import json
           with open('public/data/snapshot.json') as file:
               snapshot = json.load(file)
+          if any(a["url"].startswith("https://example.invalid/") for a in snapshot["articles"]):
+              raise RuntimeError("Synthetic records are forbidden in production")
+          if len({a["id"] for a in snapshot["articles"]}) != len(snapshot["articles"]):
+              raise RuntimeError("Duplicate archive identifiers")
           successful = [key for key, check in snapshot['checks'].items() if check['status'] == 'success']
           print(f"::notice title=Collection snapshot::{len(snapshot['articles'])} archived items; successful feeds: {', '.join(successful) or 'none'}")
+          for name, check in snapshot["checks"].items():
+              if check["status"] != "success" or check.get("pageWarning"):
+                  print(f"::warning title=Incomplete source {name}::{check.get('error') or check.get('pageWarning')}")
           PY
       - name: Translate new English headlines offline
         run: |
           if ! bash scripts/translate-on-runner.sh; then
             echo "::warning::Offline translation unavailable; publishing originals and cached translations"
           fi
-      - run: npm run build
-      - run: npx playwright install --with-deps chromium
-      - run: npm run test:e2e
-        env:
-          VERIFY_EDITORIAL_CASE: 1
       - name: Persist updated archive and source checks
         run: |
           if ! git diff --quiet -- public/data/snapshot.json; then
@@ -75,6 +77,11 @@ jobs:
             git commit -m 'Update Brand Radar archive'
             git push origin HEAD:main
           fi
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e -- --reporter=github,list
+        env:
+          VERIFY_EDITORIAL_CASE: 1
       - id: snapshot
         run: echo "sha=$(sha256sum dist/data/snapshot.json | cut -d ' ' -f 1)" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
