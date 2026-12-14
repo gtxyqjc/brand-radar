@@ -41,9 +41,124 @@
     "verificationEvidence": [
       "https://www.brandstar.com.cn/",
       "https://www.brandstar.com.cn/robots.txt",
-      "https://github.com/gtxyqjc/brand-radar/actions/runs/48294436452"
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/48294436452",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/49251088438"
     ],
-    "note": "出版方公开 WordPress 订阅，索引标题、原文链接和必要时间元数据；不持续抓取详情页。"
+    "note": "官网精选 RSS 按发布时间分页追溯，仅索引标题、出处和活动事实。",
+    "pageLimit": 35
+  },
+  {
+    "id": "apple-cn-rss",
+    "brandId": "tech-01",
+    "name": "Apple 中国大陆新闻室",
+    "url": "https://www.apple.com.cn/newsroom/rss-feed.rss",
+    "siteUrl": "https://www.apple.com.cn/newsroom/",
+    "allowedHosts": [
+      "www.apple.com.cn"
+    ],
+    "format": "atom",
+    "status": "verified_auto",
+    "verifiedAt": "2026-12-09",
+    "verificationEvidence": [
+      "https://www.apple.com.cn/newsroom/",
+      "https://www.apple.com.cn/robots.txt",
+      "https://www.apple.com.cn/legal/internet-services/terms/site.html",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/48286913459"
+    ],
+    "note": "官网公开订阅源。仅索引标题、原文链接和日期元数据。源未提供的发布时间保持未知。",
+    "kind": "official",
+    "consumerOnly": true
+  },
+  {
+    "id": "ithome",
+    "name": "IT之家",
+    "url": "https://www.ithome.com/rss/",
+    "siteUrl": "https://www.ithome.com/",
+    "kind": "media",
+    "allowedHosts": [
+      "www.ithome.com"
+    ],
+    "format": "rss",
+    "status": "verified_auto",
+    "verifiedAt": "2026-12-09",
+    "verificationEvidence": [
+      "https://www.ithome.com/",
+      "https://www.ithome.com/about.htm",
+      "https://www.ithome.com/robots.txt",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/48290661221"
+    ],
+    "note": "出版方主动提供的公开 RSS，robots 允许订阅访问；仅索引相关标题、官方时间字段与原文链接。",
+    "consumerOnly": true
+  },
+  {
+    "id": "ganhuoku-industry",
+    "name": "广告人干货库",
+    "kind": "media",
+    "url": "https://www.ganhuoku.cn/feed",
+    "siteUrl": "https://www.ganhuoku.cn/",
+    "status": "verified_auto",
+    "note": "官网提供的公开 RSS。只做标题、链接、日期与品牌关系索引，不分发原文或图片。",
+    "format": "rss",
+    "pageLimit": 15,
+    "verifiedAt": "2026-12-14",
+    "consumerOnly": true,
+    "allowedHosts": [
+      "www.ganhuoku.cn"
+    ],
+    "verificationEvidence": [
+      "https://www.ganhuoku.cn/",
+      "https://www.ganhuoku.cn/robots.txt",
+      "https://www.ganhuoku.cn/copyright",
+      "https://github.com/gtxyqjc/brand-radar/actions/runs/49251244026"
+    ]
+  },
+  {
+    "id": "consumer-food-wiki",
+    "name": "Chinese Food Wiki 茶饮联名时间线",
+    "kind": "media",
+    "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
+    "siteUrl": "https://www.chinesefoodwiki.org/",
+    "status": "verified_link",
+    "note": "公开表格可发现联名线索，需回查官方或媒体引文；长期自动复用许可尚未确认。维基编辑时间不作为活动日期。"
+  },
+  {
+    "id": "smzdm",
+    "name": "什么值得买",
+    "kind": "media",
+    "url": "https://www.smzdm.com/",
+    "siteUrl": "https://www.smzdm.com/",
+    "status": "verified_link",
+    "note": "首页和站点地图可查，候选 RSS 返回 HTML，持续聚合许可未确认。"
+  },
+  {
+    "id": "luckin-official",
+    "name": "瑞幸咖啡官网",
+    "kind": "official",
+    "brandId": "coffee-03",
+    "url": "https://www.lkcoffee.com/",
+    "siteUrl": "https://www.lkcoffee.com/",
+    "status": "verified_link",
+    "note": "官网可访问；未核实消费联名公告订阅。"
+  },
+  {
+    "id": "heytea-official",
+    "name": "喜茶官网",
+    "kind": "official",
+    "brandId": "coffee-11",
+    "url": "https://www.heytea.com/",
+    "siteUrl": "https://www.heytea.com/",
+    "status": "verified_link",
+    "note": "官网可访问；未发现可验证的消费联名订阅入口。"
+  },
+  {
+    "id": "popmart-official-us",
+    "name": "泡泡玛特海外新闻",
+    "kind": "official",
+    "brandId": "toys-01",
+    "url": "https://www.popmart.com/us/news",
+    "siteUrl": "https://www.popmart.com/us/news",
+    "status": "verified_link",
+    "note": "海外站公告列表可解析，不能替代大陆活动公告，自动访问许可待确认。"
   },
   {
     "id": "brandstar-radar",
@@ -113,28 +228,6 @@
     "note": "此次检查路径被 robots 排除。未核实的官方账号不入库，已核实的公开原文可人工补充。"
   },
   {
-    "id": "apple-cn-rss",
-    "brandId": "tech-01",
-    "name": "Apple 中国大陆新闻室",
-    "url": "https://www.apple.com.cn/newsroom/rss-feed.rss",
-    "siteUrl": "https://www.apple.com.cn/newsroom/",
-    "allowedHosts": [
-      "www.apple.com.cn"
-    ],
-    "format": "atom",
-    "status": "verified_auto",
-    "verifiedAt": "2026-12-09",
-    "verificationEvidence": [
-      "https://www.apple.com.cn/newsroom/",
-      "https://www.apple.com.cn/robots.txt",
-      "https://www.apple.com.cn/legal/internet-services/terms/site.html",
-      "https://github.com/gtxyqjc/brand-radar/actions/runs/48286913459"
-    ],
-    "note": "官网公开订阅源。仅索引标题、原文链接和日期元数据。源未提供的发布时间保持未知。",
-    "kind": "official",
-    "consumerOnly": true
-  },
-  {
     "id": "apple-global-rss",
     "brandId": "tech-01",
     "name": "Apple 全球新闻室",
@@ -154,27 +247,6 @@
       "https://www.apple.com/legal/internet-services/terms/site.html",
       "https://github.com/gtxyqjc/brand-radar/actions/runs/48290661221"
     ]
-  },
-  {
-    "id": "ithome",
-    "name": "IT之家",
-    "url": "https://www.ithome.com/rss/",
-    "siteUrl": "https://www.ithome.com/",
-    "kind": "media",
-    "allowedHosts": [
-      "www.ithome.com"
-    ],
-    "format": "rss",
-    "status": "verified_auto",
-    "verifiedAt": "2026-12-09",
-    "verificationEvidence": [
-      "https://www.ithome.com/",
-      "https://www.ithome.com/about.htm",
-      "https://www.ithome.com/robots.txt",
-      "https://github.com/gtxyqjc/brand-radar/actions/runs/48290661221"
-    ],
-    "note": "出版方主动提供的公开 RSS，robots 允许订阅访问；仅索引相关标题、官方时间字段与原文链接。",
-    "consumerOnly": true
   },
   {
     "id": "9to5mac",
@@ -254,10 +326,10 @@
   {
     "id": "hypebeast",
     "name": "Hypebeast",
-    "url": "https://hypebeast.com/",
-    "siteUrl": "https://hypebeast.com/",
+    "url": "https://hypebeast.cn/",
+    "siteUrl": "https://hypebeast.cn/",
     "status": "verified_link",
-    "note": "RSS 可解析；使用条款限制自动采集。",
+    "note": "中文站可读，Hypebeast 通用条款限制自动收集，保留入口。",
     "kind": "media"
   },
   {
@@ -316,5 +388,24 @@
     "note": "官网可访问；公告域的 robots 请求超时/403，保留中国官网入口。",
     "kind": "official",
     "brandId": "coffee-02"
+  },
+  {
+    "id": "taptap-official-announcement",
+    "name": "以闪亮之名 · TapTap 公告",
+    "kind": "official",
+    "brandId": "partner-life-makeover",
+    "url": "https://www.taptap.cn/moment/875080021373354085",
+    "siteUrl": "https://www.taptap.cn/",
+    "status": "verified_link",
+    "note": "公开联动公告可读，未启用论坛自动采集。"
+  },
+  {
+    "id": "sina-consumer-report",
+    "name": "新浪财经 · 消费报道",
+    "kind": "media",
+    "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcerym7630592.shtml",
+    "siteUrl": "https://finance.sina.com.cn/",
+    "status": "verified_link",
+    "note": "已核对单篇消费活动报道。不是品牌官方微博，未启用自动采集。"
   }
 ]

@@ -41,20 +41,49 @@ def reviewed_item(record, sources, known_brands, now, canonical, marker, digest)
         if not url:
             raise ValueError("invalid editorial reference host")
         original = clean(entry["title"], "original reference title", 300)
-        refs.append({"sourceId": source["id"], "name": source["name"], "url": url, "title": original, "ingest": "editorial"})
+        refs.append({"sourceId": source["id"], "name": source["name"], "url": url, "title": original, "ingest": "editorial",
+                     **({"shared": True} if entry.get("shared") is True else {})})
     if not refs or len({ref["url"] for ref in refs}) != len(refs):
         raise ValueError("missing or duplicated editorial references")
     first = refs[0]
+    shared = first.get("shared", False)
+    identity = first["url"]
+    if shared:
+        identity += "\n" + clean(record.get("campaignId"), "identifier for a shared source page", 100)
     item = {
-        "id": digest(first["url"]), "sourceId": first["sourceId"], "sourceName": first["name"],
+        "id": digest(identity), "sourceId": first["sourceId"], "sourceName": first["name"],
         "sourceKind": sources[first["sourceId"]].get("kind", "media"), "brandId": ids[0], "brandIds": ids,
         "title": title, "titleZh": title_zh, "summaryZh": summary, "priority": "consumer", "url": first["url"],
-        "references": refs, "ingest": "editorial", "reviewedAt": review_day,
+        "references": refs, "primaryReferenceShared": shared, "ingest": "editorial", "reviewedAt": review_day,
         "eventDate": validate_day(record.get("eventDate")), "publishedAt": None, "firstSeenAt": now,
         "publishedOn": validate_day(record.get("publishedOn")),
         "regions": [clean(region, "region", 32) for region in record.get("regions", [])],
         "category": category, "campaignMarker": marker(title_zh + " " + summary),
     }
+    if record.get("campaignId"):
+        item["campaignId"] = clean(record["campaignId"], "campaign identifier", 100)
+    for key in ("acquisition", "quantity"):
+        if record.get(key):
+            item[key] = clean(record[key], key, 250)
+    if record.get("variants"):
+        item["variants"] = [clean(variant, "variant", 120) for variant in record["variants"]]
+    if record.get("expectedOn"):
+        item["expectedOn"] = validate_day(record["expectedOn"])
+    if record.get("announcedOn"):
+        item["announcedOn"] = validate_day(record["announcedOn"])
+    if record.get("endDate"):
+        item["endDate"] = validate_day(record["endDate"])
+        if item["eventDate"] and item["endDate"] < item["eventDate"]:
+            raise ValueError("editorial end date precedes release")
+    if record.get("timeline"):
+        item["timeline"] = []
+        for phase in record["timeline"]:
+            if phase["url"] not in {ref["url"] for ref in refs}:
+                raise ValueError("timeline phase requires a verified reference")
+            phase_date = validate_day(phase["date"])
+            if not phase_date:
+                raise ValueError("timeline phase requires an exact date")
+            item["timeline"].append({"date": phase_date, "title": clean(phase["title"], "phase", 140), "url": phase["url"]})
     if record.get("image"):
         image = record["image"]
         values = [urlsplit(image[key]) for key in ("url", "licenseUrl")]

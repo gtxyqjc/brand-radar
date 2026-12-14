@@ -1,0 +1,26 @@
+{
+  "industries": [
+    {"id":"coffee","label":"咖啡茶饮","weight":100},
+    {"id":"toys","label":"潮玩收藏","weight":100},
+    {"id":"fashion","label":"潮流服饰","weight":85},
+    {"id":"shopping","label":"生活购物","weight":90},
+    {"id":"food","label":"餐饮美食","weight":80},
+    {"id":"pets","label":"宠物生活","weight":75},
+    {"id":"ip","label":"游戏动漫","weight":60},
+    {"id":"beauty","label":"美妆香氛","weight":40},
+    {"id":"tech","label":"数码科技","weight":10}
+  ],
+  "types": [
+    {"id":"collab","label":"品牌联名","enabled":true},
+    {"id":"ip-collab","label":"IP 联动","enabled":false},
+    {"id":"limited","label":"限定周边","enabled":true},
+    {"id":"launch","label":"新品发售","enabled":true},
+    {"id":"preview","label":"发售预告","enabled":true},
+    {"id":"offer","label":"优惠活动","enabled":true},
+    {"id":"popup","label":"快闪展览","enabled":true},
+    {"id":"store","label":"门店活动","enabled":false},
+    {"id":"general","label":"普通新闻","enabled":false},
+    {"id":"corporate","label":"企业新闻","enabled":false}
+  ],
+  "brandIndustries": {"coffee":"coffee","food":"food","fashion":"fashion","sports":"fashion","toys":"toys","ip":"ip","lifestyle":"shopping","venues":"shopping","pets":"pets","beauty":"beauty","tech":"tech"}
+}

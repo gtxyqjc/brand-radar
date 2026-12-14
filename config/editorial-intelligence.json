@@ -4,10 +4,15 @@
     "titleZh": "M Stand × Barbour 圣诞限定宠物斗篷与格纹咖啡杯",
     "summaryZh": "圣诞联名以 Barbour 格纹装饰咖啡杯，并推出 S、M 两种尺码的 Tartan 宠物斗篷。系列自 12 月 9 日起在中国大陆全国门店上新。",
     "category": "collab",
-    "brandIds": ["coffee-01", "partner-barbour"],
+    "brandIds": [
+      "coffee-01",
+      "partner-barbour"
+    ],
     "publishedOn": "2026-12-09",
     "eventDate": "2026-12-09",
-    "regions": ["中国大陆"],
+    "regions": [
+      "中国大陆"
+    ],
     "references": [
       {
         "sourceId": "brandstar-radar",
@@ -23,6 +28,160 @@
     "review": {
       "date": "2026-12-09",
       "basis": "两家公开原文均载明 12 月 9 日起在全国门店上新；GitHub runner 核对了首页发现、两方匹配、发售日和跨站同活动判断。https://github.com/gtxyqjc/brand-radar/actions/runs/48294436452"
+    },
+    "campaignId": "m-stand-barbour-christmas-2026",
+    "acquisition": "全国门店可通过宠物斗篷双杯套餐，或斗篷搭配三次券包参与。",
+    "variants": [
+      "Tartan 格纹宠物斗篷（S、M）",
+      "Barbour 格纹咖啡杯"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-09",
+        "title": "圣诞限定系列在全国门店上新",
+        "url": "https://www.brandstar.com.cn/select/11078/"
+      }
+    ]
+  },
+  {
+    "title": "「以闪亮之名 × 爷爷不泡茶」联动即将开启",
+    "titleZh": "爷爷不泡茶 × 以闪亮之名：草莓季联动与上海快闪",
+    "summaryZh": "游戏方在 TapTap 公告称联动于 12 月 4 日开启。新浪报道核实了上海杨浦百联 ZX 造趣场快闪；时间线记录快闪为 12 月 5 日至 6 日，不能据此判断全国联动是否结束。",
+    "category": "collab",
+    "brandIds": [
+      "partner-yeye",
+      "partner-life-makeover"
+    ],
+    "eventDate": "2026-12-04",
+    "regions": [
+      "中国大陆",
+      "上海"
+    ],
+    "campaignId": "yeye-life-makeover-2026",
+    "timeline": [
+      {
+        "date": "2026-12-04",
+        "title": "官方公告所列联动开启日",
+        "url": "https://www.taptap.cn/moment/875080021373354085"
+      },
+      {
+        "date": "2026-12-05",
+        "title": "上海杨浦快闪开始（维基时间线及媒体交叉核对）",
+        "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "上海快闪最后一天（维基时间线）",
+        "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+      }
+    ],
+    "references": [
+      {
+        "sourceId": "taptap-official-announcement",
+        "title": "「以闪亮之名 × 爷爷不泡茶」联动即将开启",
+        "url": "https://www.taptap.cn/moment/875080021373354085"
+      },
+      {
+        "sourceId": "sina-consumer-report",
+        "title": "五角场又挤爆了！“爆款茶饮”品牌独家联名快闪空降杨浦……",
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcerym7630592.shtml"
+      },
+      {
+        "sourceId": "consumer-food-wiki",
+        "title": "Drink IP Collab Timeline",
+        "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
+        "shared": true
+      }
+    ],
+    "review": {
+      "date": "2026-12-09",
+      "basis": "TapTap 公告原文确认启动日期；新浪独立报道确认快闪地点。https://github.com/gtxyqjc/brand-radar/actions/runs/48299175496"
+    }
+  },
+  {
+    "title": "Luckin Coffee × Genshin Impact — Drink IP Collab Timeline",
+    "titleZh": "瑞幸 × 原神：冬日茶会联名预告待核实",
+    "summaryZh": "Chinese Food Wiki 时间线列出 12 月 14 日和 21 日的两批周边预告。所引视频路径被 robots 排除，所引媒体链接返回 403，因此正式发售日期仍待独立核对。",
+    "category": "collab",
+    "brandIds": [
+      "coffee-03",
+      "partner-genshin"
+    ],
+    "expectedOn": "2026-12-14",
+    "regions": [],
+    "campaignId": "luckin-genshin-winter-2026",
+    "timeline": [
+      {
+        "date": "2026-12-14",
+        "title": "第三方时间线预告首批杯款与周边，待核实",
+        "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+      },
+      {
+        "date": "2026-12-21",
+        "title": "第三方时间线预告后续杯套及挂件，待核实",
+        "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+      }
+    ],
+    "references": [
+      {
+        "sourceId": "consumer-food-wiki",
+        "title": "Drink IP Collab Timeline",
+        "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
+        "shared": true
+      }
+    ],
+    "review": {
+      "date": "2026-12-09",
+      "basis": "已核对公开第三方时间线，官方视频未独立访问，媒体页面 403。https://github.com/gtxyqjc/brand-radar/actions/runs/48299175496"
+    }
+  },
+  {
+    "title": "瑞幸海绵宝宝暖冬联名上新",
+    "titleZh": "瑞幸 × 海绵宝宝暖冬联名再上线",
+    "summaryZh": "行业报道确认这是再次合作，推出海盐坚果美式、海盐坚果拿铁及角色杯具。百科时间线依据到手记录列出 12 月 1 日，未查到有日期的官宣或结束公告。",
+    "category": "collab",
+    "brandIds": [
+      "coffee-03",
+      "partner-spongebob"
+    ],
+    "publishedOn": "2026-12-02",
+    "regions": [
+      "中国大陆"
+    ],
+    "campaignId": "luckin-spongebob-winter-2026",
+    "variants": [
+      "9 款主题杯具（据行业报道）",
+      "海盐坚果美式",
+      "海盐坚果拿铁"
+    ],
+    "timeline": [
+      {
+        "date": "2026-12-01",
+        "title": "百科时间线所列到手记录，非官宣发售日",
+        "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline"
+      },
+      {
+        "date": "2026-12-02",
+        "title": "行业媒体报道再次联名与主题杯具",
+        "url": "https://www.ganhuoku.cn/archives/370831"
+      }
+    ],
+    "references": [
+      {
+        "sourceId": "ganhuoku-industry",
+        "title": "瑞幸海绵宝宝暖冬联名上新",
+        "url": "https://www.ganhuoku.cn/archives/370831"
+      },
+      {
+        "sourceId": "consumer-food-wiki",
+        "title": "Drink IP Collab Timeline",
+        "url": "https://www.chinesefoodwiki.org/Drink_IP_Collab_Timeline",
+        "shared": true
+      }
+    ],
+    "review": {
+      "date": "2026-12-09",
+      "basis": "行业原文核实再度合作及商品信息；百科时间线补充到手记录，未将其当作官宣日。https://github.com/gtxyqjc/brand-radar/actions/runs/48299471356"
     }
   }
 ]

@@ -2,11 +2,737 @@
   {
     "id": "partner-barbour",
     "name": "Barbour",
-    "aliases": ["巴伯尔", "巴伯"],
+    "aliases": [
+      "巴伯尔",
+      "巴伯"
+    ],
     "category_id": "fashion",
     "category": "服饰与潮流",
     "enabled": true,
-    "market_priority": ["中国大陆"],
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-spongebob",
+    "name": "海绵宝宝",
+    "aliases": [
+      "SpongeBob",
+      "海綿寶寶"
+    ],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-genshin",
+    "name": "原神",
+    "aliases": [
+      "Genshin Impact"
+    ],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-anpanman",
+    "name": "面包超人",
+    "aliases": [
+      "Anpanman",
+      "麵包超人"
+    ],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-mixue",
+    "name": "蜜雪冰城",
+    "aliases": [
+      "蜜雪",
+      "MIXUE"
+    ],
+    "category_id": "coffee",
+    "category": "咖啡与茶饮",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-daomu",
+    "name": "盗墓笔记",
+    "aliases": [
+      "盗墓筆記"
+    ],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-yeye",
+    "name": "爷爷不泡茶",
+    "aliases": [],
+    "category_id": "coffee",
+    "category": "咖啡与茶饮",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-life-makeover",
+    "name": "以闪亮之名",
+    "aliases": [
+      "Life Makeover"
+    ],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-timberland",
+    "name": "Timberland",
+    "aliases": [
+      "添柏岚"
+    ],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-denim-tears",
+    "name": "Denim Tears",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-pandora",
+    "name": "Pandora",
+    "aliases": [
+      "潘多拉"
+    ],
+    "category_id": "lifestyle",
+    "category": "生活方式与家居",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-peuterey",
+    "name": "PEUTEREY",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-hanwag",
+    "name": "Hanwag",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-jjjjound",
+    "name": "JJJJound",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-pokemon",
+    "name": "宝可梦",
+    "aliases": [
+      "Pokémon",
+      "Pokemon"
+    ],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-honor-of-kings",
+    "name": "王者荣耀",
+    "aliases": [],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-van-gogh",
+    "name": "梵高博物馆",
+    "aliases": [
+      "Van Gogh Museum"
+    ],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-smurfs",
+    "name": "蓝精灵",
+    "aliases": [],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-sanxing",
+    "name": "三星堆博物馆",
+    "aliases": [],
+    "category_id": "ip",
+    "category": "IP与内容官方渠道",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-cotti",
+    "name": "库迪咖啡",
+    "aliases": [
+      "库迪",
+      "Cotti Coffee"
+    ],
+    "category_id": "coffee",
+    "category": "咖啡与茶饮",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-goodme",
+    "name": "古茗",
+    "aliases": [],
+    "category_id": "coffee",
+    "category": "咖啡与茶饮",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-dunkin",
+    "name": "Dunkin’",
+    "aliases": [
+      "Dunkin"
+    ],
+    "category_id": "coffee",
+    "category": "咖啡与茶饮",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-chage",
+    "name": "茶颜悦色",
+    "aliases": [],
+    "category_id": "coffee",
+    "category": "咖啡与茶饮",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-auntea",
+    "name": "沪上阿姨",
+    "aliases": [],
+    "category_id": "coffee",
+    "category": "咖啡与茶饮",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-anta",
+    "name": "安踏",
+    "aliases": [
+      "ANTA"
+    ],
+    "category_id": "sports",
+    "category": "运动与户外",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-descente",
+    "name": "迪桑特",
+    "aliases": [
+      "Descente"
+    ],
+    "category_id": "sports",
+    "category": "运动与户外",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-vans",
+    "name": "Vans",
+    "aliases": [
+      "范斯"
+    ],
+    "category_id": "sports",
+    "category": "运动与户外",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-newbalance",
+    "name": "New Balance",
+    "aliases": [],
+    "category_id": "sports",
+    "category": "运动与户外",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-bape",
+    "name": "BAPE",
+    "aliases": [
+      "A Bathing Ape"
+    ],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-humanmade",
+    "name": "HUMAN MADE",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-ape",
+    "name": "AAPE",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-crocs",
+    "name": "Crocs",
+    "aliases": [
+      "洞洞鞋"
+    ],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-malbon",
+    "name": "Malbon",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-ugg",
+    "name": "UGG",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-burberry",
+    "name": "Burberry",
+    "aliases": [
+      "博柏利"
+    ],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-pane",
+    "name": "PANE",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-palace",
+    "name": "Palace Skateboards",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-bonpoint",
+    "name": "Bonpoint",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-apc",
+    "name": "A.P.C.",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-potr",
+    "name": "POTR",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-su",
+    "name": "SUKEBAN",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-hysteric",
+    "name": "HYSTERIC GLAMOUR",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-ua",
+    "name": "UNITED ARROWS",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-alo",
+    "name": "MAIA ACTIVE",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-emis",
+    "name": "emis",
+    "aliases": [],
+    "category_id": "fashion",
+    "category": "服饰与潮流",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-lola",
+    "name": "Lola Blankets",
+    "aliases": [],
+    "category_id": "lifestyle",
+    "category": "生活方式与家居",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-native",
+    "name": "Native Union",
+    "aliases": [],
+    "category_id": "lifestyle",
+    "category": "生活方式与家居",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-winmau",
+    "name": "Winmau",
+    "aliases": [],
+    "category_id": "lifestyle",
+    "category": "生活方式与家居",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-smart",
+    "name": "smart 精灵",
+    "aliases": [
+      "smart 联名"
+    ],
+    "category_id": "lifestyle",
+    "category": "生活方式与家居",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-rare",
+    "name": "Rare Beauty",
+    "aliases": [],
+    "category_id": "beauty",
+    "category": "香氛与美妆",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-marly",
+    "name": "Parfums de Marly",
+    "aliases": [],
+    "category_id": "beauty",
+    "category": "香氛与美妆",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-haidilao",
+    "name": "海底捞",
+    "aliases": [],
+    "category_id": "food",
+    "category": "餐饮与食品",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
+    "source_status": "unverified",
+    "source_candidates": []
+  },
+  {
+    "id": "partner-coke",
+    "name": "可口可乐",
+    "aliases": [
+      "Coca-Cola"
+    ],
+    "category_id": "food",
+    "category": "餐饮与食品",
+    "enabled": true,
+    "market_priority": [
+      "中国大陆"
+    ],
     "source_status": "unverified",
     "source_candidates": []
   }

@@ -23,6 +23,9 @@ class IntelligenceTests(unittest.TestCase):
         self.assertEqual(merged["id"], "stable")
         self.assertEqual(len(merged["references"]), 2)
         self.assertEqual(merged["ingest"], "automatic")
+        wave = dict(second, title="两品牌宠物斗篷第二弹", eventDate="2026-12-12")
+        self.assertTrue(same_campaign(base, wave))
+        self.assertEqual([phase["date"] for phase in combine_reports(base, wave)["timeline"]], ["2026-12-09", "2026-12-12"])
 
     def test_local_translation_protects_glossary_and_persists_title(self):
         title = "M Stand and Barbour launch a cape"

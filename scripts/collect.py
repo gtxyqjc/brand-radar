@@ -19,14 +19,23 @@ import xml.etree.ElementTree as ET
 if __package__:
     from .article_metadata import html_entries
     from .editorial import reviewed_item
+    from .consumer_taxonomy import classify
     from .intelligence import campaign_marker, category_for, combine_reports, explicit_event_date, markets_in, relevance, same_campaign
 else:
     from article_metadata import html_entries
     from editorial import reviewed_item
+    from consumer_taxonomy import classify
     from intelligence import campaign_marker, category_for, combine_reports, explicit_event_date, markets_in, relevance, same_campaign
 
 ROOT = Path(__file__).resolve().parents[1]
 BRANDS = json.loads((ROOT / "config/brand-radar-selected.json").read_text(encoding="utf-8"))["brands"] + json.loads((ROOT / "config/partner-brands.json").read_text(encoding="utf-8"))
+COMMON_ALIASES = {
+    "coffee-03": ["瑞幸", "Luckin"], "coffee-05": ["蓝瓶"],
+    "food-04": ["昔客堡"], "fashion-05": ["无印良品"], "toys-04": ["乐高", "樂高"],
+    "toys-01": ["泡泡瑪特", "POPMART", "NYOTA", "LABUBU", "SKULLPANDA"],
+    "ip-01": ["Hello Kitty", "凯蒂猫", "库洛米", "大耳狗"],
+    "sports-10": ["Arc'teryx"], "coffee-12": ["奈雪"], "ip-10": ["哈利波特"],
+}
 TRACKING = {"fbclid", "gclid", "mc_cid", "mc_eid"}
 MAX_BYTES = 2_000_000
 
@@ -126,7 +135,7 @@ def brands_in(title, hint, source):
     for brand in BRANDS:
         if not brand["enabled"] or brand["id"] in matches:
             continue
-        aliases = [brand["name"], *brand["aliases"], *source.get("brandAliases", {}).get(brand["id"], [])]
+        aliases = [brand["name"], *brand["aliases"], *COMMON_ALIASES.get(brand["id"], []), *source.get("brandAliases", {}).get(brand["id"], [])]
         for alias in aliases:
             # Short English tokens such as "On" are ambiguous in news copy.
             if alias.isascii() and len(alias.strip()) < 3:
@@ -157,10 +166,12 @@ def feed_entries(decoded):
              if local(element.tag) == "link" and element.get("rel", "alternate") == "alternate"
              and (element.get("href") or element.text)), "",
         )
+        tags = [child_text(node, "category"), *(child.text.strip() for child in node if local(child.tag) == "category" and child.text)]
         yield (
             child_text(node, "title"), link,
             child_text(node, "pubDate", "published", "date"),
-            child_text(node, "description", "summary")[:800],
+            child_text(node, "description", "summary", "encoded")[:800],
+            list(dict.fromkeys(tag for tag in tags if tag)),
         )
 
 
@@ -169,7 +180,9 @@ def items_from_feed(data, source, now):
     entries = html_entries(decoded, source) if source.get("format") == "html" else feed_entries(decoded)
     parsed_count = 0
     found = {}
-    for title, link, published, hint in entries:
+    for entry in entries:
+        title, link, published, hint = entry[:4]
+        tags = entry[4] if len(entry) == 5 else []
         if not link:
             continue
         link = urljoin(source["url"], link.strip())
@@ -177,15 +190,25 @@ def items_from_feed(data, source, now):
         if not title or not url:
             continue
         parsed_count += 1
-        matched = brands_in(title, hint if not source.get("brandId") else "", source)
+        plain_hint = unescape(re.sub(r"<[^>]*>", " ", hint))
+        # Incidental names in long descriptions are not collaboration partners.
+        matched = brands_in(title, "", source)
+        if len(matched) == 1 and re.search("联名|联动|×", title) and not source.get("brandId"):
+            partners = brands_in(title, plain_hint[:95], source)
+            if len(partners) == 2:
+                matched = partners
+        if not matched and not source.get("brandId"):
+            matched = brands_in("", " ".join(tags) + " " + plain_hint[:90], source)
         category = category_for(title, matched)
+        if not category and tags:
+            category = category_for(" ".join(tags), matched)
         if not matched or not category or url in found:
             continue
         tier = relevance(title, category, matched)
         if source.get("consumerOnly") and tier != "consumer":
             continue
         date_value = publication_date(published)
-        context = title + "。" + unescape(re.sub(r"<[^>]*>", " ", hint))
+        context = title + "。" + plain_hint
         event_date = explicit_event_date(context, date_value)
         markets = markets_in(context)
         facts = []
@@ -206,17 +229,64 @@ def items_from_feed(data, source, now):
             "url": url,
             "publishedAt": date_value,
             "firstSeenAt": now,
+            "lastCheckedAt": now,
+            "sourceTags": tags,
             "eventDate": event_date,
             "priority": tier,
             "ingest": "automatic",
             "regions": markets,
-            "campaignMarker": campaign_marker(title),
+            "campaignMarker": campaign_marker(context),
             **({"summaryZh": "。".join(facts) + "。"} if facts else {}),
             **({"city": cities[0]} if len(cities) == 1 else {}),
         }
     if not parsed_count:
         raise ValueError("source has no items with both title and verified-host article URL")
     return list(found.values())
+
+
+def subscription_pages(source, check, download, pause, now, backfill_days):
+    """Catch up to the last successful RSS watermark even if a run was delayed."""
+    body = download(source, pause)
+    items = items_from_feed(body, source, now)
+    cap = min(60, int(source.get("pageLimit", 1)))
+    if cap <= 1:
+        return items
+    # The watermark includes non-matches, otherwise a quiet brand could force a full scan every hour.
+    def dates(data):
+        return [value for _, _, day, *_ in feed_entries(data.decode("utf-8-sig"))
+                if (value := publication_date(day)) and value <= now]
+    page_days = dates(body)
+    if not page_days:
+        raise ValueError("dated RSS entries required for pagination")
+    boundary = utc(datetime.fromisoformat(now) - timedelta(days=backfill_days or (7 if check.get("newestPublishedAt") else 14)))
+    if not backfill_days and check.get("newestPublishedAt"):
+        boundary = max(boundary, check["newestPublishedAt"])
+    high = max(page_days)
+    check.pop("pageWarning", None)
+    check["pages"] = 1
+    for page in range(2, cap + 1):
+        if min(page_days) <= boundary:
+            break
+        url = source["url"] + ("&" if "?" in source["url"] else "?") + f"paged={page}"
+        try:
+            following = dict(source, url=url)
+            body = download(following, pause)
+            older = dates(body)
+            if not older or min(older) >= min(page_days):
+                raise ValueError("non-advancing RSS page")
+            extra = items_from_feed(body, following, now)
+            items.extend(item for item in extra if item["publishedAt"] and item["publishedAt"] >= boundary)
+            check["pages"] = page
+            page_days = older
+        except (ValueError, OSError, HTTPException, ET.ParseError) as error:
+            check["pageWarning"] = f"{page}: {type(error).__name__}"
+            logging.warning("%s: incomplete page %s, keeping earlier pages; will retry", source["id"], check["pageWarning"])
+            break
+    if not check.get("pageWarning"):
+        if min(page_days) > boundary:
+            check["pageWarning"] = f"{cap}: limit"
+        check["newestPublishedAt"] = high
+    return items
 
 
 def identity(url):
@@ -230,7 +300,8 @@ def collect(previous, sources, now, download=fetch, backfill_days=None, editoria
     articles = {item["id"]: dict(item, priority=relevance(item["title"], item["category"], item.get("brandIds", [item["brandId"]])))
                 for item in previous["articles"]}
     by_url = {identity(url): item for item in reversed(articles.values())
-              for url in [item["url"], *(ref["url"] for ref in item.get("references", []))]}
+              for url in [*([item["url"]] if not item.get("primaryReferenceShared") else []),
+                          *(ref["url"] for ref in item.get("references", []) if not ref.get("shared"))]}
     checks = {source["id"]: previous["checks"][source["id"]] for source in sources
               if source["status"] == "verified_auto" and source["id"] in previous["checks"]}
     last_success = previous["lastSuccessfulCheckAt"]
@@ -252,7 +323,7 @@ def collect(previous, sources, now, download=fetch, backfill_days=None, editoria
         try:
             if source.get("format") not in ("rss", "atom", "html"):
                 raise ValueError("unsupported configured feed format")
-            items = items_from_feed(download(source, pause), source, now)
+            items = subscription_pages(source, check, download, pause, now, backfill_days)
             if cutoff:
                 for archive_url in source.get("archiveUrls", []):
                     page = dict(source, url=archive_url, format=source.get("archiveFormat", source["format"]))
@@ -272,7 +343,8 @@ def collect(previous, sources, now, download=fetch, backfill_days=None, editoria
                     articles[existing["id"]] = result
                     by_url[key_url] = result
                     for ref in result["references"]:
-                        by_url[identity(ref["url"])] = result
+                        if not ref.get("shared"):
+                            by_url[identity(ref["url"])] = result
                 else:
                     articles[item["id"]] = item
                     by_url[key_url] = item
@@ -292,11 +364,13 @@ def collect(previous, sources, now, download=fetch, backfill_days=None, editoria
         item = reviewed_item(record, {source["id"]: source for source in sources},
                              {brand["id"] for brand in BRANDS}, now, canonical, campaign_marker,
                              lambda url: hashlib.sha256(url.encode()).hexdigest()[:24])
-        existing = next((by_url[identity(ref["url"])] for ref in item["references"] if identity(ref["url"]) in by_url), None)
+        existing = articles.get(item["id"]) or next(
+            (by_url[identity(ref["url"])] for ref in item["references"]
+             if not ref.get("shared") and identity(ref["url"]) in by_url), None)
         existing = existing or next((stored for stored in articles.values() if same_campaign(stored, item)), None)
         if existing:
             merged = combine_reports(existing, item)
-            for key in ("titleZh", "summaryZh", "publishedOn", "regions", "reviewedAt", "imageUrl", "imageAlt", "imageLicense", "imageCredit"):
+            for key in ("titleZh", "summaryZh", "publishedOn", "regions", "reviewedAt", "eventDate", "endDate", "expectedOn", "acquisition", "variants", "quantity", "imageUrl", "imageAlt", "imageLicense", "imageCredit"):
                 if item.get(key):
                     merged[key] = item[key]
             articles[existing["id"]] = merged
@@ -305,11 +379,12 @@ def collect(previous, sources, now, download=fetch, backfill_days=None, editoria
             articles[item["id"]] = item
             target_item = item
         for ref in item["references"]:
-            by_url[identity(ref["url"])] = target_item
+            if not ref.get("shared"):
+                by_url[identity(ref["url"])] = target_item
     return {
         "schemaVersion": 1,
         "lastSuccessfulCheckAt": last_success,
-        "articles": sorted(articles.values(), key=lambda item: item["firstSeenAt"], reverse=True),
+        "articles": sorted((classify(item, BRANDS) for item in articles.values()), key=lambda item: item["firstSeenAt"], reverse=True),
         "checks": checks,
     }
 
