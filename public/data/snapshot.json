@@ -1,7 +1,159 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-14T14:08:40Z",
+  "lastSuccessfulCheckAt": "2026-12-15T11:28:57Z",
   "articles": [
+    {
+      "id": "02131a39a81856768a3c7514",
+      "brandId": "beauty-02",
+      "brandIds": [
+        "beauty-02"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "Diptyque 在上海外滩源搭起「奇幻森林」，点亮旋木冷杉树",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
+      "publishedAt": "2026-12-15T04:06:29Z",
+      "firstSeenAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "sourceTags": [
+        "资讯",
+        "Diptyque",
+        "快闪店",
+        "香氛"
+      ],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "上海"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：上海。",
+      "city": "上海",
+      "industryIds": [
+        "beauty"
+      ],
+      "newsTypes": [
+        "popup"
+      ]
+    },
+    {
+      "id": "9f58af2d84adbae796834ab0",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01",
+        "partner-tekken"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Nike 与格斗游戏《铁拳》联名，聚焦蒙面摔角手 KING",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11365/",
+      "publishedAt": "2026-12-15T10:37:26Z",
+      "firstSeenAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion",
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab"
+      ]
+    },
+    {
+      "id": "a86a0ce7ffebba37c240eff9",
+      "brandId": "partner-newbalance",
+      "brandIds": [
+        "partner-newbalance"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "New Balance TDS 与 Fugazi 推出室内外两用鞋",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11366/",
+      "publishedAt": "2026-12-15T10:10:34Z",
+      "firstSeenAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "4524a4436b2ee978241fc6b6",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "耐克推出羊年「露头角」系列",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11357/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "firstSeenAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "d6cbf941157416c0411d1d70",
+      "brandId": "partner-genshin",
+      "brandIds": [
+        "partner-genshin"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "小米手环 11 原神定制版开售",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11347/",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "firstSeenAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "ip"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
     {
       "id": "d5500bed064a63b6babd97aa",
       "brandId": "partner-palace",
@@ -25,7 +177,6 @@
         "日本"
       ],
       "campaignMarker": null,
-      "summaryZh": "适用地区：日本。",
       "industryIds": [
         "fashion"
       ],
@@ -435,7 +586,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-14T14:08:40Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -549,8 +700,7 @@
           "title": "HUMAN MADE 名古屋首店以公鸡吉祥物与在地联名开张",
           "ingest": "automatic"
         }
-      ],
-      "summaryZh": "适用地区：日本。"
+      ]
     },
     {
       "id": "3043f5d33881d6456a515890",
@@ -2752,7 +2902,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T14:08:40Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
       "industryIds": [
         "tech"
       ],
@@ -2786,7 +2936,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T14:08:40Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
       "industryIds": [
         "tech"
       ],
@@ -2840,7 +2990,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T14:08:40Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
       "industryIds": [
         "tech"
       ],
@@ -2874,7 +3024,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-14T14:08:40Z",
+      "lastCheckedAt": "2026-12-15T11:28:57Z",
       "industryIds": [
         "tech"
       ],
@@ -2906,11 +3056,12 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-14T14:08:40Z",
+      "checkedAt": "2026-12-15T11:28:57Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T14:08:40Z",
-      "matched": 3,
+      "lastSuccessAt": "2026-12-15T11:28:57Z",
+      "matched": 2,
       "brandIds": [
+        "beauty-02",
         "partner-bonpoint",
         "partner-pane",
         "sports-01",
@@ -2918,10 +3069,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-14T14:08:40Z",
+      "checkedAt": "2026-12-15T11:28:57Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T14:08:40Z",
-      "matched": 3,
+      "lastSuccessAt": "2026-12-15T11:28:57Z",
+      "matched": 4,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -2935,6 +3086,7 @@
         "partner-burberry",
         "partner-denim-tears",
         "partner-emis",
+        "partner-genshin",
         "partner-hanwag",
         "partner-humanmade",
         "partner-hysteric",
@@ -2953,6 +3105,7 @@
         "partner-potr",
         "partner-rare",
         "partner-su",
+        "partner-tekken",
         "partner-timberland",
         "partner-ugg",
         "partner-van-gogh",
@@ -2965,22 +3118,22 @@
         "sports-07",
         "toys-04"
       ],
-      "pages": 1,
-      "newestPublishedAt": "2026-12-14T13:13:07Z"
+      "pages": 4,
+      "newestPublishedAt": "2026-12-15T10:37:26Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-14T14:08:40Z",
+      "checkedAt": "2026-12-15T11:28:57Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T14:08:40Z",
+      "lastSuccessAt": "2026-12-15T11:28:57Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-14T14:08:40Z",
+      "checkedAt": "2026-12-15T11:28:57Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T14:08:40Z",
+      "lastSuccessAt": "2026-12-15T11:28:57Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -2988,11 +3141,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-14T14:08:40Z",
+      "checkedAt": "2026-12-15T11:28:57Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-14T10:38:00Z",
+      "newestPublishedAt": "2026-12-15T07:30:24Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-14T14:08:40Z",
+      "lastSuccessAt": "2026-12-15T11:28:57Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
