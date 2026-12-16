@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-16T17:15:30Z",
+  "lastSuccessfulCheckAt": "2026-12-16T23:27:44Z",
   "articles": [
+    {
+      "id": "9714fc0f572b8c7da68d3ebb",
+      "brandId": "sports-05",
+      "brandIds": [
+        "sports-05"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Salomon在比佛利山开出美国第八家门店",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11425/",
+      "publishedAt": "2026-12-16T18:07:02Z",
+      "firstSeenAt": "2026-12-16T23:27:44Z",
+      "lastCheckedAt": "2026-12-16T23:27:44Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "美国"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：美国。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "store"
+      ]
+    },
     {
       "id": "250cda0a100214b933d65e6d",
       "brandId": "sports-01",
@@ -83,7 +114,7 @@
       "url": "https://www.brandstar.com.cn/select/11394/",
       "publishedAt": "2026-12-16T00:00:00Z",
       "firstSeenAt": "2026-12-16T05:57:53Z",
-      "lastCheckedAt": "2026-12-16T17:15:30Z",
+      "lastCheckedAt": "2026-12-16T23:27:44Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -160,7 +191,7 @@
       "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
       "publishedAt": "2026-12-15T04:06:29Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-16T17:15:30Z",
+      "lastCheckedAt": "2026-12-16T23:27:44Z",
       "sourceTags": [
         "资讯",
         "Diptyque",
@@ -748,7 +779,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-16T17:15:30Z",
+      "lastCheckedAt": "2026-12-16T23:27:44Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -3064,7 +3095,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-16T17:15:30Z",
+      "lastCheckedAt": "2026-12-16T23:27:44Z",
       "industryIds": [
         "tech"
       ],
@@ -3098,7 +3129,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-16T17:15:30Z",
+      "lastCheckedAt": "2026-12-16T23:27:44Z",
       "industryIds": [
         "tech"
       ],
@@ -3152,7 +3183,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-16T17:15:30Z",
+      "lastCheckedAt": "2026-12-16T23:27:44Z",
       "industryIds": [
         "tech"
       ],
@@ -3186,7 +3217,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-16T17:15:30Z",
+      "lastCheckedAt": "2026-12-16T23:27:44Z",
       "industryIds": [
         "tech"
       ],
@@ -3218,9 +3249,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-16T17:15:30Z",
+      "checkedAt": "2026-12-16T23:27:44Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T17:15:30Z",
+      "lastSuccessAt": "2026-12-16T23:27:44Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
@@ -3231,10 +3262,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-16T17:15:30Z",
+      "checkedAt": "2026-12-16T23:27:44Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T17:15:30Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-16T23:27:44Z",
+      "matched": 1,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -3278,26 +3309,27 @@
         "sports-01",
         "sports-02",
         "sports-04",
+        "sports-05",
         "sports-07",
         "toys-01",
         "toys-04"
       ],
-      "pages": 3,
-      "newestPublishedAt": "2026-12-16T16:11:00Z"
+      "pages": 2,
+      "newestPublishedAt": "2026-12-16T21:40:24Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-16T17:15:30Z",
+      "checkedAt": "2026-12-16T23:27:44Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T17:15:30Z",
+      "lastSuccessAt": "2026-12-16T23:27:44Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-16T17:15:30Z",
+      "checkedAt": "2026-12-16T23:27:44Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T17:15:30Z",
+      "lastSuccessAt": "2026-12-16T23:27:44Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -3305,11 +3337,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-16T17:15:30Z",
+      "checkedAt": "2026-12-16T23:27:44Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-16T07:30:37Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T17:15:30Z",
+      "lastSuccessAt": "2026-12-16T23:27:44Z",
       "matched": 1,
       "brandIds": [
         "coffee-01",
