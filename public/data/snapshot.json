@@ -1,7 +1,36 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-16T05:57:53Z",
+  "lastSuccessfulCheckAt": "2026-12-16T17:15:30Z",
   "articles": [
+    {
+      "id": "250cda0a100214b933d65e6d",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Nike 携手马思唯与 AFGK 推出 Air Force 1 联名",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11407/",
+      "publishedAt": "2026-12-16T08:45:47Z",
+      "firstSeenAt": "2026-12-16T17:15:30Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
     {
       "id": "33262a2c9d6db194a3c17fae",
       "brandId": "fashion-05",
@@ -16,7 +45,7 @@
       "url": "https://www.brandstar.com.cn/select/11395/",
       "publishedAt": "2026-12-16T05:19:05Z",
       "firstSeenAt": "2026-12-16T05:57:53Z",
-      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -28,6 +57,15 @@
       ],
       "newsTypes": [
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11395/",
+          "title": "无印良品推出原创酒类，吸引20至30代女性客群",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -45,7 +83,7 @@
       "url": "https://www.brandstar.com.cn/select/11394/",
       "publishedAt": "2026-12-16T00:00:00Z",
       "firstSeenAt": "2026-12-16T05:57:53Z",
-      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -122,7 +160,7 @@
       "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
       "publishedAt": "2026-12-15T04:06:29Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
       "sourceTags": [
         "资讯",
         "Diptyque",
@@ -710,7 +748,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -3026,7 +3064,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
       "industryIds": [
         "tech"
       ],
@@ -3060,7 +3098,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
       "industryIds": [
         "tech"
       ],
@@ -3114,7 +3152,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
       "industryIds": [
         "tech"
       ],
@@ -3148,7 +3186,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T17:15:30Z",
       "industryIds": [
         "tech"
       ],
@@ -3180,9 +3218,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-16T05:57:53Z",
+      "checkedAt": "2026-12-16T17:15:30Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T05:57:53Z",
+      "lastSuccessAt": "2026-12-16T17:15:30Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
@@ -3193,10 +3231,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-16T05:57:53Z",
+      "checkedAt": "2026-12-16T17:15:30Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T05:57:53Z",
-      "matched": 4,
+      "lastSuccessAt": "2026-12-16T17:15:30Z",
+      "matched": 2,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -3245,21 +3283,21 @@
         "toys-04"
       ],
       "pages": 3,
-      "newestPublishedAt": "2026-12-16T05:19:05Z"
+      "newestPublishedAt": "2026-12-16T16:11:00Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-16T05:57:53Z",
+      "checkedAt": "2026-12-16T17:15:30Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T05:57:53Z",
+      "lastSuccessAt": "2026-12-16T17:15:30Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-16T05:57:53Z",
+      "checkedAt": "2026-12-16T17:15:30Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T05:57:53Z",
+      "lastSuccessAt": "2026-12-16T17:15:30Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -3267,11 +3305,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-16T05:57:53Z",
+      "checkedAt": "2026-12-16T17:15:30Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-16T04:30:32Z",
+      "newestPublishedAt": "2026-12-16T07:30:37Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-16T05:57:53Z",
+      "lastSuccessAt": "2026-12-16T17:15:30Z",
       "matched": 1,
       "brandIds": [
         "coffee-01",
