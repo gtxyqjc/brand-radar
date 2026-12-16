@@ -1,7 +1,113 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-15T11:28:57Z",
+  "lastSuccessfulCheckAt": "2026-12-16T05:57:53Z",
   "articles": [
+    {
+      "id": "33262a2c9d6db194a3c17fae",
+      "brandId": "fashion-05",
+      "brandIds": [
+        "fashion-05"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "无印良品推出原创酒类，吸引20至30代女性客群",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11395/",
+      "publishedAt": "2026-12-16T05:19:05Z",
+      "firstSeenAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "9cdc59702364146b5b40b18f",
+      "brandId": "coffee-11",
+      "brandIds": [
+        "coffee-11",
+        "toys-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "喜茶 × SKULLPANDA 推出「慵懒过冬」联名",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11394/",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "firstSeenAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "mergedIds": [
+        "83bed400ba5e56fe0ecbea85"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11394/",
+          "title": "喜茶 × SKULLPANDA 推出「慵懒过冬」联名",
+          "ingest": "automatic"
+        },
+        {
+          "sourceId": "ganhuoku-industry",
+          "name": "广告人干货库",
+          "url": "https://www.ganhuoku.cn/archives/371289",
+          "title": "潮玩 IP 撞上茶饮，喜茶 SKULLPANDA 联名上线",
+          "ingest": "automatic"
+        }
+      ],
+      "industryIds": [
+        "coffee",
+        "toys"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "593e1cffe1af69ae19085421",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Homerun NYC 与 Nike 首次公开联名 Air Trainer SC Low",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11381/",
+      "publishedAt": "2026-12-15T18:59:35Z",
+      "firstSeenAt": "2026-12-16T05:57:53Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
     {
       "id": "02131a39a81856768a3c7514",
       "brandId": "beauty-02",
@@ -16,7 +122,7 @@
       "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
       "publishedAt": "2026-12-15T04:06:29Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
       "sourceTags": [
         "资讯",
         "Diptyque",
@@ -30,14 +136,23 @@
         "上海"
       ],
       "campaignMarker": null,
-      "summaryZh": "适用地区：上海。",
       "city": "上海",
       "industryIds": [
         "beauty"
       ],
       "newsTypes": [
         "popup"
-      ]
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
+          "title": "Diptyque 在上海外滩源搭起「奇幻森林」，点亮旋木冷杉树",
+          "ingest": "automatic"
+        }
+      ],
+      "summaryZh": "适用地区：上海。"
     },
     {
       "id": "9f58af2d84adbae796834ab0",
@@ -54,7 +169,7 @@
       "url": "https://www.brandstar.com.cn/select/11365/",
       "publishedAt": "2026-12-15T10:37:26Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -68,6 +183,15 @@
       "newsTypes": [
         "collab",
         "ip-collab"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11365/",
+          "title": "Nike 与格斗游戏《铁拳》联名，聚焦蒙面摔角手 KING",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -586,7 +710,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -2902,7 +3026,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
       "industryIds": [
         "tech"
       ],
@@ -2936,7 +3060,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
       "industryIds": [
         "tech"
       ],
@@ -2990,7 +3114,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
       "industryIds": [
         "tech"
       ],
@@ -3024,7 +3148,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-15T11:28:57Z",
+      "lastCheckedAt": "2026-12-16T05:57:53Z",
       "industryIds": [
         "tech"
       ],
@@ -3056,9 +3180,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-15T11:28:57Z",
+      "checkedAt": "2026-12-16T05:57:53Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-15T11:28:57Z",
+      "lastSuccessAt": "2026-12-16T05:57:53Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
@@ -3069,14 +3193,15 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-15T11:28:57Z",
+      "checkedAt": "2026-12-16T05:57:53Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-15T11:28:57Z",
+      "lastSuccessAt": "2026-12-16T05:57:53Z",
       "matched": 4,
       "brandIds": [
         "beauty-04",
         "coffee-01",
         "coffee-11",
+        "fashion-05",
         "fashion-11",
         "ip-09",
         "partner-apc",
@@ -3116,24 +3241,25 @@
         "sports-02",
         "sports-04",
         "sports-07",
+        "toys-01",
         "toys-04"
       ],
-      "pages": 4,
-      "newestPublishedAt": "2026-12-15T10:37:26Z"
+      "pages": 3,
+      "newestPublishedAt": "2026-12-16T05:19:05Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-15T11:28:57Z",
+      "checkedAt": "2026-12-16T05:57:53Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-15T11:28:57Z",
+      "lastSuccessAt": "2026-12-16T05:57:53Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-15T11:28:57Z",
+      "checkedAt": "2026-12-16T05:57:53Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-15T11:28:57Z",
+      "lastSuccessAt": "2026-12-16T05:57:53Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -3141,12 +3267,12 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-15T11:28:57Z",
+      "checkedAt": "2026-12-16T05:57:53Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-15T07:30:24Z",
+      "newestPublishedAt": "2026-12-16T04:30:32Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-15T11:28:57Z",
-      "matched": 0,
+      "lastSuccessAt": "2026-12-16T05:57:53Z",
+      "matched": 1,
       "brandIds": [
         "coffee-01",
         "coffee-02",
