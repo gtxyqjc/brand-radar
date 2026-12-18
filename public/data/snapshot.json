@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-17T22:49:09Z",
+  "lastSuccessfulCheckAt": "2026-12-18T02:20:43Z",
   "articles": [
+    {
+      "id": "d5d5bc3e472d7fa3e4468f90",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Nike借GTA VI联名售出近10万双Air Force 1",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11483/",
+      "publishedAt": "2026-12-17T23:46:09Z",
+      "firstSeenAt": "2026-12-18T02:20:43Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
     {
       "id": "04e8a63b464a2aa38c032b27",
       "brandId": "food-02",
@@ -17,7 +45,7 @@
       "url": "https://www.ganhuoku.cn/archives/371448",
       "publishedAt": "2026-12-17T04:30:35Z",
       "firstSeenAt": "2026-12-17T13:07:49Z",
-      "lastCheckedAt": "2026-12-17T22:49:09Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -85,7 +113,7 @@
       "url": "https://www.ganhuoku.cn/archives/371410",
       "publishedAt": "2026-12-17T02:21:37Z",
       "firstSeenAt": "2026-12-17T05:53:49Z",
-      "lastCheckedAt": "2026-12-17T22:49:09Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
       "sourceTags": [
         "设计",
         "LOGO设计",
@@ -301,7 +329,7 @@
       "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
       "publishedAt": "2026-12-15T04:06:29Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-17T22:49:09Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
       "sourceTags": [
         "资讯",
         "Diptyque",
@@ -889,7 +917,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-17T22:49:09Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -3205,7 +3233,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-17T22:49:09Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
       "industryIds": [
         "tech"
       ],
@@ -3239,7 +3267,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-17T22:49:09Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
       "industryIds": [
         "tech"
       ],
@@ -3293,7 +3321,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-17T22:49:09Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
       "industryIds": [
         "tech"
       ],
@@ -3327,7 +3355,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-17T22:49:09Z",
+      "lastCheckedAt": "2026-12-18T02:20:43Z",
       "industryIds": [
         "tech"
       ],
@@ -3359,9 +3387,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-17T22:49:09Z",
+      "checkedAt": "2026-12-18T02:20:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-17T22:49:09Z",
+      "lastSuccessAt": "2026-12-18T02:20:43Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
@@ -3372,10 +3400,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-17T22:49:09Z",
+      "checkedAt": "2026-12-18T02:20:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-17T22:49:09Z",
-      "matched": 0,
+      "lastSuccessAt": "2026-12-18T02:20:43Z",
+      "matched": 1,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -3425,21 +3453,21 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-17T21:17:59Z"
+      "newestPublishedAt": "2026-12-18T01:00:48Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-17T22:49:09Z",
+      "checkedAt": "2026-12-18T02:20:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-17T22:49:09Z",
+      "lastSuccessAt": "2026-12-18T02:20:43Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-17T22:49:09Z",
+      "checkedAt": "2026-12-18T02:20:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-17T22:49:09Z",
+      "lastSuccessAt": "2026-12-18T02:20:43Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -3447,11 +3475,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-17T22:49:09Z",
+      "checkedAt": "2026-12-18T02:20:43Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-17T07:30:20Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-17T22:49:09Z",
+      "lastSuccessAt": "2026-12-18T02:20:43Z",
       "matched": 2,
       "brandIds": [
         "coffee-01",
