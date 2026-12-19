@@ -1,7 +1,91 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-19T06:14:05Z",
+  "lastSuccessfulCheckAt": "2026-12-19T12:19:00Z",
   "articles": [
+    {
+      "id": "3da89426e2e1e80b57106644",
+      "brandId": "sports-10",
+      "brandIds": [
+        "sports-10"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Arc’teryx 在二世古开设 Snow Hub 快闪空间",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11527/",
+      "publishedAt": "2026-12-19T10:00:45Z",
+      "firstSeenAt": "2026-12-19T12:19:00Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "popup"
+      ]
+    },
+    {
+      "id": "836ddbf5de93d760cdc926f7",
+      "brandId": "partner-kith",
+      "brandIds": [
+        "partner-kith"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Kith 联名《指环王》，Elijah Wood 出镜",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11522/",
+      "publishedAt": "2026-12-19T04:57:38Z",
+      "firstSeenAt": "2026-12-19T12:19:00Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
+    {
+      "id": "ec0f9cec513a2b0d2a396cc7",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "摩米士推出 Passport 磁吸移动电源：适配苹果 iPhone Duo 尺寸，提供 5000/10000mAh 版本，373 元起",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/044/504.htm",
+      "publishedAt": "2026-12-19T06:54:37Z",
+      "firstSeenAt": "2026-12-19T12:19:00Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
     {
       "id": "7f29e2d25e9c3947567cde1a",
       "brandId": "sports-04",
@@ -161,7 +245,7 @@
       "url": "https://www.ganhuoku.cn/archives/371448",
       "publishedAt": "2026-12-17T04:30:35Z",
       "firstSeenAt": "2026-12-17T13:07:49Z",
-      "lastCheckedAt": "2026-12-19T06:14:05Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -229,7 +313,7 @@
       "url": "https://www.ganhuoku.cn/archives/371410",
       "publishedAt": "2026-12-17T02:21:37Z",
       "firstSeenAt": "2026-12-17T05:53:49Z",
-      "lastCheckedAt": "2026-12-19T06:14:05Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
       "sourceTags": [
         "设计",
         "LOGO设计",
@@ -445,7 +529,7 @@
       "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
       "publishedAt": "2026-12-15T04:06:29Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-19T06:14:05Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
       "sourceTags": [
         "资讯",
         "Diptyque",
@@ -1033,7 +1117,7 @@
       "url": "https://www.brandstar.com.cn/articles/pane-bangkok-centralworld-first-thailand-store-20261210/",
       "publishedAt": "2026-12-10T15:25:11Z",
       "firstSeenAt": "2026-12-14T09:11:55Z",
-      "lastCheckedAt": "2026-12-19T06:14:05Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
       "sourceTags": [
         "资讯",
         "PANE",
@@ -3349,7 +3433,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-19T06:14:05Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
       "industryIds": [
         "tech"
       ],
@@ -3383,7 +3467,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-19T06:14:05Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
       "industryIds": [
         "tech"
       ],
@@ -3437,7 +3521,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-19T06:14:05Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
       "industryIds": [
         "tech"
       ],
@@ -3471,7 +3555,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-19T06:14:05Z",
+      "lastCheckedAt": "2026-12-19T12:19:00Z",
       "industryIds": [
         "tech"
       ],
@@ -3503,9 +3587,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-19T06:14:05Z",
+      "checkedAt": "2026-12-19T12:19:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-19T06:14:05Z",
+      "lastSuccessAt": "2026-12-19T12:19:00Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
@@ -3516,10 +3600,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-19T06:14:05Z",
+      "checkedAt": "2026-12-19T12:19:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-19T06:14:05Z",
-      "matched": 0,
+      "lastSuccessAt": "2026-12-19T12:19:00Z",
+      "matched": 2,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -3539,6 +3623,7 @@
         "partner-humanmade",
         "partner-hysteric",
         "partner-jjjjound",
+        "partner-kith",
         "partner-life-makeover",
         "partner-lisa",
         "partner-lola",
@@ -3565,26 +3650,27 @@
         "sports-04",
         "sports-05",
         "sports-07",
+        "sports-10",
         "toys-01",
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-18T23:00:58Z"
+      "newestPublishedAt": "2026-12-19T12:00:17Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-19T06:14:05Z",
+      "checkedAt": "2026-12-19T12:19:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-19T06:14:05Z",
+      "lastSuccessAt": "2026-12-19T12:19:00Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-19T06:14:05Z",
+      "checkedAt": "2026-12-19T12:19:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-19T06:14:05Z",
-      "matched": 0,
+      "lastSuccessAt": "2026-12-19T12:19:00Z",
+      "matched": 1,
       "brandIds": [
         "ip-09",
         "tech-01",
@@ -3592,11 +3678,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-19T06:14:05Z",
+      "checkedAt": "2026-12-19T12:19:00Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-18T04:30:58Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-19T06:14:05Z",
+      "lastSuccessAt": "2026-12-19T12:19:00Z",
       "matched": 2,
       "brandIds": [
         "coffee-01",
