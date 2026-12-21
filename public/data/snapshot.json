@@ -1,7 +1,36 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-21T08:56:37Z",
+  "lastSuccessfulCheckAt": "2026-12-21T18:58:43Z",
   "articles": [
+    {
+      "id": "3b86585d9ef1bbc1de432021",
+      "brandId": "partner-burberry",
+      "brandIds": [
+        "partner-burberry"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "周大福内地首间全球旗舰店，Burberry《世纪续章》典藏展览｜是日美好事物",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11564/",
+      "publishedAt": "2026-12-21T12:39:00Z",
+      "firstSeenAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "popup",
+        "store"
+      ]
+    },
     {
       "id": "3c8b2b0f363559e99ee72b65",
       "brandId": "coffee-11",
@@ -17,7 +46,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-skullpanda-global-collaboration-20261221/",
       "publishedAt": "2026-12-21T08:17:29Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
       "sourceTags": [
         "资讯",
         "SKULLPANDA",
@@ -37,6 +66,15 @@
       "newsTypes": [
         "collab",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/heytea-skullpanda-global-collaboration-20261221/",
+          "title": "喜茶再度携手泡泡玛特，推出 SKULLPANDA 首个全球茶饮联名",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -53,7 +91,7 @@
       "url": "https://www.brandstar.com.cn/articles/on-year-of-the-goat-2027-20261221/",
       "publishedAt": "2026-12-21T08:17:14Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
       "sourceTags": [
         "资讯",
         "On昂跑",
@@ -71,6 +109,15 @@
       "newsTypes": [
         "limited",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/on-year-of-the-goat-2027-20261221/",
+          "title": "On 昂跑发布 2027 羊年限定系列，为三款经典运动鞋推出新配色",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -87,7 +134,7 @@
       "url": "https://www.brandstar.com.cn/articles/descente-kids-lunar-new-year-2027-20261221/",
       "publishedAt": "2026-12-21T08:17:11Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
       "sourceTags": [
         "资讯",
         "新年",
@@ -105,6 +152,15 @@
       ],
       "newsTypes": [
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/descente-kids-lunar-new-year-2027-20261221/",
+          "title": "迪桑特儿童发布 2027 新春系列，为雪场度假推出三合一夹克",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -130,7 +186,6 @@
         "中国香港"
       ],
       "campaignMarker": null,
-      "summaryZh": "适用地区：中国香港。",
       "industryIds": [
         "fashion"
       ],
@@ -749,7 +804,7 @@
       "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
       "publishedAt": "2026-12-15T04:06:29Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
       "sourceTags": [
         "资讯",
         "Diptyque",
@@ -3652,7 +3707,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
       "industryIds": [
         "tech"
       ],
@@ -3686,7 +3741,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
       "industryIds": [
         "tech"
       ],
@@ -3740,7 +3795,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
       "industryIds": [
         "tech"
       ],
@@ -3774,7 +3829,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T18:58:43Z",
       "industryIds": [
         "tech"
       ],
@@ -3806,9 +3861,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-21T08:56:37Z",
+      "checkedAt": "2026-12-21T18:58:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T08:56:37Z",
+      "lastSuccessAt": "2026-12-21T18:58:43Z",
       "matched": 4,
       "brandIds": [
         "beauty-02",
@@ -3823,10 +3878,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-21T08:56:37Z",
+      "checkedAt": "2026-12-21T18:58:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T08:56:37Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-21T18:58:43Z",
+      "matched": 1,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -3878,22 +3933,22 @@
         "toys-01",
         "toys-04"
       ],
-      "pages": 3,
-      "newestPublishedAt": "2026-12-21T08:16:55Z"
+      "pages": 2,
+      "newestPublishedAt": "2026-12-21T17:02:00Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-21T08:56:37Z",
+      "checkedAt": "2026-12-21T18:58:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T08:56:37Z",
+      "lastSuccessAt": "2026-12-21T18:58:43Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-21T08:56:37Z",
+      "checkedAt": "2026-12-21T18:58:43Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T08:56:37Z",
+      "lastSuccessAt": "2026-12-21T18:58:43Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -3902,11 +3957,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-21T08:56:37Z",
+      "checkedAt": "2026-12-21T18:58:43Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-21T05:30:00Z",
+      "newestPublishedAt": "2026-12-21T09:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T08:56:37Z",
+      "lastSuccessAt": "2026-12-21T18:58:43Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
