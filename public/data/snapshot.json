@@ -1,7 +1,171 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-21T02:07:10Z",
+  "lastSuccessfulCheckAt": "2026-12-21T08:56:37Z",
   "articles": [
+    {
+      "id": "3c8b2b0f363559e99ee72b65",
+      "brandId": "coffee-11",
+      "brandIds": [
+        "coffee-11",
+        "toys-01"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "喜茶再度携手泡泡玛特，推出 SKULLPANDA 首个全球茶饮联名",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/articles/heytea-skullpanda-global-collaboration-20261221/",
+      "publishedAt": "2026-12-21T08:17:29Z",
+      "firstSeenAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "sourceTags": [
+        "资讯",
+        "SKULLPANDA",
+        "品牌联名",
+        "喜茶",
+        "泡泡玛特"
+      ],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee",
+        "toys"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "d9fe94485d5427e1ad5dd7ae",
+      "brandId": "sports-06",
+      "brandIds": [
+        "sports-06"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "On 昂跑发布 2027 羊年限定系列，为三款经典运动鞋推出新配色",
+      "category": "limited",
+      "url": "https://www.brandstar.com.cn/articles/on-year-of-the-goat-2027-20261221/",
+      "publishedAt": "2026-12-21T08:17:14Z",
+      "firstSeenAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "sourceTags": [
+        "资讯",
+        "On昂跑",
+        "新年",
+        "跑鞋"
+      ],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "limited",
+        "launch"
+      ]
+    },
+    {
+      "id": "212f0c9edfa1523cf46eb0eb",
+      "brandId": "partner-descente",
+      "brandIds": [
+        "partner-descente"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "迪桑特儿童发布 2027 新春系列，为雪场度假推出三合一夹克",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/articles/descente-kids-lunar-new-year-2027-20261221/",
+      "publishedAt": "2026-12-21T08:17:11Z",
+      "firstSeenAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "sourceTags": [
+        "资讯",
+        "新年",
+        "滑雪",
+        "童装",
+        "迪桑特"
+      ],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "06a9a035998b963ebb124a99",
+      "brandId": "sports-04",
+      "brandIds": [
+        "sports-04"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Asics 将在香港开设首家步行业务海外门店",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11544/",
+      "publishedAt": "2026-12-21T05:05:22Z",
+      "firstSeenAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "中国香港"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：中国香港。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "popup"
+      ]
+    },
+    {
+      "id": "f05b9c9f8e02fd26f259da8a",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Nike 借 GTA VI 联名球衣与球鞋拉动销售",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11547/",
+      "publishedAt": "2026-12-21T05:01:00Z",
+      "firstSeenAt": "2026-12-21T08:56:37Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab"
+      ]
+    },
     {
       "id": "386f066430208d59e9d1e77a",
       "brandId": "lifestyle-04",
@@ -585,7 +749,7 @@
       "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
       "publishedAt": "2026-12-15T04:06:29Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-21T02:07:10Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
       "sourceTags": [
         "资讯",
         "Diptyque",
@@ -1203,8 +1367,7 @@
           "title": "PANE 泰国首店落地曼谷，同步开启六个月快闪空间",
           "ingest": "automatic"
         }
-      ],
-      "summaryZh": "适用地区：泰国。"
+      ]
     },
     {
       "id": "36ef334bef808dbaa8616e75",
@@ -3489,7 +3652,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T02:07:10Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
       "industryIds": [
         "tech"
       ],
@@ -3523,7 +3686,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T02:07:10Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
       "industryIds": [
         "tech"
       ],
@@ -3577,7 +3740,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T02:07:10Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
       "industryIds": [
         "tech"
       ],
@@ -3611,7 +3774,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T02:07:10Z",
+      "lastCheckedAt": "2026-12-21T08:56:37Z",
       "industryIds": [
         "tech"
       ],
@@ -3643,22 +3806,26 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-21T02:07:10Z",
+      "checkedAt": "2026-12-21T08:56:37Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T02:07:10Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-21T08:56:37Z",
+      "matched": 4,
       "brandIds": [
         "beauty-02",
+        "coffee-11",
         "partner-bonpoint",
+        "partner-descente",
         "partner-pane",
         "sports-01",
-        "sports-08"
+        "sports-06",
+        "sports-08",
+        "toys-01"
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-21T02:07:10Z",
+      "checkedAt": "2026-12-21T08:56:37Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T02:07:10Z",
+      "lastSuccessAt": "2026-12-21T08:56:37Z",
       "matched": 2,
       "brandIds": [
         "beauty-04",
@@ -3711,22 +3878,22 @@
         "toys-01",
         "toys-04"
       ],
-      "pages": 1,
-      "newestPublishedAt": "2026-12-21T01:45:19Z"
+      "pages": 3,
+      "newestPublishedAt": "2026-12-21T08:16:55Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-21T02:07:10Z",
+      "checkedAt": "2026-12-21T08:56:37Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T02:07:10Z",
+      "lastSuccessAt": "2026-12-21T08:56:37Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-21T02:07:10Z",
+      "checkedAt": "2026-12-21T08:56:37Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T02:07:10Z",
+      "lastSuccessAt": "2026-12-21T08:56:37Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -3735,12 +3902,12 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-21T02:07:10Z",
+      "checkedAt": "2026-12-21T08:56:37Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-18T04:30:58Z",
+      "newestPublishedAt": "2026-12-21T05:30:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T02:07:10Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-21T08:56:37Z",
+      "matched": 0,
       "brandIds": [
         "coffee-01",
         "coffee-02",
