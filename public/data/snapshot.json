@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-21T18:58:43Z",
+  "lastSuccessfulCheckAt": "2026-12-22T01:26:46Z",
   "articles": [
     {
       "id": "3b86585d9ef1bbc1de432021",
@@ -16,7 +16,7 @@
       "url": "https://www.brandstar.com.cn/select/11564/",
       "publishedAt": "2026-12-21T12:39:00Z",
       "firstSeenAt": "2026-12-21T18:58:43Z",
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -29,6 +29,15 @@
       "newsTypes": [
         "popup",
         "store"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11564/",
+          "title": "周大福内地首间全球旗舰店，Burberry《世纪续章》典藏展览｜是日美好事物",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -46,7 +55,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-skullpanda-global-collaboration-20261221/",
       "publishedAt": "2026-12-21T08:17:29Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "sourceTags": [
         "资讯",
         "SKULLPANDA",
@@ -91,7 +100,7 @@
       "url": "https://www.brandstar.com.cn/articles/on-year-of-the-goat-2027-20261221/",
       "publishedAt": "2026-12-21T08:17:14Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "sourceTags": [
         "资讯",
         "On昂跑",
@@ -134,7 +143,7 @@
       "url": "https://www.brandstar.com.cn/articles/descente-kids-lunar-new-year-2027-20261221/",
       "publishedAt": "2026-12-21T08:17:11Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "sourceTags": [
         "资讯",
         "新年",
@@ -804,7 +813,7 @@
       "url": "https://www.brandstar.com.cn/articles/diptyque-enchanted-forest-shanghai-rockbund/",
       "publishedAt": "2026-12-15T04:06:29Z",
       "firstSeenAt": "2026-12-15T11:28:57Z",
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "sourceTags": [
         "资讯",
         "Diptyque",
@@ -3707,7 +3716,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "industryIds": [
         "tech"
       ],
@@ -3741,7 +3750,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "industryIds": [
         "tech"
       ],
@@ -3795,7 +3804,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "industryIds": [
         "tech"
       ],
@@ -3829,7 +3838,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-21T18:58:43Z",
+      "lastCheckedAt": "2026-12-22T01:26:46Z",
       "industryIds": [
         "tech"
       ],
@@ -3861,9 +3870,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-21T18:58:43Z",
+      "checkedAt": "2026-12-22T01:26:46Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T18:58:43Z",
+      "lastSuccessAt": "2026-12-22T01:26:46Z",
       "matched": 4,
       "brandIds": [
         "beauty-02",
@@ -3878,9 +3887,9 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-21T18:58:43Z",
+      "checkedAt": "2026-12-22T01:26:46Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T18:58:43Z",
+      "lastSuccessAt": "2026-12-22T01:26:46Z",
       "matched": 1,
       "brandIds": [
         "beauty-04",
@@ -3933,22 +3942,22 @@
         "toys-01",
         "toys-04"
       ],
-      "pages": 2,
-      "newestPublishedAt": "2026-12-21T17:02:00Z"
+      "pages": 1,
+      "newestPublishedAt": "2026-12-21T18:54:28Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-21T18:58:43Z",
+      "checkedAt": "2026-12-22T01:26:46Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T18:58:43Z",
+      "lastSuccessAt": "2026-12-22T01:26:46Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-21T18:58:43Z",
+      "checkedAt": "2026-12-22T01:26:46Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T18:58:43Z",
+      "lastSuccessAt": "2026-12-22T01:26:46Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -3957,11 +3966,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-21T18:58:43Z",
+      "checkedAt": "2026-12-22T01:26:46Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-21T09:00:00Z",
+      "newestPublishedAt": "2026-12-22T01:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-21T18:58:43Z",
+      "lastSuccessAt": "2026-12-22T01:26:46Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
