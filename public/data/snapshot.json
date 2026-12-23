@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-23T17:19:02Z",
+  "lastSuccessfulCheckAt": "2026-12-23T22:58:07Z",
   "articles": [
     {
       "id": "ec2c86632f4ed7f6b21672be",
@@ -16,7 +16,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -34,6 +34,15 @@
       "newsTypes": [
         "limited",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
+          "title": "HOKA 推出羊年限定系列，侯明昊、王玉雯演绎岩羊主题新春大片",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -50,7 +59,7 @@
       "url": "https://www.ithome.com/1/046/580.htm",
       "publishedAt": "2026-12-23T13:58:56Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -63,6 +72,15 @@
       "newsTypes": [
         "collab",
         "ip-collab"
+      ],
+      "references": [
+        {
+          "sourceId": "ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/580.htm",
+          "title": "网易《逆水寒》手游 × 洛天依，海量联动外观、玩法公布",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -79,7 +97,7 @@
       "url": "https://www.ithome.com/1/046/577.htm",
       "publishedAt": "2026-12-23T13:51:30Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -91,6 +109,15 @@
       ],
       "newsTypes": [
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/046/577.htm",
+          "title": "韩媒称苹果首款触屏 MacBook Pro 上市以来销量低迷",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -107,7 +134,7 @@
       "url": "https://www.ganhuoku.cn/archives/371696",
       "publishedAt": "2026-12-23T06:30:48Z",
       "firstSeenAt": "2026-12-23T10:02:01Z",
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "sourceTags": [],
       "eventDate": "2026-12-22",
       "priority": "consumer",
@@ -261,7 +288,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-skullpanda-global-collaboration-20261221/",
       "publishedAt": "2026-12-21T08:17:29Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "sourceTags": [
         "资讯",
         "SKULLPANDA",
@@ -3921,7 +3948,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "industryIds": [
         "tech"
       ],
@@ -3955,7 +3982,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "industryIds": [
         "tech"
       ],
@@ -4009,7 +4036,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "industryIds": [
         "tech"
       ],
@@ -4043,7 +4070,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-23T17:19:02Z",
+      "lastCheckedAt": "2026-12-23T22:58:07Z",
       "industryIds": [
         "tech"
       ],
@@ -4075,9 +4102,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-23T17:19:02Z",
+      "checkedAt": "2026-12-23T22:58:07Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T17:19:02Z",
+      "lastSuccessAt": "2026-12-23T22:58:07Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
@@ -4093,9 +4120,9 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-23T17:19:02Z",
+      "checkedAt": "2026-12-23T22:58:07Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T17:19:02Z",
+      "lastSuccessAt": "2026-12-23T22:58:07Z",
       "matched": 0,
       "brandIds": [
         "beauty-04",
@@ -4149,21 +4176,21 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-23T17:00:00Z"
+      "newestPublishedAt": "2026-12-23T17:22:47Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-23T17:19:02Z",
+      "checkedAt": "2026-12-23T22:58:07Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T17:19:02Z",
+      "lastSuccessAt": "2026-12-23T22:58:07Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-23T17:19:02Z",
+      "checkedAt": "2026-12-23T22:58:07Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T17:19:02Z",
+      "lastSuccessAt": "2026-12-23T22:58:07Z",
       "matched": 2,
       "brandIds": [
         "ip-09",
@@ -4173,11 +4200,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-23T17:19:02Z",
+      "checkedAt": "2026-12-23T22:58:07Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-23T09:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T17:19:02Z",
+      "lastSuccessAt": "2026-12-23T22:58:07Z",
       "matched": 1,
       "brandIds": [
         "coffee-01",
