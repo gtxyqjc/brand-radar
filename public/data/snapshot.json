@@ -1,7 +1,37 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-23T02:22:18Z",
+  "lastSuccessfulCheckAt": "2026-12-23T10:02:01Z",
   "articles": [
+    {
+      "id": "41461a165da64cc157fdf519",
+      "brandId": "coffee-12",
+      "brandIds": [
+        "coffee-12"
+      ],
+      "sourceId": "ganhuoku-industry",
+      "sourceName": "广告人干货库",
+      "sourceKind": "media",
+      "title": "车厘子遇上软萌堆堆，奈雪这波联名甜度拉满",
+      "category": "collab",
+      "url": "https://www.ganhuoku.cn/archives/371696",
+      "publishedAt": "2026-12-23T06:30:48Z",
+      "firstSeenAt": "2026-12-23T10:02:01Z",
+      "lastCheckedAt": "2026-12-23T10:02:01Z",
+      "sourceTags": [],
+      "eventDate": "2026-12-22",
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "summaryZh": "活动或发售日期：2026-12-22。",
+      "industryIds": [
+        "coffee"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
     {
       "id": "1a6f8a3a012b711233324725",
       "brandId": "coffee-13",
@@ -131,7 +161,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-skullpanda-global-collaboration-20261221/",
       "publishedAt": "2026-12-21T08:17:29Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-23T02:22:18Z",
+      "lastCheckedAt": "2026-12-23T10:02:01Z",
       "sourceTags": [
         "资讯",
         "SKULLPANDA",
@@ -176,7 +206,7 @@
       "url": "https://www.brandstar.com.cn/articles/on-year-of-the-goat-2027-20261221/",
       "publishedAt": "2026-12-21T08:17:14Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-23T02:22:18Z",
+      "lastCheckedAt": "2026-12-23T10:02:01Z",
       "sourceTags": [
         "资讯",
         "On昂跑",
@@ -219,7 +249,7 @@
       "url": "https://www.brandstar.com.cn/articles/descente-kids-lunar-new-year-2027-20261221/",
       "publishedAt": "2026-12-21T08:17:11Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-23T02:22:18Z",
+      "lastCheckedAt": "2026-12-23T10:02:01Z",
       "sourceTags": [
         "资讯",
         "新年",
@@ -3791,7 +3821,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-23T02:22:18Z",
+      "lastCheckedAt": "2026-12-23T10:02:01Z",
       "industryIds": [
         "tech"
       ],
@@ -3825,7 +3855,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-23T02:22:18Z",
+      "lastCheckedAt": "2026-12-23T10:02:01Z",
       "industryIds": [
         "tech"
       ],
@@ -3879,7 +3909,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-23T02:22:18Z",
+      "lastCheckedAt": "2026-12-23T10:02:01Z",
       "industryIds": [
         "tech"
       ],
@@ -3913,7 +3943,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-23T02:22:18Z",
+      "lastCheckedAt": "2026-12-23T10:02:01Z",
       "industryIds": [
         "tech"
       ],
@@ -3945,9 +3975,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-23T02:22:18Z",
+      "checkedAt": "2026-12-23T10:02:01Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T02:22:18Z",
+      "lastSuccessAt": "2026-12-23T10:02:01Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -3962,9 +3992,9 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-23T02:22:18Z",
+      "checkedAt": "2026-12-23T10:02:01Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T02:22:18Z",
+      "lastSuccessAt": "2026-12-23T10:02:01Z",
       "matched": 0,
       "brandIds": [
         "beauty-04",
@@ -4017,22 +4047,22 @@
         "toys-01",
         "toys-04"
       ],
-      "pages": 1,
-      "newestPublishedAt": "2026-12-22T23:00:00Z"
+      "pages": 2,
+      "newestPublishedAt": "2026-12-23T09:30:00Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-23T02:22:18Z",
+      "checkedAt": "2026-12-23T10:02:01Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T02:22:18Z",
+      "lastSuccessAt": "2026-12-23T10:02:01Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-23T02:22:18Z",
+      "checkedAt": "2026-12-23T10:02:01Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T02:22:18Z",
+      "lastSuccessAt": "2026-12-23T10:02:01Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -4041,17 +4071,18 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-23T02:22:18Z",
+      "checkedAt": "2026-12-23T10:02:01Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-22T09:45:00Z",
+      "newestPublishedAt": "2026-12-23T09:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-23T02:22:18Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-23T10:02:01Z",
+      "matched": 1,
       "brandIds": [
         "coffee-01",
         "coffee-02",
         "coffee-03",
         "coffee-11",
+        "coffee-12",
         "coffee-13",
         "food-02",
         "ip-09",
