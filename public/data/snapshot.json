@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-24T03:16:24Z",
+  "lastSuccessfulCheckAt": "2026-12-24T10:38:33Z",
   "articles": [
     {
       "id": "ec2c86632f4ed7f6b21672be",
@@ -16,7 +16,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-24T03:16:24Z",
+      "lastCheckedAt": "2026-12-24T10:38:33Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -288,7 +288,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-skullpanda-global-collaboration-20261221/",
       "publishedAt": "2026-12-21T08:17:29Z",
       "firstSeenAt": "2026-12-21T08:56:37Z",
-      "lastCheckedAt": "2026-12-24T03:16:24Z",
+      "lastCheckedAt": "2026-12-24T10:38:33Z",
       "sourceTags": [
         "资讯",
         "SKULLPANDA",
@@ -3948,7 +3948,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T03:16:24Z",
+      "lastCheckedAt": "2026-12-24T10:38:33Z",
       "industryIds": [
         "tech"
       ],
@@ -3982,7 +3982,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T03:16:24Z",
+      "lastCheckedAt": "2026-12-24T10:38:33Z",
       "industryIds": [
         "tech"
       ],
@@ -4036,7 +4036,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T03:16:24Z",
+      "lastCheckedAt": "2026-12-24T10:38:33Z",
       "industryIds": [
         "tech"
       ],
@@ -4070,7 +4070,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T03:16:24Z",
+      "lastCheckedAt": "2026-12-24T10:38:33Z",
       "industryIds": [
         "tech"
       ],
@@ -4102,9 +4102,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-24T03:16:24Z",
+      "checkedAt": "2026-12-24T10:38:33Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T03:16:24Z",
+      "lastSuccessAt": "2026-12-24T10:38:33Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
@@ -4120,9 +4120,9 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-24T03:16:24Z",
+      "checkedAt": "2026-12-24T10:38:33Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T03:16:24Z",
+      "lastSuccessAt": "2026-12-24T10:38:33Z",
       "matched": 0,
       "brandIds": [
         "beauty-04",
@@ -4175,22 +4175,22 @@
         "toys-01",
         "toys-04"
       ],
-      "pages": 1,
-      "newestPublishedAt": "2026-12-24T00:30:34Z"
+      "pages": 2,
+      "newestPublishedAt": "2026-12-24T08:55:21Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-24T03:16:24Z",
+      "checkedAt": "2026-12-24T10:38:33Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T03:16:24Z",
+      "lastSuccessAt": "2026-12-24T10:38:33Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-24T03:16:24Z",
+      "checkedAt": "2026-12-24T10:38:33Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T03:16:24Z",
+      "lastSuccessAt": "2026-12-24T10:38:33Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -4200,12 +4200,12 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-24T03:16:24Z",
+      "checkedAt": "2026-12-24T10:38:33Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-24T03:00:00Z",
+      "newestPublishedAt": "2026-12-24T09:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T03:16:24Z",
-      "matched": 1,
+      "lastSuccessAt": "2026-12-24T10:38:33Z",
+      "matched": 0,
       "brandIds": [
         "coffee-01",
         "coffee-02",
