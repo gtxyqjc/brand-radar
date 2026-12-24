@@ -1,7 +1,100 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-24T10:38:33Z",
+  "lastSuccessfulCheckAt": "2026-12-24T17:45:55Z",
   "articles": [
+    {
+      "id": "d5fe3a36ff25bc4dfcf0b535",
+      "brandId": "fashion-05",
+      "brandIds": [
+        "fashion-05"
+      ],
+      "sourceId": "brandstar-editorial",
+      "sourceName": "品牌星球",
+      "sourceKind": "media",
+      "title": "MUJI 上海世界旗舰店围挡亮相，主题为「待你双手成全」",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
+      "publishedAt": "2026-12-24T12:51:15Z",
+      "firstSeenAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "sourceTags": [
+        "资讯",
+        "MUJI 无印良品",
+        "上海",
+        "旗舰店"
+      ],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "上海"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：上海。",
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch",
+        "store"
+      ]
+    },
+    {
+      "id": "913481ef9c59656a8a931603",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/047/235.htm",
+      "publishedAt": "2026-12-24T15:35:40Z",
+      "firstSeenAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "501026585282a499c06c3f01",
+      "brandId": "tech-08",
+      "brandIds": [
+        "tech-08"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "大疆官宣 1 月 7 日发布 Osmo 相机新品：“戴上开拍，马上出彩”",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/047/189.htm",
+      "publishedAt": "2026-12-24T12:16:42Z",
+      "firstSeenAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
     {
       "id": "ec2c86632f4ed7f6b21672be",
       "brandId": "sports-07",
@@ -16,7 +109,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-24T10:38:33Z",
+      "lastCheckedAt": "2026-12-24T17:45:55Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -3948,7 +4041,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T10:38:33Z",
+      "lastCheckedAt": "2026-12-24T17:45:55Z",
       "industryIds": [
         "tech"
       ],
@@ -3982,7 +4075,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T10:38:33Z",
+      "lastCheckedAt": "2026-12-24T17:45:55Z",
       "industryIds": [
         "tech"
       ],
@@ -4036,7 +4129,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T10:38:33Z",
+      "lastCheckedAt": "2026-12-24T17:45:55Z",
       "industryIds": [
         "tech"
       ],
@@ -4070,7 +4163,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T10:38:33Z",
+      "lastCheckedAt": "2026-12-24T17:45:55Z",
       "industryIds": [
         "tech"
       ],
@@ -4102,13 +4195,14 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-24T10:38:33Z",
+      "checkedAt": "2026-12-24T17:45:55Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T10:38:33Z",
+      "lastSuccessAt": "2026-12-24T17:45:55Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
         "coffee-11",
+        "fashion-05",
         "partner-bonpoint",
         "partner-descente",
         "partner-pane",
@@ -4120,9 +4214,9 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-24T10:38:33Z",
+      "checkedAt": "2026-12-24T17:45:55Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T10:38:33Z",
+      "lastSuccessAt": "2026-12-24T17:45:55Z",
       "matched": 0,
       "brandIds": [
         "beauty-04",
@@ -4175,36 +4269,37 @@
         "toys-01",
         "toys-04"
       ],
-      "pages": 2,
-      "newestPublishedAt": "2026-12-24T08:55:21Z"
+      "pages": 1,
+      "newestPublishedAt": "2026-12-24T13:19:46Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-24T10:38:33Z",
+      "checkedAt": "2026-12-24T17:45:55Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T10:38:33Z",
+      "lastSuccessAt": "2026-12-24T17:45:55Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-24T10:38:33Z",
+      "checkedAt": "2026-12-24T17:45:55Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T10:38:33Z",
-      "matched": 0,
+      "lastSuccessAt": "2026-12-24T17:45:55Z",
+      "matched": 2,
       "brandIds": [
         "ip-09",
         "partner-nsh",
         "tech-01",
-        "tech-06"
+        "tech-06",
+        "tech-08"
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-24T10:38:33Z",
+      "checkedAt": "2026-12-24T17:45:55Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-24T09:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T10:38:33Z",
+      "lastSuccessAt": "2026-12-24T17:45:55Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
