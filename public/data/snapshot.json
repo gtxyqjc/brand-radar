@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-24T17:45:55Z",
+  "lastSuccessfulCheckAt": "2026-12-24T22:56:35Z",
   "articles": [
+    {
+      "id": "f27049b9b672ab097ff945c1",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "苹果 iPhone 18/18e、iPhone Air 2 机模照片再曝，2027 年登场",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/047/242.htm",
+      "publishedAt": "2026-12-24T22:46:14Z",
+      "firstSeenAt": "2026-12-24T22:56:35Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
     {
       "id": "d5fe3a36ff25bc4dfcf0b535",
       "brandId": "fashion-05",
@@ -16,7 +44,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -30,14 +58,23 @@
         "上海"
       ],
       "campaignMarker": null,
-      "summaryZh": "适用地区：上海。",
       "industryIds": [
         "fashion"
       ],
       "newsTypes": [
         "launch",
         "store"
-      ]
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
+          "title": "MUJI 上海世界旗舰店围挡亮相，主题为「待你双手成全」",
+          "ingest": "automatic"
+        }
+      ],
+      "summaryZh": "适用地区：上海。"
     },
     {
       "id": "913481ef9c59656a8a931603",
@@ -53,7 +90,7 @@
       "url": "https://www.ithome.com/1/047/235.htm",
       "publishedAt": "2026-12-24T15:35:40Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -65,6 +102,15 @@
       ],
       "newsTypes": [
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/235.htm",
+          "title": "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -81,7 +127,7 @@
       "url": "https://www.ithome.com/1/047/189.htm",
       "publishedAt": "2026-12-24T12:16:42Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -93,6 +139,15 @@
       ],
       "newsTypes": [
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/189.htm",
+          "title": "大疆官宣 1 月 7 日发布 Osmo 相机新品：“戴上开拍，马上出彩”",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -109,7 +164,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4041,7 +4096,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
       "industryIds": [
         "tech"
       ],
@@ -4075,7 +4130,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
       "industryIds": [
         "tech"
       ],
@@ -4129,7 +4184,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
       "industryIds": [
         "tech"
       ],
@@ -4163,7 +4218,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-24T17:45:55Z",
+      "lastCheckedAt": "2026-12-24T22:56:35Z",
       "industryIds": [
         "tech"
       ],
@@ -4195,9 +4250,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-24T17:45:55Z",
+      "checkedAt": "2026-12-24T22:56:35Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T17:45:55Z",
+      "lastSuccessAt": "2026-12-24T22:56:35Z",
       "matched": 2,
       "brandIds": [
         "beauty-02",
@@ -4214,9 +4269,9 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-24T17:45:55Z",
+      "checkedAt": "2026-12-24T22:56:35Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T17:45:55Z",
+      "lastSuccessAt": "2026-12-24T22:56:35Z",
       "matched": 0,
       "brandIds": [
         "beauty-04",
@@ -4270,22 +4325,22 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-24T13:19:46Z"
+      "newestPublishedAt": "2026-12-24T18:41:56Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-24T17:45:55Z",
+      "checkedAt": "2026-12-24T22:56:35Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T17:45:55Z",
+      "lastSuccessAt": "2026-12-24T22:56:35Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-24T17:45:55Z",
+      "checkedAt": "2026-12-24T22:56:35Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T17:45:55Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-24T22:56:35Z",
+      "matched": 3,
       "brandIds": [
         "ip-09",
         "partner-nsh",
@@ -4295,11 +4350,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-24T17:45:55Z",
+      "checkedAt": "2026-12-24T22:56:35Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-24T09:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-24T17:45:55Z",
+      "lastSuccessAt": "2026-12-24T22:56:35Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
