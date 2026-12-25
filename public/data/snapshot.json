@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-25T10:35:12Z",
+  "lastSuccessfulCheckAt": "2026-12-25T17:47:38Z",
   "articles": [
     {
       "id": "ff95516ae7d9ed83902f50a9",
@@ -16,7 +16,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
       "publishedAt": "2026-12-25T09:02:10Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "sourceTags": [
         "资讯",
         "喜茶",
@@ -33,6 +33,15 @@
       ],
       "newsTypes": [
         "store"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-editorial",
+          "name": "品牌星球",
+          "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
+          "title": "喜茶江边里起源店焕新开业，金凤茶王等经典茶底回归",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -50,7 +59,7 @@
       "url": "https://www.brandstar.com.cn/select/11665/",
       "publishedAt": "2026-12-25T06:22:40Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -65,6 +74,15 @@
         "collab",
         "ip-collab",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11665/",
+          "title": "LEGO Art 与梵高博物馆联名推出《杏花》三联画积木",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -81,7 +99,7 @@
       "url": "https://www.brandstar.com.cn/select/11664/",
       "publishedAt": "2026-12-25T03:09:46Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -94,6 +112,15 @@
       "newsTypes": [
         "collab",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11664/",
+          "title": "Kith 与 Columbia 推出 Bugaboo 夹克 40 周年联名系列",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -176,7 +203,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -296,7 +323,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4228,7 +4255,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "industryIds": [
         "tech"
       ],
@@ -4262,7 +4289,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "industryIds": [
         "tech"
       ],
@@ -4316,7 +4343,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "industryIds": [
         "tech"
       ],
@@ -4350,7 +4377,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-25T10:35:12Z",
+      "lastCheckedAt": "2026-12-25T17:47:38Z",
       "industryIds": [
         "tech"
       ],
@@ -4382,9 +4409,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-25T10:35:12Z",
+      "checkedAt": "2026-12-25T17:47:38Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T10:35:12Z",
+      "lastSuccessAt": "2026-12-25T17:47:38Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -4401,10 +4428,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-25T10:35:12Z",
+      "checkedAt": "2026-12-25T17:47:38Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T10:35:12Z",
-      "matched": 3,
+      "lastSuccessAt": "2026-12-25T17:47:38Z",
+      "matched": 2,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -4457,21 +4484,21 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-25T09:41:14Z"
+      "newestPublishedAt": "2026-12-25T15:00:00Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-25T10:35:12Z",
+      "checkedAt": "2026-12-25T17:47:38Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T10:35:12Z",
+      "lastSuccessAt": "2026-12-25T17:47:38Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-25T10:35:12Z",
+      "checkedAt": "2026-12-25T17:47:38Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T10:35:12Z",
+      "lastSuccessAt": "2026-12-25T17:47:38Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -4482,11 +4509,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-25T10:35:12Z",
+      "checkedAt": "2026-12-25T17:47:38Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-25T03:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T10:35:12Z",
+      "lastSuccessAt": "2026-12-25T17:47:38Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
