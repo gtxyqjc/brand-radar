@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-25T17:47:38Z",
+  "lastSuccessfulCheckAt": "2026-12-25T22:56:40Z",
   "articles": [
+    {
+      "id": "aa223a058ac26520106d69a2",
+      "brandId": "sports-01",
+      "brandIds": [
+        "sports-01"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Shai Gilgeous-Alexander 首款 Nike 签名鞋 Shai 002 亮相",
+      "category": "launch",
+      "url": "https://www.brandstar.com.cn/select/11677/",
+      "publishedAt": "2026-12-25T22:00:00Z",
+      "firstSeenAt": "2026-12-25T22:56:40Z",
+      "lastCheckedAt": "2026-12-25T22:56:40Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
     {
       "id": "ff95516ae7d9ed83902f50a9",
       "brandId": "coffee-11",
@@ -16,7 +44,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
       "publishedAt": "2026-12-25T09:02:10Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-25T17:47:38Z",
+      "lastCheckedAt": "2026-12-25T22:56:40Z",
       "sourceTags": [
         "资讯",
         "喜茶",
@@ -203,7 +231,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-25T17:47:38Z",
+      "lastCheckedAt": "2026-12-25T22:56:40Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -323,7 +351,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-25T17:47:38Z",
+      "lastCheckedAt": "2026-12-25T22:56:40Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4255,7 +4283,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-25T17:47:38Z",
+      "lastCheckedAt": "2026-12-25T22:56:40Z",
       "industryIds": [
         "tech"
       ],
@@ -4289,7 +4317,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-25T17:47:38Z",
+      "lastCheckedAt": "2026-12-25T22:56:40Z",
       "industryIds": [
         "tech"
       ],
@@ -4343,7 +4371,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-25T17:47:38Z",
+      "lastCheckedAt": "2026-12-25T22:56:40Z",
       "industryIds": [
         "tech"
       ],
@@ -4377,7 +4405,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-25T17:47:38Z",
+      "lastCheckedAt": "2026-12-25T22:56:40Z",
       "industryIds": [
         "tech"
       ],
@@ -4409,9 +4437,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-25T17:47:38Z",
+      "checkedAt": "2026-12-25T22:56:40Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T17:47:38Z",
+      "lastSuccessAt": "2026-12-25T22:56:40Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -4428,10 +4456,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-25T17:47:38Z",
+      "checkedAt": "2026-12-25T22:56:40Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T17:47:38Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-25T22:56:40Z",
+      "matched": 1,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -4484,21 +4512,21 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-25T15:00:00Z"
+      "newestPublishedAt": "2026-12-25T22:00:00Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-25T17:47:38Z",
+      "checkedAt": "2026-12-25T22:56:40Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T17:47:38Z",
+      "lastSuccessAt": "2026-12-25T22:56:40Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-25T17:47:38Z",
+      "checkedAt": "2026-12-25T22:56:40Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T17:47:38Z",
+      "lastSuccessAt": "2026-12-25T22:56:40Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -4509,11 +4537,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-25T17:47:38Z",
+      "checkedAt": "2026-12-25T22:56:40Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-25T03:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-25T17:47:38Z",
+      "lastSuccessAt": "2026-12-25T22:56:40Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
