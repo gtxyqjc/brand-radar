@@ -1,7 +1,64 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-26T10:00:33Z",
+  "lastSuccessfulCheckAt": "2026-12-26T16:26:22Z",
   "articles": [
+    {
+      "id": "702e4ecd922d1b635ec405da",
+      "brandId": "partner-pokemon",
+      "brandIds": [
+        "partner-pokemon"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Hypebeast 盘点宝可梦30周年十大联名",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11683/",
+      "publishedAt": "2026-12-26T10:00:45Z",
+      "firstSeenAt": "2026-12-26T16:26:22Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "ip"
+      ],
+      "newsTypes": [
+        "collab",
+        "ip-collab"
+      ]
+    },
+    {
+      "id": "25d2d702aff265490be78cfe",
+      "brandId": "ip-09",
+      "brandIds": [
+        "ip-09"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "任天堂 Switch 2《漫威争锋》主题配件曝光，网易仍未公布 NS2 版游戏发售日期",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/047/979.htm",
+      "publishedAt": "2026-12-26T13:30:10Z",
+      "firstSeenAt": "2026-12-26T16:26:22Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "ip"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
     {
       "id": "4bb0a4df9ab30ec0e6cb20ba",
       "brandId": "partner-barbour",
@@ -16,7 +73,7 @@
       "url": "https://www.brandstar.com.cn/select/11682/",
       "publishedAt": "2026-12-26T08:00:51Z",
       "firstSeenAt": "2026-12-26T10:00:33Z",
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -29,6 +86,15 @@
       "newsTypes": [
         "collab",
         "launch"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11682/",
+          "title": "Barbour 与 EDWIN 联名推出 505 系列牛仔",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -45,7 +111,7 @@
       "url": "https://www.brandstar.com.cn/select/11678/",
       "publishedAt": "2026-12-26T00:33:17Z",
       "firstSeenAt": "2026-12-26T03:02:03Z",
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -82,7 +148,7 @@
       "url": "https://www.brandstar.com.cn/select/11677/",
       "publishedAt": "2026-12-25T22:00:00Z",
       "firstSeenAt": "2026-12-25T22:56:40Z",
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -119,7 +185,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
       "publishedAt": "2026-12-25T09:02:10Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "sourceTags": [
         "资讯",
         "喜茶",
@@ -306,7 +372,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -426,7 +492,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4358,7 +4424,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "industryIds": [
         "tech"
       ],
@@ -4392,7 +4458,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "industryIds": [
         "tech"
       ],
@@ -4446,7 +4512,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "industryIds": [
         "tech"
       ],
@@ -4480,7 +4546,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T16:26:22Z",
       "industryIds": [
         "tech"
       ],
@@ -4512,9 +4578,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-26T10:00:33Z",
+      "checkedAt": "2026-12-26T16:26:22Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T10:00:33Z",
+      "lastSuccessAt": "2026-12-26T16:26:22Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -4531,10 +4597,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-26T10:00:33Z",
+      "checkedAt": "2026-12-26T16:26:22Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T10:00:33Z",
-      "matched": 3,
+      "lastSuccessAt": "2026-12-26T16:26:22Z",
+      "matched": 4,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -4587,22 +4653,22 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-26T08:00:51Z"
+      "newestPublishedAt": "2026-12-26T12:00:50Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-26T10:00:33Z",
+      "checkedAt": "2026-12-26T16:26:22Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T10:00:33Z",
+      "lastSuccessAt": "2026-12-26T16:26:22Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-26T10:00:33Z",
+      "checkedAt": "2026-12-26T16:26:22Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T10:00:33Z",
-      "matched": 0,
+      "lastSuccessAt": "2026-12-26T16:26:22Z",
+      "matched": 1,
       "brandIds": [
         "ip-09",
         "partner-nsh",
@@ -4612,11 +4678,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-26T10:00:33Z",
+      "checkedAt": "2026-12-26T16:26:22Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-26T03:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T10:00:33Z",
+      "lastSuccessAt": "2026-12-26T16:26:22Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
