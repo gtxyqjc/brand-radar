@@ -1,7 +1,36 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-26T03:02:03Z",
+  "lastSuccessfulCheckAt": "2026-12-26T10:00:33Z",
   "articles": [
+    {
+      "id": "4bb0a4df9ab30ec0e6cb20ba",
+      "brandId": "partner-barbour",
+      "brandIds": [
+        "partner-barbour"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Barbour 与 EDWIN 联名推出 505 系列牛仔",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11682/",
+      "publishedAt": "2026-12-26T08:00:51Z",
+      "firstSeenAt": "2026-12-26T10:00:33Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
     {
       "id": "176d32aa569457a1c255e065",
       "brandId": "sports-01",
@@ -16,7 +45,7 @@
       "url": "https://www.brandstar.com.cn/select/11678/",
       "publishedAt": "2026-12-26T00:33:17Z",
       "firstSeenAt": "2026-12-26T03:02:03Z",
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -28,6 +57,15 @@
       ],
       "newsTypes": [
         "collab"
+      ],
+      "references": [
+        {
+          "sourceId": "brandstar-curation",
+          "name": "品牌星球精选订阅",
+          "url": "https://www.brandstar.com.cn/select/11678/",
+          "title": "Nike 被曝为 2027 女足世界杯联名六组品牌",
+          "ingest": "automatic"
+        }
       ]
     },
     {
@@ -44,7 +82,7 @@
       "url": "https://www.brandstar.com.cn/select/11677/",
       "publishedAt": "2026-12-25T22:00:00Z",
       "firstSeenAt": "2026-12-25T22:56:40Z",
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "sourceTags": [],
       "eventDate": null,
       "priority": "consumer",
@@ -81,7 +119,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
       "publishedAt": "2026-12-25T09:02:10Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "sourceTags": [
         "资讯",
         "喜茶",
@@ -268,7 +306,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -388,7 +426,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4320,7 +4358,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "industryIds": [
         "tech"
       ],
@@ -4354,7 +4392,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "industryIds": [
         "tech"
       ],
@@ -4408,7 +4446,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "industryIds": [
         "tech"
       ],
@@ -4442,7 +4480,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-26T03:02:03Z",
+      "lastCheckedAt": "2026-12-26T10:00:33Z",
       "industryIds": [
         "tech"
       ],
@@ -4474,9 +4512,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-26T03:02:03Z",
+      "checkedAt": "2026-12-26T10:00:33Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T03:02:03Z",
+      "lastSuccessAt": "2026-12-26T10:00:33Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -4493,10 +4531,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-26T03:02:03Z",
+      "checkedAt": "2026-12-26T10:00:33Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T03:02:03Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-26T10:00:33Z",
+      "matched": 3,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -4549,21 +4587,21 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-26T01:00:00Z"
+      "newestPublishedAt": "2026-12-26T08:00:51Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-26T03:02:03Z",
+      "checkedAt": "2026-12-26T10:00:33Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T03:02:03Z",
+      "lastSuccessAt": "2026-12-26T10:00:33Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-26T03:02:03Z",
+      "checkedAt": "2026-12-26T10:00:33Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T03:02:03Z",
+      "lastSuccessAt": "2026-12-26T10:00:33Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -4574,11 +4612,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-26T03:02:03Z",
+      "checkedAt": "2026-12-26T10:00:33Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-26T03:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-26T03:02:03Z",
+      "lastSuccessAt": "2026-12-26T10:00:33Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
