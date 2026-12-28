@@ -1,7 +1,153 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-27T23:56:42Z",
+  "lastSuccessfulCheckAt": "2026-12-28T06:37:06Z",
   "articles": [
+    {
+      "id": "79464c16c8ba49cb425930e9",
+      "brandId": "fashion-11",
+      "brandIds": [
+        "fashion-11"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Mizuno 与 BEAMS 推出联名 MORELIA LS BEAMS",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11695/",
+      "publishedAt": "2026-12-28T03:47:54Z",
+      "firstSeenAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "ed55a4fc6afe01b3528958c3",
+      "brandId": "fashion-11",
+      "brandIds": [
+        "fashion-11"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "MIZUNO 与 BEAMS 联名推出 MORELIA LS",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11694/",
+      "publishedAt": "2026-12-28T02:00:00Z",
+      "firstSeenAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "fashion"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
+    {
+      "id": "81f69ccd91423426274fa49b",
+      "brandId": "coffee-11",
+      "brandIds": [
+        "coffee-11"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "喜茶江边里起源店焕新开业",
+      "category": "event",
+      "url": "https://www.brandstar.com.cn/select/11696/",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "firstSeenAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "coffee"
+      ],
+      "newsTypes": [
+        "store"
+      ]
+    },
+    {
+      "id": "95c99fe7f3e77d89b51110cd",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "京东京造推出苹果 iPhone Duo 手机 Au99.99 黄金背壳：提供 10-100 克版本，8639-81199 元",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/048/362.htm",
+      "publishedAt": "2026-12-28T03:52:13Z",
+      "firstSeenAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [
+        "日本"
+      ],
+      "campaignMarker": null,
+      "summaryZh": "适用地区：日本。",
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch"
+      ]
+    },
+    {
+      "id": "5e264b027d8963e0ac45b9f0",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01"
+      ],
+      "sourceId": "ithome",
+      "sourceName": "IT之家",
+      "sourceKind": "media",
+      "title": "福布斯预测苹果将于 2027 年 3 月 1 日发布 iPhone 18/18e 手机，3 月 12 日开启首销",
+      "category": "launch",
+      "url": "https://www.ithome.com/1/048/294.htm",
+      "publishedAt": "2026-12-28T00:57:59Z",
+      "firstSeenAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "tech"
+      ],
+      "newsTypes": [
+        "launch",
+        "preview"
+      ]
+    },
     {
       "id": "702e4ecd922d1b635ec405da",
       "brandId": "partner-pokemon",
@@ -203,7 +349,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
       "publishedAt": "2026-12-25T09:02:10Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-27T23:56:42Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
       "sourceTags": [
         "资讯",
         "喜茶",
@@ -390,7 +536,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-27T23:56:42Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -510,7 +656,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-27T23:56:42Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4442,7 +4588,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-27T23:56:42Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
       "industryIds": [
         "tech"
       ],
@@ -4476,7 +4622,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-27T23:56:42Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
       "industryIds": [
         "tech"
       ],
@@ -4530,7 +4676,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-27T23:56:42Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
       "industryIds": [
         "tech"
       ],
@@ -4564,7 +4710,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-27T23:56:42Z",
+      "lastCheckedAt": "2026-12-28T06:37:06Z",
       "industryIds": [
         "tech"
       ],
@@ -4596,9 +4742,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-27T23:56:42Z",
+      "checkedAt": "2026-12-28T06:37:06Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-27T23:56:42Z",
+      "lastSuccessAt": "2026-12-28T06:37:06Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -4615,10 +4761,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-27T23:56:42Z",
+      "checkedAt": "2026-12-28T06:37:06Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-27T23:56:42Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-28T06:37:06Z",
+      "matched": 3,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -4670,23 +4816,23 @@
         "toys-01",
         "toys-04"
       ],
-      "pages": 1,
-      "newestPublishedAt": "2026-12-27T12:32:00Z"
+      "pages": 2,
+      "newestPublishedAt": "2026-12-28T05:41:44Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-27T23:56:42Z",
+      "checkedAt": "2026-12-28T06:37:06Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-27T23:56:42Z",
+      "lastSuccessAt": "2026-12-28T06:37:06Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-27T23:56:42Z",
+      "checkedAt": "2026-12-28T06:37:06Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-27T23:56:42Z",
-      "matched": 0,
+      "lastSuccessAt": "2026-12-28T06:37:06Z",
+      "matched": 2,
       "brandIds": [
         "ip-09",
         "partner-nsh",
@@ -4696,11 +4842,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-27T23:56:42Z",
+      "checkedAt": "2026-12-28T06:37:06Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-26T03:00:00Z",
+      "newestPublishedAt": "2026-12-28T03:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-27T23:56:42Z",
+      "lastSuccessAt": "2026-12-28T06:37:06Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
