@@ -1,7 +1,39 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-28T06:37:06Z",
+  "lastSuccessfulCheckAt": "2026-12-28T17:50:54Z",
   "articles": [
+    {
+      "id": "67c86182d6c9cc8459e36d06",
+      "brandId": "tech-01",
+      "brandIds": [
+        "tech-01",
+        "partner-native"
+      ],
+      "sourceId": "brandstar-curation",
+      "sourceName": "品牌星球精选订阅",
+      "sourceKind": "media",
+      "title": "Apple Japan 联名 Native Union 推出达摩 AirTag 盲盒",
+      "category": "collab",
+      "url": "https://www.brandstar.com.cn/select/11708/",
+      "publishedAt": "2026-12-28T11:28:14Z",
+      "firstSeenAt": "2026-12-28T17:50:54Z",
+      "lastCheckedAt": "2026-12-28T17:50:54Z",
+      "sourceTags": [],
+      "eventDate": null,
+      "priority": "consumer",
+      "ingest": "automatic",
+      "regions": [],
+      "campaignMarker": null,
+      "industryIds": [
+        "toys",
+        "shopping",
+        "tech"
+      ],
+      "newsTypes": [
+        "collab",
+        "launch"
+      ]
+    },
     {
       "id": "79464c16c8ba49cb425930e9",
       "brandId": "fashion-11",
@@ -111,7 +143,6 @@
         "日本"
       ],
       "campaignMarker": null,
-      "summaryZh": "适用地区：日本。",
       "industryIds": [
         "tech"
       ],
@@ -349,7 +380,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
       "publishedAt": "2026-12-25T09:02:10Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T17:50:54Z",
       "sourceTags": [
         "资讯",
         "喜茶",
@@ -536,7 +567,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T17:50:54Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -656,7 +687,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T17:50:54Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4588,7 +4619,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T17:50:54Z",
       "industryIds": [
         "tech"
       ],
@@ -4622,7 +4653,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T17:50:54Z",
       "industryIds": [
         "tech"
       ],
@@ -4676,7 +4707,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T17:50:54Z",
       "industryIds": [
         "tech"
       ],
@@ -4710,7 +4741,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-28T06:37:06Z",
+      "lastCheckedAt": "2026-12-28T17:50:54Z",
       "industryIds": [
         "tech"
       ],
@@ -4742,9 +4773,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-28T06:37:06Z",
+      "checkedAt": "2026-12-28T17:50:54Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-28T06:37:06Z",
+      "lastSuccessAt": "2026-12-28T17:50:54Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -4761,10 +4792,10 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-28T06:37:06Z",
+      "checkedAt": "2026-12-28T17:50:54Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-28T06:37:06Z",
-      "matched": 3,
+      "lastSuccessAt": "2026-12-28T17:50:54Z",
+      "matched": 1,
       "brandIds": [
         "beauty-04",
         "coffee-01",
@@ -4813,26 +4844,27 @@
         "sports-05",
         "sports-07",
         "sports-10",
+        "tech-01",
         "toys-01",
         "toys-04"
       ],
       "pages": 2,
-      "newestPublishedAt": "2026-12-28T05:41:44Z"
+      "newestPublishedAt": "2026-12-28T17:11:04Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-28T06:37:06Z",
+      "checkedAt": "2026-12-28T17:50:54Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-28T06:37:06Z",
+      "lastSuccessAt": "2026-12-28T17:50:54Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-28T06:37:06Z",
+      "checkedAt": "2026-12-28T17:50:54Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-28T06:37:06Z",
-      "matched": 2,
+      "lastSuccessAt": "2026-12-28T17:50:54Z",
+      "matched": 0,
       "brandIds": [
         "ip-09",
         "partner-nsh",
@@ -4842,11 +4874,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-28T06:37:06Z",
+      "checkedAt": "2026-12-28T17:50:54Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-28T03:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-28T06:37:06Z",
+      "lastSuccessAt": "2026-12-28T17:50:54Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
