@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2026-12-29T23:40:00Z",
+  "lastSuccessfulCheckAt": "2026-12-30T06:30:42Z",
   "articles": [
     {
       "id": "67c86182d6c9cc8459e36d06",
@@ -380,7 +380,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
       "publishedAt": "2026-12-25T09:02:10Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2026-12-29T23:40:00Z",
+      "lastCheckedAt": "2026-12-30T06:30:42Z",
       "sourceTags": [
         "资讯",
         "喜茶",
@@ -567,7 +567,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2026-12-29T23:40:00Z",
+      "lastCheckedAt": "2026-12-30T06:30:42Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -687,7 +687,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2026-12-29T23:40:00Z",
+      "lastCheckedAt": "2026-12-30T06:30:42Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4619,7 +4619,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-29T23:40:00Z",
+      "lastCheckedAt": "2026-12-30T06:30:42Z",
       "industryIds": [
         "tech"
       ],
@@ -4653,7 +4653,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-29T23:40:00Z",
+      "lastCheckedAt": "2026-12-30T06:30:42Z",
       "industryIds": [
         "tech"
       ],
@@ -4707,7 +4707,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-29T23:40:00Z",
+      "lastCheckedAt": "2026-12-30T06:30:42Z",
       "industryIds": [
         "tech"
       ],
@@ -4741,7 +4741,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2026-12-29T23:40:00Z",
+      "lastCheckedAt": "2026-12-30T06:30:42Z",
       "industryIds": [
         "tech"
       ],
@@ -4773,9 +4773,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2026-12-29T23:40:00Z",
+      "checkedAt": "2026-12-30T06:30:42Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-29T23:40:00Z",
+      "lastSuccessAt": "2026-12-30T06:30:42Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -4792,9 +4792,9 @@
       ]
     },
     "brandstar-curation": {
-      "checkedAt": "2026-12-29T23:40:00Z",
+      "checkedAt": "2026-12-30T06:30:42Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-29T23:40:00Z",
+      "lastSuccessAt": "2026-12-30T06:30:42Z",
       "matched": 0,
       "brandIds": [
         "beauty-04",
@@ -4849,21 +4849,21 @@
         "toys-04"
       ],
       "pages": 1,
-      "newestPublishedAt": "2026-12-29T20:48:28Z"
+      "newestPublishedAt": "2026-12-29T23:18:59Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2026-12-29T23:40:00Z",
+      "checkedAt": "2026-12-30T06:30:42Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-29T23:40:00Z",
+      "lastSuccessAt": "2026-12-30T06:30:42Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2026-12-29T23:40:00Z",
+      "checkedAt": "2026-12-30T06:30:42Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-29T23:40:00Z",
+      "lastSuccessAt": "2026-12-30T06:30:42Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -4874,11 +4874,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2026-12-29T23:40:00Z",
+      "checkedAt": "2026-12-30T06:30:42Z",
       "pages": 1,
-      "newestPublishedAt": "2026-12-29T03:00:00Z",
+      "newestPublishedAt": "2026-12-30T03:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2026-12-29T23:40:00Z",
+      "lastSuccessAt": "2026-12-30T06:30:42Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
