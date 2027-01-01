@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastSuccessfulCheckAt": "2027-01-01T17:26:11Z",
+  "lastSuccessfulCheckAt": "2027-01-01T23:40:04Z",
   "articles": [
     {
       "id": "67c86182d6c9cc8459e36d06",
@@ -380,7 +380,7 @@
       "url": "https://www.brandstar.com.cn/articles/heytea-jiangbianli-jiangmen-reopening-202612/",
       "publishedAt": "2026-12-25T09:02:10Z",
       "firstSeenAt": "2026-12-25T10:35:12Z",
-      "lastCheckedAt": "2027-01-01T08:21:42Z",
+      "lastCheckedAt": "2027-01-01T23:40:04Z",
       "sourceTags": [
         "资讯",
         "喜茶",
@@ -567,7 +567,7 @@
       "url": "https://www.brandstar.com.cn/articles/muji-shanghai-flagship-hoarding-202612/",
       "publishedAt": "2026-12-24T12:51:15Z",
       "firstSeenAt": "2026-12-24T17:45:55Z",
-      "lastCheckedAt": "2027-01-01T08:21:42Z",
+      "lastCheckedAt": "2027-01-01T23:40:04Z",
       "sourceTags": [
         "资讯",
         "MUJI 无印良品",
@@ -596,7 +596,8 @@
           "title": "MUJI 上海世界旗舰店围挡亮相，主题为「待你双手成全」",
           "ingest": "automatic"
         }
-      ]
+      ],
+      "summaryZh": "适用地区：上海。"
     },
     {
       "id": "913481ef9c59656a8a931603",
@@ -686,7 +687,7 @@
       "url": "https://www.brandstar.com.cn/articles/hoka-speedgoat-cny-2027/",
       "publishedAt": "2026-12-23T16:32:24Z",
       "firstSeenAt": "2026-12-23T17:19:02Z",
-      "lastCheckedAt": "2027-01-01T08:21:42Z",
+      "lastCheckedAt": "2027-01-01T23:40:04Z",
       "sourceTags": [
         "资讯",
         "HOKA ONE ONE®",
@@ -4618,7 +4619,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2027-01-01T17:26:11Z",
+      "lastCheckedAt": "2027-01-01T23:40:04Z",
       "industryIds": [
         "tech"
       ],
@@ -4652,7 +4653,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2027-01-01T17:26:11Z",
+      "lastCheckedAt": "2027-01-01T23:40:04Z",
       "industryIds": [
         "tech"
       ],
@@ -4706,7 +4707,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2027-01-01T17:26:11Z",
+      "lastCheckedAt": "2027-01-01T23:40:04Z",
       "industryIds": [
         "tech"
       ],
@@ -4740,7 +4741,7 @@
       "brandIds": [
         "tech-01"
       ],
-      "lastCheckedAt": "2027-01-01T17:26:11Z",
+      "lastCheckedAt": "2027-01-01T23:40:04Z",
       "industryIds": [
         "tech"
       ],
@@ -4772,9 +4773,9 @@
   ],
   "checks": {
     "brandstar-editorial": {
-      "checkedAt": "2027-01-01T17:26:11Z",
-      "status": "error",
-      "lastSuccessAt": "2027-01-01T08:21:42Z",
+      "checkedAt": "2027-01-01T23:40:04Z",
+      "status": "success",
+      "lastSuccessAt": "2027-01-01T23:40:04Z",
       "matched": 3,
       "brandIds": [
         "beauty-02",
@@ -4788,13 +4789,12 @@
         "sports-07",
         "sports-08",
         "toys-01"
-      ],
-      "error": "TimeoutError"
+      ]
     },
     "brandstar-curation": {
-      "checkedAt": "2027-01-01T17:26:11Z",
+      "checkedAt": "2027-01-01T23:40:04Z",
       "status": "success",
-      "lastSuccessAt": "2027-01-01T17:26:11Z",
+      "lastSuccessAt": "2027-01-01T23:40:04Z",
       "matched": 0,
       "brandIds": [
         "beauty-04",
@@ -4852,18 +4852,18 @@
       "newestPublishedAt": "2026-12-29T23:18:59Z"
     },
     "apple-cn-rss": {
-      "checkedAt": "2027-01-01T17:26:11Z",
+      "checkedAt": "2027-01-01T23:40:04Z",
       "status": "success",
-      "lastSuccessAt": "2027-01-01T17:26:11Z",
+      "lastSuccessAt": "2027-01-01T23:40:04Z",
       "matched": 4,
       "brandIds": [
         "tech-01"
       ]
     },
     "ithome": {
-      "checkedAt": "2027-01-01T17:26:11Z",
+      "checkedAt": "2027-01-01T23:40:04Z",
       "status": "success",
-      "lastSuccessAt": "2027-01-01T17:26:11Z",
+      "lastSuccessAt": "2027-01-01T23:40:04Z",
       "matched": 0,
       "brandIds": [
         "ip-09",
@@ -4874,11 +4874,11 @@
       ]
     },
     "ganhuoku-industry": {
-      "checkedAt": "2027-01-01T17:26:11Z",
+      "checkedAt": "2027-01-01T23:40:04Z",
       "pages": 1,
       "newestPublishedAt": "2026-12-31T05:00:00Z",
       "status": "success",
-      "lastSuccessAt": "2027-01-01T17:26:11Z",
+      "lastSuccessAt": "2027-01-01T23:40:04Z",
       "matched": 0,
       "brandIds": [
         "coffee-01",
